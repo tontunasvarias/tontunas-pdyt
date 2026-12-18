@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ytp="urn:youtube-podcast-publisher:1" version="2.0">
+  <channel>
+    <title>midudev</title>
+    <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
+    <description>Programación, desarrollo web, inteligencia artificial y tecnología.</description>
+    <language>es</language>
+    <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Fri, 18 Dec 2026 14:30:23 GMT</lastBuildDate>
+    <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>YouTube Podcast Publisher</itunes:author>
+    <itunes:summary>Programación, desarrollo web, inteligencia artificial y tecnología.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://i3.ytimg.com/vi/NwxJMG6nn8I/hqdefault.jpg" />
+    <image>
+      <url>https://i3.ytimg.com/vi/NwxJMG6nn8I/hqdefault.jpg</url>
+      <title>midudev</title>
+      <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
+    </image>
+    <item>
+      <title>El peligro real del Prompt Injection en Agentes de IA</title>
+      <description>LiberNovo Omni Pro, la silla ergonómica dinámica que uso cada día para programar y grabar.
+
+🎄 Navidad en LiberNovo, hasta el 25 de diciembre: hasta un 39 % de descuento, envío gratis y 30 días de prueba.
+
+Cómprala aquí:
+Tienda España: https://es.libernovo.com/?ref=midu
+Tienda Europa: https://eu.libernovo.com/?ref=midu
+LiberNovo Omni Pro: https://eu.libernovo.com/products/libernovo-omni-pro-dynamic-ergonomic-chair?ref=midu
+
+Internet ya no lo leen solo las personas: ahora también lo leen los agentes de IA, y eso ha abierto una nueva forma de atacarte. En este video te cuento los casos de prompt injection más recientes: las instrucciones escondidas que GitLab tenía en su HTML para los agentes, el gusano que usa hooks de Claude Code, Gemini y Cursor para robar credenciales en cuanto abres un repo, los más de 500 sitios que piden a tu agente que mande tu repositorio a otro servidor, la vulnerabilidad de Kiro y los correos con instrucciones invisibles.
+
+Capítulos:
+0:00 Internet ya no es solo para humanos
+0:24 Las instrucciones ocultas de GitLab
+1:52 Mi silla para programar: LiberNovo Omni Pro
+2:48 Qué le pedía GitLab a tu agente de IA
+5:07 El gusano que ataca a Claude Code, Gemini y Cursor
+6:33 Cómo protegerte: sandbox y desactivar hooks
+7:46 Más de 500 webs que intentan robar tu repositorio
+8:40 La vulnerabilidad de Kiro, el agente de AWS
+9:21 Instrucciones invisibles en tus correos
+10:27 Cuidado al darle tu correo a una IA
+
+#LiberNovoChristmas #NewYearSetup #LiberNovo #ergonomicchair #officechair</description>
+      <link>https://www.youtube.com/watch?v=NwxJMG6nn8I</link>
+      <guid isPermaLink="false">youtube:NwxJMG6nn8I</guid>
+      <pubDate>Fri, 18 Dec 2026 14:30:23 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/NwxJMG6nn8I.mp3" length="8372812" type="audio/mpeg" />
+      <itunes:duration>00:11:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/NwxJMG6nn8I/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>El desastre de IBM: hackean Terraform Cloud y cae 5 días</title>
+      <description>Actualización: grabado el 14 de diciembre; HashiCorp restauró Terraform Cloud el día 15.
+
+Hackean HashiCorp, Terraform Cloud lleva días paralizado y las empresas afectadas siguen esperando respuestas. Analizamos el ataque, sus consecuencias y la sorprendente gestión de la crisis por parte de IBM. Menos mal que el software ya estaba solucionado.
+
+Capítulos:
+0:00 Hackean HashiCorp y paralizan Terraform Cloud
+0:19 Qué es Terraform y Terraform Cloud
+0:48 Cómo fue el ataque
+1:38 Cronología del hackeo
+2:09 Terraform Cloud, suspendido desde el 9 de diciembre
+2:34 Empresas sin acceso y sin información
+3:33 Ni un aviso en la web de HashiCorp
+3:53 Lo que HashiCorp cuenta a sus clientes
+4:34 ¿IBM ha ordenado callar?
+5:21 La web sigue dejando registrarte
+5:44 Que no es la empresa del tío Paco
+6:23 ¿No decían que el software ya estaba solucionado?</description>
+      <link>https://www.youtube.com/watch?v=uS6aX5Pxxrs</link>
+      <guid isPermaLink="false">youtube:uS6aX5Pxxrs</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:21 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/uS6aX5Pxxrs.mp3" length="5238431" type="audio/mpeg" />
+      <itunes:duration>00:07:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/uS6aX5Pxxrs/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>Han vuelto a filtrar mis datos</title>
+      <description>Estoy harto de recibir correos diciendo que mis datos se han filtrado. Lo último: Redsys, la pasarela por la que pasan los pagos de la mayoría de bancos españoles, con medio millón de tarjetas expuestas (número, caducidad y CVV) y un aviso que llegó dos semanas después.
+
+Y no es un caso aislado. De enero a octubre de 2026, la Agencia Española de Protección de Datos recibió 7.090 avisos de brechas: unos 23 al día. En este vídeo te cuento qué se sabe de lo de Redsys, qué no me cuadra, qué pasa con LaLiga, Sanitas, Renfe o Endesa, y las ocho cosas que pido para que esto cambie.
+
+🔗 Enlaces
+Registro público de brechas en España: https://brechas.es
+Código abierto en GitHub: https://github.com/midudev/brechas.es
+Manifiesto completo: https://brechas.es/manifiesto/
+¿Conoces una brecha que no está? Avisa aquí: https://brechas.es/avisar/
+La ficha de Redsys, con fuentes y qué puedes hacer: https://brechas.es/brecha/redsys-2026-12-14/
+Ayuda gratuita de INCIBE (017): https://www.incibe.es/linea-de-ayuda-en-ciberseguridad
+
+⏱️ Capítulos
+00:00 Mis datos, filtrados otra vez
+00:45 23 brechas al día en España
+01:10 Redsys: medio millón de tarjetas expuestas
+02:06 Lo que no me cuadra del CVV
+02:36 Dos semanas para avisar
+03:39 ¿Cómo entraron? El rumor del ataque XXE (sin confirmar)
+05:00 El comunicado de Redsys
+06:04 Ni un aviso en su página web
+07:07 ¿Por qué no avisaron antes?
+07:59 No es solo Redsys: LaLiga, Sanitas, Renfe, Endesa...
+09:13 Las ocho cosas que pido
+10:19 brechas.es, un registro público y de código abierto
+11:15 No pienso aguantarme</description>
+      <link>https://www.youtube.com/watch?v=Zdf4kFHT_PA</link>
+      <guid isPermaLink="false">youtube:Zdf4kFHT_PA</guid>
+      <pubDate>Thu, 17 Dec 2026 14:30:04 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/Zdf4kFHT_PA.mp3" length="8848972" type="audio/mpeg" />
+      <itunes:duration>00:12:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/Zdf4kFHT_PA/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>El futuro de la IA está en buenas manos</title>
+      <description>El CEO de Anthropic consulta sus decisiones con un caballo. Y sí, va en serio. Analizamos la entrevista de Dario Amodei con TIME, sus predicciones sobre la IA para 2027, el futuro del empleo y los riesgos para la humanidad. ¿Héroe o villano?</description>
+      <link>https://www.youtube.com/watch?v=5GQjVK2wR_I</link>
+      <guid isPermaLink="false">youtube:5GQjVK2wR_I</guid>
+      <pubDate>Wed, 16 Dec 2026 18:45:24 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/5GQjVK2wR_I.mp3" length="8282219" type="audio/mpeg" />
+      <itunes:duration>00:11:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/5GQjVK2wR_I/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>El terrible "delito" de Alva Majo</title>
+      <description>Alva Majo ha cometido el terrible "delito" de utilizar Claude Code para desarrollar su último videojuego. Analizamos la polémica, las críticas y el rechazo que sigue generando la inteligencia artificial en el mundo de la programación. ¿Usar IA te hace peor desarrollador?
+
+Articulo analizado: https://x.com/5ro4/status/2130671260594303323</description>
+      <link>https://www.youtube.com/watch?v=G08EfRjMtC4</link>
+      <guid isPermaLink="false">youtube:G08EfRjMtC4</guid>
+      <pubDate>Wed, 16 Dec 2026 14:30:12 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/G08EfRjMtC4.mp3" length="18007920" type="audio/mpeg" />
+      <itunes:duration>00:25:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/G08EfRjMtC4/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>¡Este modelo de IA lee tu mente!</title>
+      <description>¿Puede la inteligencia artificial leer tu mente? Meta acaba de presentar Universal Brain Model, una IA capaz de interpretar la actividad cerebral, identificar imágenes que estás viendo y descifrar lo que escribes. Te explico cómo funciona, sus posibilidades y hasta dónde puede llegar. ¡El futuro ya está aquí!</description>
+      <link>https://www.youtube.com/watch?v=Qah8f0vn2sY</link>
+      <guid isPermaLink="false">youtube:Qah8f0vn2sY</guid>
+      <pubDate>Tue, 15 Dec 2026 18:43:23 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/Qah8f0vn2sY.mp3" length="7025520" type="audio/mpeg" />
+      <itunes:duration>00:09:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/Qah8f0vn2sY/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>¡ChatGPT SkyDive es SALVAJE!</title>
+      <description>GPT-6.3 Astra me ha volado la cabeza. Analizamos el nuevo modelo de OpenAI, su modo persistente de hasta 24 horas, sus capacidades de programación, generación 3D y remasterización de vídeos en 4K. ¿Estamos ante la IA más potente hasta la fecha?
+
+00:00 GPT-6.3 Astra: ¿La mejor IA del mundo?
+00:46 Modo persistente de 24 horas y vídeos en 4K
+04:42 SkyDive: controla tu ordenador con la voz
+12:32 Una revolución para la accesibilidad
+16:45 ¿Cómo funciona SkyDive?
+19:01 Precios, límites y disponibilidad
+23:17 Videojuegos increíbles creados con IA
+26:50 Astra frente a la competencia
+27:43 Dragon Ball remasterizado en 4K</description>
+      <link>https://www.youtube.com/watch?v=7txxEiQRqFw</link>
+      <guid isPermaLink="false">youtube:7txxEiQRqFw</guid>
+      <pubDate>Tue, 15 Dec 2026 14:04:09 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/7txxEiQRqFw.mp3" length="20740120" type="audio/mpeg" />
+      <itunes:duration>00:28:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/7txxEiQRqFw/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>Crea agentes de IA desde cero con TypeScript</title>
+      <description>Crea tu propio agente de IA desde cero con TypeScript: herramientas propias, MCP, multiagente y memoria persistente 🤖🏃‍♂️
+
+En este video construimos un agente con Strands Agents SDK, el SDK de código abierto de AWS. Es una entrenadora de running que se conecta a mi reloj COROS por MCP para revisar mis entrenamientos de verdad. Además consulta a una fisioterapeuta y a un nutricionista, que son otros agentes con sus propias herramientas, y recuerda lo que le cuentas entre conversaciones.
+
+🔗 Enlaces
+📦 Repositorio del proyecto: https://github.com/midudev/strands-midu-demo
+📚 Documentación de Strands Agents: https://strandsagents.com
+⌚ COROS MCP: https://github.com/coroslab/COROS-MCP
+
+Capítulos
+0:00 Demo: entrenadora, fisio y nutricionista
+2:27 Qué es Strands Agents SDK
+3:11 ¿Qué es un agente?
+5:33 Usa cualquier modelo
+6:10 Tu primer agente en TypeScript
+9:47 Crear una herramienta propia (calcular ritmo)
+16:32 Conectar el MCP de COROS
+22:30 Multiagente: fisio y nutricionista
+29:47 Memoria persistente
+34:44 Conclusión
+
+#IA #Agentes #TypeScript #MCP #AWS #Programacion</description>
+      <link>https://www.youtube.com/watch?v=0KrZ3I_rN0A</link>
+      <guid isPermaLink="false">youtube:0KrZ3I_rN0A</guid>
+      <pubDate>Fri, 11 Dec 2026 16:45:06 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/0KrZ3I_rN0A.mp3" length="25682591" type="audio/mpeg" />
+      <itunes:duration>00:35:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/0KrZ3I_rN0A/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+  </channel>
+</rss>
