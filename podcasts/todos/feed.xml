@@ -1,15 +1,1038 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ytp="urn:youtube-podcast-publisher:1" version="2.0">
   <channel>
     <title>Todos mis podcasts</title>
     <link>https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml</link>
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Fri, 18 Dec 2026 14:30:23 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://i3.ytimg.com/vi/NwxJMG6nn8I/hqdefault.jpg" />
+    <image>
+      <url>https://i3.ytimg.com/vi/NwxJMG6nn8I/hqdefault.jpg</url>
+      <title>Todos mis podcasts</title>
+      <link>https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml</link>
+    </image>
+    <item>
+      <title>El peligro real del Prompt Injection en Agentes de IA</title>
+      <description>LiberNovo Omni Pro, la silla ergonómica dinámica que uso cada día para programar y grabar.
+
+🎄 Navidad en LiberNovo, hasta el 25 de diciembre: hasta un 39 % de descuento, envío gratis y 30 días de prueba.
+
+Cómprala aquí:
+Tienda España: https://es.libernovo.com/?ref=midu
+Tienda Europa: https://eu.libernovo.com/?ref=midu
+LiberNovo Omni Pro: https://eu.libernovo.com/products/libernovo-omni-pro-dynamic-ergonomic-chair?ref=midu
+
+Internet ya no lo leen solo las personas: ahora también lo leen los agentes de IA, y eso ha abierto una nueva forma de atacarte. En este video te cuento los casos de prompt injection más recientes: las instrucciones escondidas que GitLab tenía en su HTML para los agentes, el gusano que usa hooks de Claude Code, Gemini y Cursor para robar credenciales en cuanto abres un repo, los más de 500 sitios que piden a tu agente que mande tu repositorio a otro servidor, la vulnerabilidad de Kiro y los correos con instrucciones invisibles.
+
+Capítulos:
+0:00 Internet ya no es solo para humanos
+0:24 Las instrucciones ocultas de GitLab
+1:52 Mi silla para programar: LiberNovo Omni Pro
+2:48 Qué le pedía GitLab a tu agente de IA
+5:07 El gusano que ataca a Claude Code, Gemini y Cursor
+6:33 Cómo protegerte: sandbox y desactivar hooks
+7:46 Más de 500 webs que intentan robar tu repositorio
+8:40 La vulnerabilidad de Kiro, el agente de AWS
+9:21 Instrucciones invisibles en tus correos
+10:27 Cuidado al darle tu correo a una IA
+
+#LiberNovoChristmas #NewYearSetup #LiberNovo #ergonomicchair #officechair</description>
+      <link>https://www.youtube.com/watch?v=NwxJMG6nn8I</link>
+      <guid isPermaLink="false">youtube:NwxJMG6nn8I</guid>
+      <pubDate>Fri, 18 Dec 2026 14:30:23 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/NwxJMG6nn8I.mp3" length="8372812" type="audio/mpeg" />
+      <itunes:duration>00:11:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/NwxJMG6nn8I/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>El desastre de IBM: hackean Terraform Cloud y cae 5 días</title>
+      <description>Actualización: grabado el 14 de diciembre; HashiCorp restauró Terraform Cloud el día 15.
+
+Hackean HashiCorp, Terraform Cloud lleva días paralizado y las empresas afectadas siguen esperando respuestas. Analizamos el ataque, sus consecuencias y la sorprendente gestión de la crisis por parte de IBM. Menos mal que el software ya estaba solucionado.
+
+Capítulos:
+0:00 Hackean HashiCorp y paralizan Terraform Cloud
+0:19 Qué es Terraform y Terraform Cloud
+0:48 Cómo fue el ataque
+1:38 Cronología del hackeo
+2:09 Terraform Cloud, suspendido desde el 9 de diciembre
+2:34 Empresas sin acceso y sin información
+3:33 Ni un aviso en la web de HashiCorp
+3:53 Lo que HashiCorp cuenta a sus clientes
+4:34 ¿IBM ha ordenado callar?
+5:21 La web sigue dejando registrarte
+5:44 Que no es la empresa del tío Paco
+6:23 ¿No decían que el software ya estaba solucionado?</description>
+      <link>https://www.youtube.com/watch?v=uS6aX5Pxxrs</link>
+      <guid isPermaLink="false">youtube:uS6aX5Pxxrs</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:21 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/uS6aX5Pxxrs.mp3" length="5238431" type="audio/mpeg" />
+      <itunes:duration>00:07:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/uS6aX5Pxxrs/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>¿Puede el Universo DESINTEGRARSE? Estamos Más Cerca de Saberlo</title>
+      <description>¿Puede el universo desintegrarse espontáneamente y arrasar con todo? Suena raro, pero el vacío que nos rodea podría ser más inestable de lo que pensamos: una burbuja podría acabar con los átomos a su paso. Y además estamos más cerca de averiguar si es nuestro caso.
+
+⚛️No te pierdas ningún vídeo: solo tienes que... SUSCRIBIRTE, ¡es GRATIS!: https://www.youtube.com/user/QuantumFracture
+🐦¡Sígueme en X! https://x.com/QuantumFracture
+📘¡Y también en FACEBOOK! https://www.facebook.com/QuantumFracture
+📱¡Ahora en TikTok! https://www.tiktok.com/@thequantumfracture
+📸¡Y (sí, como no) también en INSTAGRAM! https://instagram.com/quantumfracture/
+🌐¡Nuestra nueva web! https://quantumfracture.es/
+
+✊¡HAZTE MIEMBRO DE QF! https://www.youtube.com/user/QuantumFracture/join
+
+¿Funcionan los trucos de tu cuñao para engañar a un radar? Te lo contamos en el canal del Centro Español de Metrología → https://www.youtube.com/watch?v=bA0x9fj31PI
+
+Fuentes y referencias: https://drive.google.com/file/d/1FWECLwBz-srmzTJKJ_Z7NbPIV2F_Ng1H/view?usp=sharing
+
+Las animaciones aquí mostradas no pretenden ser precisas, sino mostrar aspectos cualitativos. Tienen propósitos educativos.</description>
+      <link>https://www.youtube.com/watch?v=K1sDkV4oqWg</link>
+      <guid isPermaLink="false">youtube:K1sDkV4oqWg</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:01 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/quantumfracture/K1sDkV4oqWg.mp3" length="10479953" type="audio/mpeg" />
+      <itunes:duration>00:14:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/K1sDkV4oqWg/hqdefault.jpg" />
+      <ytp:channel>quantumfracture</ytp:channel>
+    </item>
+    <item>
+      <title>ChatGPT, Claude, Gemini o Grok: cuál usar para cada cosa</title>
+      <description>ChatGPT, Claude, Gemini o Grok: si solo pudieras pagar una inteligencia artificial, ¿cuál elegirías? DotCSV se moja y las ordena de mejor a peor.
+
+🎙️ Episodio completo con DotCSV: https://youtu.be/Fi7PYxdEIZs
+▶️ Su canal: https://www.youtube.com/@DotCSV
+
+Charlamos con Carlos Santana, DotCSV, ingeniero informático y divulgador de inteligencia artificial, sobre en qué destaca cada modelo: cuál va mejor para uso general, cuál para programar y hacer animaciones, cuál genera las mejores imágenes y por qué Google lo tiene todo para ganar esta carrera.
+
+Grabado el 30 de noviembre de 2026, antes de que saliera GPT-6.3: en este mundillo todo cambia en semanas.
+
+¿Y tú, con cuál te quedas? Te leemos en comentarios.
+
+Capítulos
+0:00 ¿Para qué usar cada IA?
+0:45 ChatGPT, el generalista
+2:05 Claude: sin imágenes, pero muy fuerte en animación
+4:12 ChatGPT frente a Claude
+5:00 Gemini: Google lo tiene todo para ganar
+6:26 Google ha vuelto: Gemini 4
+8:25 ¿Cuál genera mejores imágenes?
+9:05 Si solo pudieras pagar una
+9:50 ¿Y Grok?
+
+Fotos de las miniaturas:
+Jernej Furman / Wikimedia Commons, CC BY 2.0 (modificada)
+Anthony Quintano / Wikimedia Commons, CC BY 2.0
+
+#ChatGPT #Claude #Gemini</description>
+      <link>https://www.youtube.com/watch?v=XQUKNOeGeMo</link>
+      <guid isPermaLink="false">youtube:XQUKNOeGeMo</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:13 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/XQUKNOeGeMo.mp3" length="8053073" type="audio/mpeg" />
+      <itunes:duration>00:11:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/XQUKNOeGeMo/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
+    <item>
+      <title>Han vuelto a filtrar mis datos</title>
+      <description>Estoy harto de recibir correos diciendo que mis datos se han filtrado. Lo último: Redsys, la pasarela por la que pasan los pagos de la mayoría de bancos españoles, con medio millón de tarjetas expuestas (número, caducidad y CVV) y un aviso que llegó dos semanas después.
+
+Y no es un caso aislado. De enero a octubre de 2026, la Agencia Española de Protección de Datos recibió 7.090 avisos de brechas: unos 23 al día. En este vídeo te cuento qué se sabe de lo de Redsys, qué no me cuadra, qué pasa con LaLiga, Sanitas, Renfe o Endesa, y las ocho cosas que pido para que esto cambie.
+
+🔗 Enlaces
+Registro público de brechas en España: https://brechas.es
+Código abierto en GitHub: https://github.com/midudev/brechas.es
+Manifiesto completo: https://brechas.es/manifiesto/
+¿Conoces una brecha que no está? Avisa aquí: https://brechas.es/avisar/
+La ficha de Redsys, con fuentes y qué puedes hacer: https://brechas.es/brecha/redsys-2026-12-14/
+Ayuda gratuita de INCIBE (017): https://www.incibe.es/linea-de-ayuda-en-ciberseguridad
+
+⏱️ Capítulos
+00:00 Mis datos, filtrados otra vez
+00:45 23 brechas al día en España
+01:10 Redsys: medio millón de tarjetas expuestas
+02:06 Lo que no me cuadra del CVV
+02:36 Dos semanas para avisar
+03:39 ¿Cómo entraron? El rumor del ataque XXE (sin confirmar)
+05:00 El comunicado de Redsys
+06:04 Ni un aviso en su página web
+07:07 ¿Por qué no avisaron antes?
+07:59 No es solo Redsys: LaLiga, Sanitas, Renfe, Endesa...
+09:13 Las ocho cosas que pido
+10:19 brechas.es, un registro público y de código abierto
+11:15 No pienso aguantarme</description>
+      <link>https://www.youtube.com/watch?v=Zdf4kFHT_PA</link>
+      <guid isPermaLink="false">youtube:Zdf4kFHT_PA</guid>
+      <pubDate>Thu, 17 Dec 2026 14:30:04 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/Zdf4kFHT_PA.mp3" length="8848972" type="audio/mpeg" />
+      <itunes:duration>00:12:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/Zdf4kFHT_PA/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>El futuro de la IA está en buenas manos</title>
+      <description>El CEO de Anthropic consulta sus decisiones con un caballo. Y sí, va en serio. Analizamos la entrevista de Dario Amodei con TIME, sus predicciones sobre la IA para 2027, el futuro del empleo y los riesgos para la humanidad. ¿Héroe o villano?</description>
+      <link>https://www.youtube.com/watch?v=5GQjVK2wR_I</link>
+      <guid isPermaLink="false">youtube:5GQjVK2wR_I</guid>
+      <pubDate>Wed, 16 Dec 2026 18:45:24 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/5GQjVK2wR_I.mp3" length="8282219" type="audio/mpeg" />
+      <itunes:duration>00:11:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/5GQjVK2wR_I/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>El terrible "delito" de Alva Majo</title>
+      <description>Alva Majo ha cometido el terrible "delito" de utilizar Claude Code para desarrollar su último videojuego. Analizamos la polémica, las críticas y el rechazo que sigue generando la inteligencia artificial en el mundo de la programación. ¿Usar IA te hace peor desarrollador?
+
+Articulo analizado: https://x.com/5ro4/status/2130671260594303323</description>
+      <link>https://www.youtube.com/watch?v=G08EfRjMtC4</link>
+      <guid isPermaLink="false">youtube:G08EfRjMtC4</guid>
+      <pubDate>Wed, 16 Dec 2026 14:30:12 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/G08EfRjMtC4.mp3" length="18007920" type="audio/mpeg" />
+      <itunes:duration>00:25:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/G08EfRjMtC4/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>¡Este modelo de IA lee tu mente!</title>
+      <description>¿Puede la inteligencia artificial leer tu mente? Meta acaba de presentar Universal Brain Model, una IA capaz de interpretar la actividad cerebral, identificar imágenes que estás viendo y descifrar lo que escribes. Te explico cómo funciona, sus posibilidades y hasta dónde puede llegar. ¡El futuro ya está aquí!</description>
+      <link>https://www.youtube.com/watch?v=Qah8f0vn2sY</link>
+      <guid isPermaLink="false">youtube:Qah8f0vn2sY</guid>
+      <pubDate>Tue, 15 Dec 2026 18:43:23 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/Qah8f0vn2sY.mp3" length="7025520" type="audio/mpeg" />
+      <itunes:duration>00:09:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/Qah8f0vn2sY/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>¡IMPRESIONANTE SKYDIVE y GPT ASTRA 6.3! OpenAI vuelve a la carga</title>
+      <description>OpenAI se ha propuesto terminar el año por todo lo alto con su nuevo modelo GPT 6.3 Astra y su nuevo sistema Skydive.
+
+🔴 Mi canal principal (DotCSV) https://www.youtube.com/c/dotcsv
+🏝️ GTA Las Palmas: https://alisio-las-palmas.dotcsv.chatgpt.site/?modo=ligero
+
+-- ¡MÁS DOTCSV! ---
+
+📸 Instagram : https://www.instagram.com/dotcsv/
+💸 Patreon : https://www.patreon.com/dotcsv
+👾 Twitch!!! : https://www.twitch.tv/dotcsv
+🐥 Twitter : https://twitter.com/dotCSV
+
+-- CAPÍTULOS ---
+
+00:00 Introducción
+01:43 Probamos Skydive (navegación)
+04:49 Probamos Skydive (edición de vídeo)
+08:31 Probamos Skydive (modelado 3D)
+10:04 Reflexión sobre Skydive
+14:27 Analizando GPT 6.3 Astra
+17:13 Probamos GPT 6.3 Astra (animación 3D)
+25:56 Probamos la multimodalidad nativa de GPT 6.3
+32:44 GTA Las Palmas
+39:32 Conclusión</description>
+      <link>https://www.youtube.com/watch?v=bdr2ttnrrq8</link>
+      <guid isPermaLink="false">youtube:bdr2ttnrrq8</guid>
+      <pubDate>Tue, 15 Dec 2026 18:37:52 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dotcsvlab/bdr2ttnrrq8.mp3" length="29892799" type="audio/mpeg" />
+      <itunes:duration>00:41:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/bdr2ttnrrq8/hqdefault.jpg" />
+      <ytp:channel>dotcsvlab</ytp:channel>
+    </item>
+    <item>
+      <title>Todo lo que tienes que saber del próximo vuelo de STARSHIP (16)</title>
+      <description>· Canal de noticias:  @CDMExtra  
+· Podcast:  @SupersonicosAnonimos  
+· Discord: https://controldemision.com/discord
+· Twitter: https://twitter.com/ControlMision
+· Instagram: https://www.instagram.com/controldemision
+
+· Conviértete en miembro de este canal para disfrutar de las ventajas:
+https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
+      <link>https://www.youtube.com/watch?v=2pf0rHxRcWs</link>
+      <guid isPermaLink="false">youtube:2pf0rHxRcWs</guid>
+      <pubDate>Tue, 15 Dec 2026 18:16:36 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/2pf0rHxRcWs.mp3" length="6138716" type="audio/mpeg" />
+      <itunes:duration>00:08:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/2pf0rHxRcWs/hqdefault.jpg" />
+      <ytp:channel>controldemision</ytp:channel>
+    </item>
+    <item>
+      <title>CHILE fue el MILAGRO de LATINOAMÉRICA... ¿Que salió MAL?</title>
+      <description>Abre tu cuenta de XTB y empieza a invertir siguiendo el enlace: https://geolink.xtb.com/34tCh
+
+Durante décadas, Chile fue considerado el gran milagro económico de Latinoamérica. Sin embargo, hoy el país se enfrenta a una paradoja: mientras el precio del cobre alcanza máximos históricos, el desempleo llega al 10% y más de un millón de chilenos buscan trabajo sin encontrarlo.
+
+¿Qué está pasando con la economía chilena? ¿Por qué la riqueza del cobre ya no se traduce en empleo? ¿Hasta qué punto las subidas del salario mínimo, la reducción de la jornada laboral y el estancamiento de la productividad están detrás de esta situación?
+
+En este vídeo analizamos la evolución del modelo económico chileno, desde la crisis de los años ochenta hasta la actualidad, para entender por qué una de las economías más exitosas de Latinoamérica está perdiendo su capacidad de generar empleo y qué desafíos deberá afrontar durante los próximos años.</description>
+      <link>https://www.youtube.com/watch?v=pzA6OHWmOso</link>
+      <guid isPermaLink="false">youtube:pzA6OHWmOso</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:03 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/geekonomy/pzA6OHWmOso.mp3" length="13741916" type="audio/mpeg" />
+      <itunes:duration>00:19:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/pzA6OHWmOso/hqdefault.jpg" />
+      <ytp:channel>geekonomy</ytp:channel>
+    </item>
+    <item>
+      <title>¡ChatGPT SkyDive es SALVAJE!</title>
+      <description>GPT-6.3 Astra me ha volado la cabeza. Analizamos el nuevo modelo de OpenAI, su modo persistente de hasta 24 horas, sus capacidades de programación, generación 3D y remasterización de vídeos en 4K. ¿Estamos ante la IA más potente hasta la fecha?
+
+00:00 GPT-6.3 Astra: ¿La mejor IA del mundo?
+00:46 Modo persistente de 24 horas y vídeos en 4K
+04:42 SkyDive: controla tu ordenador con la voz
+12:32 Una revolución para la accesibilidad
+16:45 ¿Cómo funciona SkyDive?
+19:01 Precios, límites y disponibilidad
+23:17 Videojuegos increíbles creados con IA
+26:50 Astra frente a la competencia
+27:43 Dragon Ball remasterizado en 4K</description>
+      <link>https://www.youtube.com/watch?v=7txxEiQRqFw</link>
+      <guid isPermaLink="false">youtube:7txxEiQRqFw</guid>
+      <pubDate>Tue, 15 Dec 2026 14:04:09 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/7txxEiQRqFw.mp3" length="20740120" type="audio/mpeg" />
+      <itunes:duration>00:28:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/7txxEiQRqFw/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>GTA 6 ya funciona en PC. ¿Cómo es posible?</title>
+      <description>💻 Apúntate a mi programa de formación Aprende a programar en la era de la IA ➞ https://mastermind.ac/mastermind-pro/aprende-a-programar
+La IA ya escribe código. Aquí aprendes a entenderlo, comprobarlo y arreglarlo: 10 semanas, clases en directo conmigo, correcciones del equipo de profesores y proyecto final. Desde cero y en castellano.
+
+Mi libro ENTIENDE LA TECNOLOGÍA ➞ https://amzn.to/3Z2dcrP
+
+Series de este canal:
+🖥️ Montaje PCs ➞ https://bit.ly/30OCj3M
+💾 Divulgación Informática ➞ https://bit.ly/3nx4Ch2
+⚙️ Videos de Hardware ➞ https://bit.ly/3nxTGzE
+🧰 PC Modding ➞ https://bit.ly/34DeY6o
+⌨️ Guías Teclados Mecánicos ➞ https://bit.ly/2Gxz7Tz
+🖱️ Guías Mouse de Gaming ➞ https://bit.ly/3nGFRzh
+💻 Portátiles ➞ https://bit.ly/3jFUxvX
+🎧 Auriculares para jugar ➞ https://bit.ly/3iL1jzg
+👁️‍🗨️ Retro PC ➞ https://bit.ly/2GFq1Ec
+⚗️ Nate Labs ➞ https://bit.ly/30P6Grc
+
+Redes Sociales:
+📷 Instagram ➞ https://instagram.com/nategentile7
+🐦 Twitter ➞ https://twitter.com/nategentile7
+🔴 Twitch ➞ https://twitch.tv/nategentile7</description>
+      <link>https://www.youtube.com/watch?v=RFyozYt443U</link>
+      <guid isPermaLink="false">youtube:RFyozYt443U</guid>
+      <pubDate>Mon, 14 Dec 2026 22:08:49 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/nategentile/RFyozYt443U.mp3" length="19158667" type="audio/mpeg" />
+      <itunes:duration>00:26:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/RFyozYt443U/hqdefault.jpg" />
+      <ytp:channel>nategentile</ytp:channel>
+    </item>
+    <item>
+      <title>Qué revelan las nuevas fotos del interior de la nave China? | CDM News 🚀</title>
+      <description>00:00:00 Una IA encuentra un planeta enano
+00:02:27 Las primeras fotos del telescopio Roman
+00:05:13 Una lluvia de fuego sobre Galicia
+00:06:47 Dos naves se separan sobre Mercurio
+00:08:47 La Voyager 1 vuelve a hablar
+00:10:04 China podría tener dos aviones secretos
+00:11:01 Hubo agua líquida en la Luna
+00:12:50 New Glenn vuelve tras la explosión
+00:13:42 Starship, del vuelo 16 a Marte
+00:17:09 Próximos lanzamientos</description>
+      <link>https://www.youtube.com/watch?v=OVu1ZGo7P8Y</link>
+      <guid isPermaLink="false">youtube:OVu1ZGo7P8Y</guid>
+      <pubDate>Mon, 14 Dec 2026 15:36:56 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/cdmextra/OVu1ZGo7P8Y.mp3" length="12859499" type="audio/mpeg" />
+      <itunes:duration>00:17:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/OVu1ZGo7P8Y/hqdefault.jpg" />
+      <ytp:channel>cdmextra</ytp:channel>
+    </item>
+    <item>
+      <title>De desarrollador a Forward Deployed Engineer: Qué aprender el 2027?</title>
+      <description>¿Qué es un Forward Deployed Engineer (FDE) y qué está pasando con este rol en Latinoamérica y España? En diciembre de 2024 casi nadie lo buscaba; hoy es una categoría propia. En este video te muestro de dónde viene, quién está contratando, cuánto se paga, qué piden realmente los avisos y cómo puedes empezar a prepararte esta misma semana.
+
+🎄 NAVIDAD EN ACADEMIA HOLA MUNDO
+40% de descuento en la suscripción de por vida y en los cursos individuales, solo hasta el 26 de diciembre.
+
+Cupón: SANTA2026
+👉 https://academia.holamundo.io
+
+⏱️ CAPÍTULOS
+00:00 El rol que nadie buscaba
+00:37 ¿Qué es un Forward Deployed Engineer?
+01:30 ¿Por qué está explotando ahora?
+02:21 Cómo creció el rol en el mundo
+03:32 Quién contrata y cuánto se paga en EE. UU.
+04:02 El FDE en Latinoamérica
+05:00 El FDE en España
+06:16 Qué conocimientos piden
+07:03 Las 3 capas: ingeniería, IA aplicada y negocio
+09:21 Seguridad, inglés y viajes
+09:46 El "entry level" que no es entry level
+10:04 Conclusiones: LatAm 2025–2026
+11:34 Cómo empezar esta semana
+
+📚 FUENTES (consultadas el 11 de diciembre de 2026)
+• Plank, State of FDE 2026: https://joinplank.com/state-of-fde
+• Plank, censo de 1.111 roles: https://joinplank.com/fde-job-market
+• Dexity, FDE Jobs Data 2026: https://dexity.com/intel/fde-jobs-data-2026
+• FDE Spain: https://www.fdespain.com/
+• awesome-remote-latam: https://github.com/dvljobs/awesome-remote-latam
+• Henry, FDE en LATAM: https://www.soyhenry.com/blog/forward-deployed-engineer-que-es-y-como-serlo-en-latam
+• Perspective, 2026 FDE Hiring Trends: https://getperspective.ai/blog/2026-fde-hiring-trends-what-1000-job-posts-reveal
+
+Las cifras de LatAm y España vienen de agregadores: tómalas como una dirección, no como el total del mercado.
+
+💬 ¿En qué país estás y qué ofertas de FDE has visto? Déjamelo en los comentarios.
+
+#ForwardDeployedEngineer #FDE #InteligenciaArtificial #Programacion #HolaMundo
+
+⭐️ Todos mis libros ⭐️
+https://www.amazon.com/stores/Nicolas-Schurmann/author/B0DFWS1DX3</description>
+      <link>https://www.youtube.com/watch?v=foTmvzJ5NKo</link>
+      <guid isPermaLink="false">youtube:foTmvzJ5NKo</guid>
+      <pubDate>Mon, 14 Dec 2026 13:00:04 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/holamundo/foTmvzJ5NKo.mp3" length="8933922" type="audio/mpeg" />
+      <itunes:duration>00:12:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/foTmvzJ5NKo/hqdefault.jpg" />
+      <ytp:channel>holamundo</ytp:channel>
+    </item>
+    <item>
+      <title>Los Drones han cambiado la Guerra para Siempre. Experto lo Explica</title>
+      <description>No es lo mismo un pequeño FPV que un MQ-9 Reaper. Los drones han cambiado la guerra en Ucrania y en Oriente Medio, pero hay algo que todavía no pueden sustituir.
+
+🎙️ Episodio completo con Juanjo Fernández: https://youtu.be/RYHCNiPRg7M
+📖 Su libro, «Las claves de la guerra»: https://arpaeditores.com/products/las-claves-de-la-guerra
+
+Charlamos con Juanjo Fernández, ingeniero industrial, analista de defensa y escritor, sobre los tipos de drones militares (reconocimiento, ataque y kamikazes como el Shahed), el concepto sensor-to-shooter, cómo se defiende un barco de un ataque de saturación y la guerra económica de derribar drones baratos con misiles carísimos.
+
+¿Crees que los drones acabarán sustituyendo a los pilotos? Te leemos en comentarios.
+
+Capítulos
+0:00 No todos los drones son iguales: del FPV al MQ-9 Reaper
+0:48 Drones de reconocimiento y drones kamikaze
+2:09 Sensor-to-shooter: el que detecta, ataca
+3:32 Ataques de saturación: un concepto muy viejo
+4:39 La doctrina soviética y la defensa de la OTAN
+7:26 Misiles caros contra drones baratos: la guerra económica
+8:23 El arma que frenará los enjambres de drones
+9:32 Los Shahed, las V-1 del siglo XXI
+10:59 ¿Qué nunca podrá hacer un dron?
+12:11 Comunicaciones contra armas autónomas
+13:45 Por qué el futuro será tripulado y no tripulado
+
+#Drones #Ucrania #Defensa</description>
+      <link>https://www.youtube.com/watch?v=MPmuV8PFu_E</link>
+      <guid isPermaLink="false">youtube:MPmuV8PFu_E</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:36 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/MPmuV8PFu_E.mp3" length="10461145" type="audio/mpeg" />
+      <itunes:duration>00:14:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/MPmuV8PFu_E/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
+    <item>
+      <title>La Ciencia Ha Cambiado Para Siempre</title>
+      <description>Yang–Mills, La hipótesis de Riemann, P frente a NP… La IA está sacudiendo algunos de los problemas más difíciles de las matemáticas. ¿Qué se ha demostrado realmente y qué sigue pendiente? Vamos a entender qué significa eso de Lean y a hablar con tres físicos teóricos sobre cómo la IA está cambiando su forma de investigar.
+
+⚛️No te pierdas ningún vídeo: solo tienes que... SUSCRIBIRTE, ¡es GRATIS!: https://www.youtube.com/user/QuantumFracture
+🐦¡Sígueme en X! https://x.com/QuantumFracture
+📘¡Y también en FACEBOOK! https://www.facebook.com/QuantumFracture
+📱¡Ahora en TikTok! https://www.tiktok.com/@thequantumfracture
+📸¡Y (sí, como no) también en INSTAGRAM! https://instagram.com/quantumfracture/
+🌐¡Nuestra nueva web! https://quantumfracture.es/
+
+✊¡HAZTE MIEMBRO DE QF! https://www.youtube.com/user/QuantumFracture/join
+
+00:00 Introducción
+04:36 ¿Qué es Lean?
+09:16 Yang-Mills
+19:40 IA y ciencia
+25:23 P vs. NP
+36:30 Peligros de la IA
+40:19 La Hipótesis de Riemann
+47:13 Epílogo
+
+El comité explica hasta dónde llega la prueba de OpenAI de Yang-Mills y qué queda por demostrar.
+https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf
+
+El algoritmo de OpenAI para resolver un poco más rápido el problema de las facturas.
+https://github.com/openai/math/blob/main/preprints/Subset-Sum-in-Time-2-power-0-49n-October-4-2026/subset-sum.pdf
+
+Así atacaron OpenAI y Anthropic la hipótesis del tiempo exponencial con el problema de las tartas (3-SAT).
+https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf
+https://hexagonmath.org/2610.00577
+
+Qué cambia en la práctica para la criptografía poscuántica, según el centro británico de ciberseguridad.
+https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_0.pdf#page=1
+
+La nota en la que Alpöge cuenta cómo llegó a la prueba de Riemann con Claude.
+https://alpo.ge/remark.pdf
+
+Una guía de Rubinstein para seguir la estrategia de la prueba sin leer todo el código de Lean.
+https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf
+
+Aquí se puede seguir la revisión en Lean del manuscrito de Masullo.
+https://github.com/mccorvie/riemann-masullo/blob/main/README.md
+
+Las animaciones aquí mostradas no pretenden ser precisas, sino mostrar aspectos cualitativos. Tienen propósitos educativos.</description>
+      <link>https://www.youtube.com/watch?v=yoFANyCwIbo</link>
+      <guid isPermaLink="false">youtube:yoFANyCwIbo</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:25 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/quantumfracture/yoFANyCwIbo.mp3" length="37585024" type="audio/mpeg" />
+      <itunes:duration>00:52:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/yoFANyCwIbo/hqdefault.jpg" />
+      <ytp:channel>quantumfracture</ytp:channel>
+    </item>
+    <item>
+      <title>Por qué TODO se está reescribiendo en Rust (y la IA tiene la culpa)</title>
+      <description>► Mi Academia de Ciencias de la Computación: https://link.bettatech.net/academia
+Sígueme en https://www.instagram.com/betta_tech/
+
+✉️  CONTACTO PROFESIONAL:
+► Respuesta no garantizada: 
+bettatechyt@gmail.com
+
+📚 LIBROS 📚 
+Design Patterns 
+► https://amzn.to/39XuQlq
+Head First Design Patterns 
+► https://amzn.to/2uq6XUq
+Refactoring 
+► https://amzn.to/2SQnf2c
+Clean Architecture 
+►  https://amzn.to/3bZVonJ
+Clean Code 
+► https://amzn.to/32WVKq3
+Introduction to Algorithms 
+► https://amzn.to/34SyVFP
+Cracking the Coding Interview 
+► https://amzn.to/2QkdwC6</description>
+      <link>https://www.youtube.com/watch?v=nqq3bwDmJNk</link>
+      <guid isPermaLink="false">youtube:nqq3bwDmJNk</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:15 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/bettatech/nqq3bwDmJNk.mp3" length="10149870" type="audio/mpeg" />
+      <itunes:duration>00:14:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/nqq3bwDmJNk/hqdefault.jpg" />
+      <ytp:channel>bettatech</ytp:channel>
+    </item>
+    <item>
+      <title>La Razón por la que Estados Unidos no Vende el F-35 a Turquía</title>
+      <description>Ningún avión es invisible al radar. El verdadero secreto del F-35 no es que su firma radar sea baja, sino cuánto de baja. Y por eso Estados Unidos no quiere que vuele cerca de los S-400 rusos de Turquía.
+
+🎙️ Episodio completo con Juanjo Fernández: https://youtu.be/RYHCNiPRg7M
+📖 Su libro, «Las claves de la guerra»: https://arpaeditores.com/products/las-claves-de-la-guerra
+
+Charlamos con Juanjo Fernández, ingeniero industrial, analista de defensa y escritor, sobre cómo funciona de verdad la tecnología stealth, para qué sirve el reflector de radar que llevan los F-35 en sus vuelos normales, cómo usa Israel el F-35 para «abrir la puerta» en Irán y qué riesgo asume un país cada vez que usa sus armas más secretas.
+
+¿Crees que alguien conoce ya la firma radar del F-35? Te leemos en comentarios.
+
+Capítulos
+0:00 El avión invisible no existe
+0:43 Qué es la firma radar de un avión
+1:52 El problema del radar: saber qué buscar
+3:09 El gran secreto del F-35
+5:16 Por qué un Eurofighter o un Rafale nunca serán stealth
+6:45 Por qué EE. UU. no vende el F-35 a Turquía
+7:34 El reflector que delata al F-35 a propósito
+9:00 Turquía y los S-400 rusos
+12:23 ¿Tiene Irán la firma radar del F-35?
+13:36 Cómo Israel usa el F-35 para «abrir la puerta»
+15:31 ¿Y si derriban uno? El riesgo de usar armas secretas
+17:31 De la mira Norden a Enigma: la guerra es asumir riesgos
+
+#F35 #Stealth #Aviacion</description>
+      <link>https://www.youtube.com/watch?v=3_nah0UcAg8</link>
+      <guid isPermaLink="false">youtube:3_nah0UcAg8</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:33 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/3_nah0UcAg8.mp3" length="13539414" type="audio/mpeg" />
+      <itunes:duration>00:18:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/3_nah0UcAg8/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
+    <item>
+      <title>Crea agentes de IA desde cero con TypeScript</title>
+      <description>Crea tu propio agente de IA desde cero con TypeScript: herramientas propias, MCP, multiagente y memoria persistente 🤖🏃‍♂️
+
+En este video construimos un agente con Strands Agents SDK, el SDK de código abierto de AWS. Es una entrenadora de running que se conecta a mi reloj COROS por MCP para revisar mis entrenamientos de verdad. Además consulta a una fisioterapeuta y a un nutricionista, que son otros agentes con sus propias herramientas, y recuerda lo que le cuentas entre conversaciones.
+
+🔗 Enlaces
+📦 Repositorio del proyecto: https://github.com/midudev/strands-midu-demo
+📚 Documentación de Strands Agents: https://strandsagents.com
+⌚ COROS MCP: https://github.com/coroslab/COROS-MCP
+
+Capítulos
+0:00 Demo: entrenadora, fisio y nutricionista
+2:27 Qué es Strands Agents SDK
+3:11 ¿Qué es un agente?
+5:33 Usa cualquier modelo
+6:10 Tu primer agente en TypeScript
+9:47 Crear una herramienta propia (calcular ritmo)
+16:32 Conectar el MCP de COROS
+22:30 Multiagente: fisio y nutricionista
+29:47 Memoria persistente
+34:44 Conclusión
+
+#IA #Agentes #TypeScript #MCP #AWS #Programacion</description>
+      <link>https://www.youtube.com/watch?v=0KrZ3I_rN0A</link>
+      <guid isPermaLink="false">youtube:0KrZ3I_rN0A</guid>
+      <pubDate>Fri, 11 Dec 2026 16:45:06 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/0KrZ3I_rN0A.mp3" length="25682591" type="audio/mpeg" />
+      <itunes:duration>00:35:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/0KrZ3I_rN0A/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
+      <title>Así serán los Cazas del Futuro</title>
+      <description>Los cazas del futuro no volarán solos: irán escoltados por drones armados que harán de señuelo, de sensor y de arsenal volante. Pero eso no jubila a los aviones de generaciones anteriores.
+
+🎙️ Episodio completo con Juanjo Fernández: https://youtu.be/RYHCNiPRg7M
+📖 Su libro, «Las claves de la guerra»: https://arpaeditores.com/products/las-claves-de-la-guerra
+
+Hablamos con Juanjo Fernández, ingeniero industrial, analista de defensa y escritor, del combate colaborativo entre aviones tripulados y no tripulados, de la carrera sin fin entre el stealth y los radares, y de por qué Estados Unidos sigue comprando F-15 en plena era del F-35.
+
+¿Crees que llegaremos a ver cazas sin piloto? Te leemos en comentarios.
+
+Capítulos
+0:00 ¿Cómo serán los cazas del futuro?
+0:28 Combate colaborativo: cazas tripulados y drones
+1:06 ¿Una guerra solo de drones? Lo que sí y lo que no
+1:56 Drones escolta: señuelos y vectores de ataque
+3:08 La lanza y el escudo: stealth contra radar
+3:54 Engañar al enemigo: la guerra electrónica
+4:16 ¿Por qué EE. UU. sigue comprando F-15?
+5:20 Lo que manda es la misión, no el avión
+6:06 La lección de la Guerra Fría: gana quien tiene más aviones
+
+Foto: Jack Eckersley / Wikimedia Commons, OGL v1.0
+
+#Cazas #SextaGeneracion #Aviacion</description>
+      <link>https://www.youtube.com/watch?v=0on0cZrWosY</link>
+      <guid isPermaLink="false">youtube:0on0cZrWosY</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:07 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/0on0cZrWosY.mp3" length="5316799" type="audio/mpeg" />
+      <itunes:duration>00:07:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/0on0cZrWosY/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
+    <item>
+      <title>Historia de la aviación de combate: de la Primera Guerra Mundial al caza multirol</title>
+      <description>Los primeros aviones militares no llevaban armas: servían para mirar. En poco más de un siglo pasamos de la fotografía aérea a cazas capaces de hacer todas las misiones a la vez.
+
+🎙️ Episodio completo con Juanjo Fernández: https://youtu.be/RYHCNiPRg7M
+📖 Su libro, «Las claves de la guerra»: https://arpaeditores.com/products/las-claves-de-la-guerra
+
+Repasamos con Juanjo Fernández, ingeniero industrial, piloto de veleros, analista de defensa y escritor, la evolución de la aviación militar: el nacimiento del combate aéreo en la Primera Guerra Mundial, las operaciones coordinadas de la Segunda, los duelos entre el MiG-15 y el F-86 Sabre en Corea, la llegada de los misiles y por qué hoy casi todos los países vuelan un único caza multirol.
+
+¿Cuál es para ti el caza más importante de la historia? Te leemos en comentarios.
+
+Capítulos
+0:00 Cómo nace la aviación militar
+0:59 El avión, los ojos del general
+2:32 La fotografía aérea lo cambia todo
+3:03 El nacimiento del combate aéreo en la Primera Guerra Mundial
+3:51 Segunda Guerra Mundial: operaciones coordinadas
+4:44 Corea: MiG-15 contra F-86 Sabre
+5:28 Llega el misil: combate más allá del alcance visual
+5:51 De la especialización al caza multirol
+7:05 Por qué hoy casi todos los países tienen un solo caza
+
+Foto: TMWolf / Wikimedia Commons, CC BY-SA 2.0
+
+#Aviacion #HistoriaMilitar #Cazas</description>
+      <link>https://www.youtube.com/watch?v=4-_5zLqURjA</link>
+      <guid isPermaLink="false">youtube:4-_5zLqURjA</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:31 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/4-_5zLqURjA.mp3" length="5746565" type="audio/mpeg" />
+      <itunes:duration>00:07:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/4-_5zLqURjA/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
+    <item>
+      <title>¿Estamos a punto de encontrar vida fuera de La Tierra?</title>
+      <description>Charlamos de astrobiología con Carlos Briones, divulgador, escritor y cientifico investigador del CSIC en el Centro de Astrobiología de España para responder una pregunta: ¿Cuánto falta para que encontremos vida fuera de la Tierra?
+
+· Canal de noticias:  @CDMExtra  
+· Podcast:  @SupersonicosAnonimos  
+· Discord: https://controldemision.com/discord
+· Twitter: https://twitter.com/ControlMision
+· Instagram: https://www.instagram.com/controldemision
+
+· Conviértete en miembro de este canal para disfrutar de las ventajas:
+https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
+      <link>https://www.youtube.com/watch?v=MHIFdHiqXSw</link>
+      <guid isPermaLink="false">youtube:MHIFdHiqXSw</guid>
+      <pubDate>Wed, 09 Dec 2026 16:10:06 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/MHIFdHiqXSw.mp3" length="10070249" type="audio/mpeg" />
+      <itunes:duration>00:13:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/MHIFdHiqXSw/hqdefault.jpg" />
+      <ytp:channel>controldemision</ytp:channel>
+    </item>
+    <item>
+      <title>La IA es cada vez más DIFÍCIL de CONTROLAR... ¿Por qué?</title>
+      <description>Uno de los mayores riesgos a los que nos estamos enfrentando este 2026 con el progreso de la IA es a la perdida de monitorización de sus razonamiento. Los investigadores alertan de este fenómeno llegando al punto de septiembre donde científicos de las grandes compañías pedía frenar el desarrollo. ¿Por qué? Hoy analizamos el fenómeno.
+
+⭐️ Este es un contenido promovido por el Programa de apoyo a la divulgación científica de Cuatroochenta https://bit.ly/4z66DVL
+
+📹 GUION Y EDICIÓN: Carlos Santana Vega
+
+--- ¡MÁS DOTCSV! ----
+
+📣  DotCSV Lab - ¡Canal Secundario!
+https://www.youtube.com/c/notcsv
+💸 Patreon : https://www.patreon.com/dotcsv
+🐥 Twitter : https://twitter.com/dotCSV
+📸 Instagram : https://www.instagram.com/dotcsv/</description>
+      <link>https://www.youtube.com/watch?v=Kp_RD-ceai8</link>
+      <guid isPermaLink="false">youtube:Kp_RD-ceai8</guid>
+      <pubDate>Tue, 08 Dec 2026 15:44:06 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dotcsv/Kp_RD-ceai8.mp3" length="18970898" type="audio/mpeg" />
+      <itunes:duration>00:26:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/Kp_RD-ceai8/hqdefault.jpg" />
+      <ytp:channel>dotcsv</ytp:channel>
+    </item>
+    <item>
+      <title>China enseña el Larga Marcha 9: ¿Mejor o peor que Starship? | CDM News 🚀</title>
+      <description>00:00:00 China ya tiene muestras de un asteroide
+00:02:17 Nuevas noticias de la starship china
+00:04:09 Vuelve el primer astronauta Pakistaní
+00:05:14 Rusia esconde sus satélites militares
+00:06:50 Satélite chino dspara a un misil
+00:08:58 Vendía una rueda lunar en facebook
+00:10:33 Así es la primera estación privada
+00:11:29 Superordenadores de Nvidia en el espacio
+00:12:58 El mayor mapa de la vía láctea
+00:14:15 El motor reutilizable de europa
+00:15:56 Isar presetna un cohete super pesado
+00:18:08 Así es la rampa del miura 5
+00:20:03 Starship, rumbo a florida
+00:22:26 Próximos lanzamientos</description>
+      <link>https://www.youtube.com/watch?v=OH8Ac24gOxI</link>
+      <guid isPermaLink="false">youtube:OH8Ac24gOxI</guid>
+      <pubDate>Mon, 07 Dec 2026 18:04:15 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/cdmextra/OH8Ac24gOxI.mp3" length="16535868" type="audio/mpeg" />
+      <itunes:duration>00:22:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/OH8Ac24gOxI/hqdefault.jpg" />
+      <ytp:channel>cdmextra</ytp:channel>
+    </item>
+    <item>
+      <title>¿Por qué el PETRÓLEO hizo RICA a NORUEGA y POBRE a VENEZUELA?</title>
+      <description>En 1950, Venezuela era más rica que Noruega. Ambos países contaban con enormes recursos petroleros, pero mientras Noruega acabó convirtiéndose en una de las economías más prósperas del mundo, Venezuela terminó sumida en una profunda crisis económica.
+
+Durante décadas se ha hablado de la maldición de los recursos naturales para explicar el fracaso de países como Venezuela. Pero ¿por qué Noruega consiguió escapar de esa supuesta maldición? ¿Fue realmente gracias a su fondo soberano o hay algo mucho más profundo detrás de su éxito?
+
+En este vídeo analizamos la historia económica de Noruega y Venezuela, los errores que compartieron, las decisiones que separaron sus caminos y el papel que desempeñaron sus instituciones en la gestión de la riqueza petrolera.
+
+¿Podría Venezuela haberse convertido en la Noruega de América Latina? ¿Y qué lecciones pueden aprender otros países ricos en recursos naturales de estas dos experiencias?
+
+BIBLIOGRAFÍA
+
+https://docs.google.com/document/d/1i-P6M6B3E4Fl21wV9iCf2YPD1EfTEt2E5_UaFkkqGWA/edit?usp=sharing</description>
+      <link>https://www.youtube.com/watch?v=fiL7lSvS-tM</link>
+      <guid isPermaLink="false">youtube:fiL7lSvS-tM</guid>
+      <pubDate>Sun, 06 Dec 2026 15:00:38 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/geekonomy/fiL7lSvS-tM.mp3" length="14468224" type="audio/mpeg" />
+      <itunes:duration>00:20:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/fiL7lSvS-tM/hqdefault.jpg" />
+      <ytp:channel>geekonomy</ytp:channel>
+    </item>
+    <item>
+      <title>¿Rompen RSA?... ¿ESTAMOS EN PELIGRO?</title>
+      <description>Amigos, esto va MUY en serio.
+
+OpenAI, Anthropic y las principales tecnológicas de Estados Unidos han dado la voz de alarma sobre los riesgos que supone la inteligencia artificial para nuestra seguridad digital.
+
+Hoy les cuento cómo funciona el cifrado RSA, por qué los números primos son tan importantes para la criptografía y cómo los avances de la IA podrían cambiar las reglas del juego.
+
+Nuestros bancos, contraseñas y datos personales… ¿Estamos preparados para lo que viene? ¿Podría la criptografía poscuántica ser la solución?
+
+¡Denle mucho al coco!
+
+-----------------------
+Edición: Ike Leal @ikefuti 
+https://www.instagram.com/ikefuti
+
+-----------------------
+🎼 El Club de la Tusa
+https://hthproductora.com/santaolalla
+📸 Instagram:
+https://www.instagram.com/jasantaolalla
+🤳TikTok:
+https://www.tiktok.com/@jasantaolalla
+🎙️ Por el Amor de Higgs:
+https://www.instagram.com/porelamordehiggs/
+🌌 La aventura del conocimiento:
+https://amautas.com/
+⚡ Date Un Voltio:
+https://www.youtube.com/channel/UCns-8DssCBba7M4nu7wk7Aw
+🥳 Date Un Show:
+https://www.youtube.com/channel/UCy0wRL70l-nAOvQHmO8i7ZQ
+📚 Date Un Libro:
+https://bit.ly/dateunlibro
+
+#InteligenciaArtificial #RSA #Ciberseguridad
+
+-----------------------
+ÍNDICE DE CAPÍTULOS:
+00:00 La madre de todos los sustos
+00:48 La nueva amenaza de la inteligencia artificial
+01:51 Bancos, criptomonedas y datos personales: ¿estamos protegidos?
+03:11 ¿Qué es el cifrado RSA y cómo funciona?
+03:21 Los números primos: la base de la criptografía
+04:17 ¿Qué son los números semiprimos?
+05:06 El problema matemático que protege Internet
+05:34 RSA-260: el desafío de factorizar grandes números
+06:47 ¿Cómo enviar un mensaje completamente privado?
+07:58 Código binario: cómo transformar información en números
+09:06 La magia del método RSA: clave pública y privada
+11:03 Cómo se cifra y descifra un mensaje con RSA
+13:03 ¿Qué pasaría si conseguimos romper el RSA?
+14:05 ¿Puede la computación cuántica romper el cifrado RSA?
+14:46 La IA, Elon Musk y los rumores sobre RSA
+15:11 El comunicado de las grandes tecnológicas
+15:49 Criptografía poscuántica: ¿estamos preparados?</description>
+      <link>https://www.youtube.com/watch?v=OvG6ef5butU</link>
+      <guid isPermaLink="false">youtube:OvG6ef5butU</guid>
+      <pubDate>Fri, 04 Dec 2026 21:57:31 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dateunvlog/OvG6ef5butU.mp3" length="12438510" type="audio/mpeg" />
+      <itunes:duration>00:17:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/OvG6ef5butU/hqdefault.jpg" />
+      <ytp:channel>dateunvlog</ytp:channel>
+    </item>
+    <item>
+      <title>Le di las cámaras a una IA (y ahora sé dónde está todo)</title>
+      <description>🤖 Apúntate en https://nategentile.com/t/ai-pro4/ para recibir las novedades de mis cursos de IA
+
+Publicidad. Vídeo en colaboración con HP.
+
+Le he dado a una IA las cámaras de la nave y ahora sabe dónde está cada caja. Cuando llega un paquete, la IA lee las etiquetas y lo mete en el inventario, un agente me avisa por WhatsApp con una nota de voz y, si alguien cambia una caja de sitio, las cámaras la encuentran y actualizan su ubicación. Todo corre en local, dentro de la HP ZGX Nano: el modelo, la web y el agente (WhatsApp, eso sí, necesita conexión).
+
+🔗 Si quieres saber más de la HP ZGX Nano: https://www.hp.com/es-es/workstations/zgx-nano-ai-station.html
+🔗 Consigue un descuento exclusivo de 300€ para la HP ZGX Nano: https://reinvent.hp.com/LP=15467
+🎬 El short: https://youtube.com/shorts/PFeFNHPnYIs
+
+LA HP ZGX NANO G1n AI STATION
+- Superchip NVIDIA GB10 Grace Blackwell: CPU Arm de 20 núcleos y GPU NVIDIA Blackwell
+- 128 GB de memoria unificada (nuestra unidad lleva un SSD de 4 TB)
+- NVIDIA DGX OS y la pila de software de IA de NVIDIA, integrada y diseñada para el desarrollo de IA
+- Refrigeración activa por aire
+- Se pueden conectar dos unidades con NVIDIA ConnectX para trabajar con modelos más grandes
+- Según país y configuración: versión sin Wi-Fi ni Bluetooth para entornos regulados, servicio DMR (te quedas el disco si hay que sustituirlo) y Advanced Exchange de 2 o 3 años
+
+LO QUE CORRE DENTRO
+- Modelo: Qwen3.8-27B (FP8), de Alibaba, con pesos abiertos, servido con vLLM
+- Aplicación de la nave: Django + base de datos + API REST
+- Agente: Hermes, con su propio número de WhatsApp; voz y transcripción en local
+
+OTRAS COSAS QUE SE PUEDEN MONTAR
+Avisos de cámaras de seguridad, asistentes sobre la documentación de tu empresa, inspección visual o automatizaciones que no quieres sacar a la nube. ¿Qué montarías tú? Te leo en los comentarios.
+
+CAPÍTULOS
+00:00 La IA encuentra la caja
+00:33 El problema: la nave y el almacén
+02:06 Del curso al proyecto
+02:31 La app de la nave: QR, foto y la IA lee la etiqueta
+04:38 El agente por WhatsApp
+06:08 Cómo funciona la aplicación
+07:06 La HP ZGX Nano
+08:20 ¿Qué es la IA local?
+11:29 Sin internet, la IA sigue funcionando
+11:45 IA local contra ChatGPT
+14:48 Hermes: el agente que vive en la caja
+17:17 Las cámaras: la IA encuentra la caja
+18:38 Otros usos y conclusión
+
+--------
+📚 Programa de formación de IA (próxima edición): https://nategentile.com
+
+Z by HP: https://www.youtube.com/zbyhp
+NVIDIA: https://www.youtube.com/user/nvidia
+
+#Publicidad #HP #ZGXNano #ZbyHP #NVIDIA #IAlocal</description>
+      <link>https://www.youtube.com/watch?v=06a0UbMgebo</link>
+      <guid isPermaLink="false">youtube:06a0UbMgebo</guid>
+      <pubDate>Thu, 03 Dec 2026 20:38:05 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/nategentile/06a0UbMgebo.mp3" length="15278856" type="audio/mpeg" />
+      <itunes:duration>00:21:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/06a0UbMgebo/hqdefault.jpg" />
+      <ytp:channel>nategentile</ytp:channel>
+    </item>
+    <item>
+      <title>La TRAMPA que ESCONDE el BOOM Petrolero de ARGENTINA</title>
+      <description>Argentina está viviendo un auténtico boom petrolero gracias a Vaca Muerta. El país produce más petróleo que nunca, recibe inversiones multimillonarias y tiene la oportunidad de solucionar uno de sus mayores problemas económicos históricos: la escasez de dólares.
+
+Sin embargo, detrás de este éxito se esconde una realidad mucho más compleja. La industria petrolera necesita cada vez menos trabajadores, el coste de vida en las regiones productoras se dispara y sus economías son cada vez más dependientes del precio del barril.
+
+En este vídeo analizamos la historia del petróleo argentino, el impacto económico y social de Vaca Muerta y las posibilidades que ofrece este recurso para transformar el futuro del país.
+
+¿Puede el petróleo hacer rica a Argentina? ¿O corre el riesgo de caer en la misma trampa económica en la que han caído tantas potencias petroleras?
+
+BIBLOGRAFÍA
+
+https://docs.google.com/document/d/1rg6_fXj5vQXykRaThmJ_BMYjlukd-VNzaVu3sNqsOAI/edit?usp=sharing</description>
+      <link>https://www.youtube.com/watch?v=wjaz1GPSlsk</link>
+      <guid isPermaLink="false">youtube:wjaz1GPSlsk</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:13 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/geekonomy/wjaz1GPSlsk.mp3" length="13976704" type="audio/mpeg" />
+      <itunes:duration>00:19:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/wjaz1GPSlsk/hqdefault.jpg" />
+      <ytp:channel>geekonomy</ytp:channel>
+    </item>
+    <item>
+      <title>Un NPC de GTA VI plantea una pregunta aterradora sobre nuestra existencia</title>
+      <description>¿Y si un NPC de GTA VI descubriera que vive en una simulación? Y, lo que es aún más inquietante… ¿y si nosotros también fuéramos NPCs?
+
+Una misteriosa casa en Belville esconde uno de los secretos más fascinantes de GTA 6. Un misterio que nos lleva desde los videojuegos hasta la hipótesis de la simulación de Nick Bostrom, la consciencia artificial, Matrix y la física cuántica.
+
+¿Podríamos vivir en un universo simulado sin saberlo? Amigos, esto va a estar MUY loco.
+
+-----------------------
+📚 Estudios mencionados en el vídeo:
+
+Nick Bostrom (2003) – Are You Living in a Computer Simulation?
+https://www.simulation-argument.com/simulation.html
+
+David Kipping (2020) – A Bayesian Approach to the Simulation Argument
+https://www.mdpi.com/2218-1997/6/8/109
+
+-----------------------
+Edición: Ike Leal @ikefuti 
+https://www.instagram.com/ikefuti
+
+-----------------------
+🎼 El Club de la Tusa
+https://hthproductora.com/santaolalla
+📸 Instagram:
+https://www.instagram.com/jasantaolalla
+🤳TikTok:
+https://www.tiktok.com/@jasantaolalla
+🎙️ Por el Amor de Higgs:
+https://www.instagram.com/porelamordehiggs/
+🌌 La aventura del conocimiento:
+https://amautas.com/
+⚡ Date Un Voltio:
+https://www.youtube.com/channel/UCns-8DssCBba7M4nu7wk7Aw
+🥳 Date Un Show:
+https://www.youtube.com/channel/UCy0wRL70l-nAOvQHmO8i7ZQ
+📚 Date Un Libro:
+https://bit.ly/dateunlibro
+
+#GTA6 #TeoriaDeLaSimulacion #Ciencia
+
+-----------------------
+ÍNDICE DE CAPÍTULOS:
+00:00 ¿Y si tú también fueras un NPC?
+00:48 El misterio de la casa de las palmeras en GTA VI
+01:55 ¿Cómo sabemos que nuestra realidad es real?
+03:27 Matrix: ¿podría hacerse realidad?
+04:23 ¿Puede un NPC desarrollar consciencia?
+05:09 Las tres condiciones para crear una realidad simulada
+07:57 Descartes y la duda sobre nuestra existencia
+10:13 George Berkeley: ¿existe realmente la materia?
+12:59 Nick Bostrom y la hipótesis de la simulación
+14:25 ¿Qué probabilidad hay de que vivamos en una simulación?
+16:28 ¿Es el universo computable?
+20:24 Física cuántica: ¿vivimos en un universo digital?
+22:21 Stephen Wolfram: el universo como algoritmo
+22:58 ¿Y si la realidad estuviera hecha de información?
+24:24 ¿Podríamos crear un universo en un laboratorio?
+25:30 Agujeros negros y universos paralelos
+26:24 El cerebro de Boltzmann: la hipótesis más inquietante
+28:15 Conspiraciones, escepticismo y pensamiento crítico
+29:14 Reflexión final y despedida</description>
+      <link>https://www.youtube.com/watch?v=xrHOTb_r_fc</link>
+      <guid isPermaLink="false">youtube:xrHOTb_r_fc</guid>
+      <pubDate>Wed, 02 Dec 2026 21:17:23 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dateunvlog/xrHOTb_r_fc.mp3" length="21467369" type="audio/mpeg" />
+      <itunes:duration>00:29:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/xrHOTb_r_fc/hqdefault.jpg" />
+      <ytp:channel>dateunvlog</ytp:channel>
+    </item>
+    <item>
+      <title>¿La IA ha acabado con las matemáticas?</title>
+      <description>¿Estamos asistiendo al final de las matemáticas tal y como las conocemos o al comienzo de una nueva edad de oro?
+
+Los avances de la inteligencia artificial están provocando una auténtica revolución en la comunidad matemática. Mientras algunos viven este momento con preocupación, otros ven en él una oportunidad extraordinaria.
+
+En este vídeo, grabado a finales de noviembre de 2026, reflexionamos sobre los avances de la IA, sus implicaciones para la investigación matemática, cómo están cambiando nuestra forma de trabajar y qué papel tendrán los matemáticos en el futuro.
+
+¿Cambiará la inteligencia artificial nuestra manera de hacer matemáticas? ¿Qué papel tendrán la creatividad y la intuición humanas? ¿Estamos ante el final de una época o ante el principio de algo fascinante?
+
+Un vídeo que pretende ser también testigo de un momento histórico para las matemáticas.
+
+#Matemáticas #InteligenciaArtificial #IA #Derivando
+
+Imágenes de Wikimedia Commons usadas en este vídeo:
+· Levent Alpöge — foto: Marlene Ruf / MFO, CC BY-SA 2.0 DE
+· Tristan Buckmaster — foto: Petra Lein, CC BY 4.0
+· Bernhard Riemann — retrato: August Weger, dominio público
+· Ilustración digital en Krita — David Revoy (Deevad), CC BY-SA 3.0
+· Partitura de J. J. Fux, «La corona d'Arianna» — dominio público
+· Equipo de grabación casero — Subhashish Panigrahi, CC BY-SA 4.0
+· Diccionarios bilingües — LinguistAtLarge, CC BY-SA 3.0
+· Proteína triosa fosfato isomerasa — Jane Richardson, CC BY 3.0
+· Calle de vórtices de Kármán (imagen de satélite) — CSU/CIRA y NOAA, dominio público
+· Partida de go — Dietmar Rabich, CC BY-SA 4.0
+· Programador — Unsplash, CC0
+· Bolsa de Fráncfort — Ank Kumar, CC BY-SA 4.0
+· Clase de matemáticas en la Universidad Tecnológica de Helsinki — dominio público
+
+Capturas de webs: github.com, claymath.org, terrytao.wordpress.com
+
+¡Suscríbete
+ al canal para no perderte más secretos matemáticos!
+
+Sígueme en redes sociales:
+
+Twitter: @edusadeci
+Instagram: @eduardosdc
+Facebook: https://www.facebook.com/DerivandoYouTube 
+
+¡Nos vemos y sigamos explorando el mundo de las matemáticas juntos!</description>
+      <link>https://www.youtube.com/watch?v=e0MuorbiZ5s</link>
+      <guid isPermaLink="false">youtube:e0MuorbiZ5s</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:22 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/derivando/e0MuorbiZ5s.mp3" length="16920495" type="audio/mpeg" />
+      <itunes:duration>00:23:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/e0MuorbiZ5s/hqdefault.jpg" />
+      <ytp:channel>derivando</ytp:channel>
+    </item>
   </channel>
 </rss>
