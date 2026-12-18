@@ -1,0 +1,197 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ytp="urn:youtube-podcast-publisher:1" version="2.0">
+  <channel>
+    <title>Supersónicos Anónimos</title>
+    <link>https://www.youtube.com/channel/UCfyyZJ87K12yGPvV3giE9rA</link>
+    <description>Podcast sobre aeronáutica, exploración espacial y ciencia.</description>
+    <language>es</language>
+    <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Thu, 17 Dec 2026 17:00:13 GMT</lastBuildDate>
+    <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>YouTube Podcast Publisher</itunes:author>
+    <itunes:summary>Podcast sobre aeronáutica, exploración espacial y ciencia.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://i1.ytimg.com/vi/XQUKNOeGeMo/hqdefault.jpg" />
+    <image>
+      <url>https://i1.ytimg.com/vi/XQUKNOeGeMo/hqdefault.jpg</url>
+      <title>Supersónicos Anónimos</title>
+      <link>https://www.youtube.com/channel/UCfyyZJ87K12yGPvV3giE9rA</link>
+    </image>
+    <item>
+      <title>ChatGPT, Claude, Gemini o Grok: cuál usar para cada cosa</title>
+      <description>ChatGPT, Claude, Gemini o Grok: si solo pudieras pagar una inteligencia artificial, ¿cuál elegirías? DotCSV se moja y las ordena de mejor a peor.
+
+🎙️ Episodio completo con DotCSV: https://youtu.be/Fi7PYxdEIZs
+▶️ Su canal: https://www.youtube.com/@DotCSV
+
+Charlamos con Carlos Santana, DotCSV, ingeniero informático y divulgador de inteligencia artificial, sobre en qué destaca cada modelo: cuál va mejor para uso general, cuál para programar y hacer animaciones, cuál genera las mejores imágenes y por qué Google lo tiene todo para ganar esta carrera.
+
+Grabado el 30 de noviembre de 2026, antes de que saliera GPT-6.3: en este mundillo todo cambia en semanas.
+
+¿Y tú, con cuál te quedas? Te leemos en comentarios.
+
+Capítulos
+0:00 ¿Para qué usar cada IA?
+0:45 ChatGPT, el generalista
+2:05 Claude: sin imágenes, pero muy fuerte en animación
+4:12 ChatGPT frente a Claude
+5:00 Gemini: Google lo tiene todo para ganar
+6:26 Google ha vuelto: Gemini 4
+8:25 ¿Cuál genera mejores imágenes?
+9:05 Si solo pudieras pagar una
+9:50 ¿Y Grok?
+
+Fotos de las miniaturas:
+Jernej Furman / Wikimedia Commons, CC BY 2.0 (modificada)
+Anthony Quintano / Wikimedia Commons, CC BY 2.0
+
+#ChatGPT #Claude #Gemini</description>
+      <link>https://www.youtube.com/watch?v=XQUKNOeGeMo</link>
+      <guid isPermaLink="false">youtube:XQUKNOeGeMo</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:13 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/XQUKNOeGeMo.mp3" length="8053073" type="audio/mpeg" />
+      <itunes:duration>00:11:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/XQUKNOeGeMo/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
+    <item>
+      <title>Los Drones han cambiado la Guerra para Siempre. Experto lo Explica</title>
+      <description>No es lo mismo un pequeño FPV que un MQ-9 Reaper. Los drones han cambiado la guerra en Ucrania y en Oriente Medio, pero hay algo que todavía no pueden sustituir.
+
+🎙️ Episodio completo con Juanjo Fernández: https://youtu.be/RYHCNiPRg7M
+📖 Su libro, «Las claves de la guerra»: https://arpaeditores.com/products/las-claves-de-la-guerra
+
+Charlamos con Juanjo Fernández, ingeniero industrial, analista de defensa y escritor, sobre los tipos de drones militares (reconocimiento, ataque y kamikazes como el Shahed), el concepto sensor-to-shooter, cómo se defiende un barco de un ataque de saturación y la guerra económica de derribar drones baratos con misiles carísimos.
+
+¿Crees que los drones acabarán sustituyendo a los pilotos? Te leemos en comentarios.
+
+Capítulos
+0:00 No todos los drones son iguales: del FPV al MQ-9 Reaper
+0:48 Drones de reconocimiento y drones kamikaze
+2:09 Sensor-to-shooter: el que detecta, ataca
+3:32 Ataques de saturación: un concepto muy viejo
+4:39 La doctrina soviética y la defensa de la OTAN
+7:26 Misiles caros contra drones baratos: la guerra económica
+8:23 El arma que frenará los enjambres de drones
+9:32 Los Shahed, las V-1 del siglo XXI
+10:59 ¿Qué nunca podrá hacer un dron?
+12:11 Comunicaciones contra armas autónomas
+13:45 Por qué el futuro será tripulado y no tripulado
+
+#Drones #Ucrania #Defensa</description>
+      <link>https://www.youtube.com/watch?v=MPmuV8PFu_E</link>
+      <guid isPermaLink="false">youtube:MPmuV8PFu_E</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:36 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/MPmuV8PFu_E.mp3" length="10461145" type="audio/mpeg" />
+      <itunes:duration>00:14:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/MPmuV8PFu_E/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
+    <item>
+      <title>La Razón por la que Estados Unidos no Vende el F-35 a Turquía</title>
+      <description>Ningún avión es invisible al radar. El verdadero secreto del F-35 no es que su firma radar sea baja, sino cuánto de baja. Y por eso Estados Unidos no quiere que vuele cerca de los S-400 rusos de Turquía.
+
+🎙️ Episodio completo con Juanjo Fernández: https://youtu.be/RYHCNiPRg7M
+📖 Su libro, «Las claves de la guerra»: https://arpaeditores.com/products/las-claves-de-la-guerra
+
+Charlamos con Juanjo Fernández, ingeniero industrial, analista de defensa y escritor, sobre cómo funciona de verdad la tecnología stealth, para qué sirve el reflector de radar que llevan los F-35 en sus vuelos normales, cómo usa Israel el F-35 para «abrir la puerta» en Irán y qué riesgo asume un país cada vez que usa sus armas más secretas.
+
+¿Crees que alguien conoce ya la firma radar del F-35? Te leemos en comentarios.
+
+Capítulos
+0:00 El avión invisible no existe
+0:43 Qué es la firma radar de un avión
+1:52 El problema del radar: saber qué buscar
+3:09 El gran secreto del F-35
+5:16 Por qué un Eurofighter o un Rafale nunca serán stealth
+6:45 Por qué EE. UU. no vende el F-35 a Turquía
+7:34 El reflector que delata al F-35 a propósito
+9:00 Turquía y los S-400 rusos
+12:23 ¿Tiene Irán la firma radar del F-35?
+13:36 Cómo Israel usa el F-35 para «abrir la puerta»
+15:31 ¿Y si derriban uno? El riesgo de usar armas secretas
+17:31 De la mira Norden a Enigma: la guerra es asumir riesgos
+
+#F35 #Stealth #Aviacion</description>
+      <link>https://www.youtube.com/watch?v=3_nah0UcAg8</link>
+      <guid isPermaLink="false">youtube:3_nah0UcAg8</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:33 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/3_nah0UcAg8.mp3" length="13539414" type="audio/mpeg" />
+      <itunes:duration>00:18:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/3_nah0UcAg8/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
+    <item>
+      <title>Así serán los Cazas del Futuro</title>
+      <description>Los cazas del futuro no volarán solos: irán escoltados por drones armados que harán de señuelo, de sensor y de arsenal volante. Pero eso no jubila a los aviones de generaciones anteriores.
+
+🎙️ Episodio completo con Juanjo Fernández: https://youtu.be/RYHCNiPRg7M
+📖 Su libro, «Las claves de la guerra»: https://arpaeditores.com/products/las-claves-de-la-guerra
+
+Hablamos con Juanjo Fernández, ingeniero industrial, analista de defensa y escritor, del combate colaborativo entre aviones tripulados y no tripulados, de la carrera sin fin entre el stealth y los radares, y de por qué Estados Unidos sigue comprando F-15 en plena era del F-35.
+
+¿Crees que llegaremos a ver cazas sin piloto? Te leemos en comentarios.
+
+Capítulos
+0:00 ¿Cómo serán los cazas del futuro?
+0:28 Combate colaborativo: cazas tripulados y drones
+1:06 ¿Una guerra solo de drones? Lo que sí y lo que no
+1:56 Drones escolta: señuelos y vectores de ataque
+3:08 La lanza y el escudo: stealth contra radar
+3:54 Engañar al enemigo: la guerra electrónica
+4:16 ¿Por qué EE. UU. sigue comprando F-15?
+5:20 Lo que manda es la misión, no el avión
+6:06 La lección de la Guerra Fría: gana quien tiene más aviones
+
+Foto: Jack Eckersley / Wikimedia Commons, OGL v1.0
+
+#Cazas #SextaGeneracion #Aviacion</description>
+      <link>https://www.youtube.com/watch?v=0on0cZrWosY</link>
+      <guid isPermaLink="false">youtube:0on0cZrWosY</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:07 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/0on0cZrWosY.mp3" length="5316799" type="audio/mpeg" />
+      <itunes:duration>00:07:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/0on0cZrWosY/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
+    <item>
+      <title>Historia de la aviación de combate: de la Primera Guerra Mundial al caza multirol</title>
+      <description>Los primeros aviones militares no llevaban armas: servían para mirar. En poco más de un siglo pasamos de la fotografía aérea a cazas capaces de hacer todas las misiones a la vez.
+
+🎙️ Episodio completo con Juanjo Fernández: https://youtu.be/RYHCNiPRg7M
+📖 Su libro, «Las claves de la guerra»: https://arpaeditores.com/products/las-claves-de-la-guerra
+
+Repasamos con Juanjo Fernández, ingeniero industrial, piloto de veleros, analista de defensa y escritor, la evolución de la aviación militar: el nacimiento del combate aéreo en la Primera Guerra Mundial, las operaciones coordinadas de la Segunda, los duelos entre el MiG-15 y el F-86 Sabre en Corea, la llegada de los misiles y por qué hoy casi todos los países vuelan un único caza multirol.
+
+¿Cuál es para ti el caza más importante de la historia? Te leemos en comentarios.
+
+Capítulos
+0:00 Cómo nace la aviación militar
+0:59 El avión, los ojos del general
+2:32 La fotografía aérea lo cambia todo
+3:03 El nacimiento del combate aéreo en la Primera Guerra Mundial
+3:51 Segunda Guerra Mundial: operaciones coordinadas
+4:44 Corea: MiG-15 contra F-86 Sabre
+5:28 Llega el misil: combate más allá del alcance visual
+5:51 De la especialización al caza multirol
+7:05 Por qué hoy casi todos los países tienen un solo caza
+
+Foto: TMWolf / Wikimedia Commons, CC BY-SA 2.0
+
+#Aviacion #HistoriaMilitar #Cazas</description>
+      <link>https://www.youtube.com/watch?v=4-_5zLqURjA</link>
+      <guid isPermaLink="false">youtube:4-_5zLqURjA</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:31 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/4-_5zLqURjA.mp3" length="5746565" type="audio/mpeg" />
+      <itunes:duration>00:07:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/4-_5zLqURjA/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
+  </channel>
+</rss>
