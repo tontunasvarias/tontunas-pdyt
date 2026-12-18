@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ytp="urn:youtube-podcast-publisher:1" version="2.0">
+  <channel>
+    <title>HolaMundo</title>
+    <link>https://www.youtube.com/channel/UC4FHiPgS1KXkUMx3dxBUtPg</link>
+    <description>Programación, desarrollo de software, inteligencia artificial y tecnología.</description>
+    <language>es</language>
+    <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Mon, 14 Dec 2026 13:00:04 GMT</lastBuildDate>
+    <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/holamundo/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>YouTube Podcast Publisher</itunes:author>
+    <itunes:summary>Programación, desarrollo de software, inteligencia artificial y tecnología.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://i3.ytimg.com/vi/foTmvzJ5NKo/hqdefault.jpg" />
+    <image>
+      <url>https://i3.ytimg.com/vi/foTmvzJ5NKo/hqdefault.jpg</url>
+      <title>HolaMundo</title>
+      <link>https://www.youtube.com/channel/UC4FHiPgS1KXkUMx3dxBUtPg</link>
+    </image>
+    <item>
+      <title>De desarrollador a Forward Deployed Engineer: Qué aprender el 2027?</title>
+      <description>¿Qué es un Forward Deployed Engineer (FDE) y qué está pasando con este rol en Latinoamérica y España? En diciembre de 2024 casi nadie lo buscaba; hoy es una categoría propia. En este video te muestro de dónde viene, quién está contratando, cuánto se paga, qué piden realmente los avisos y cómo puedes empezar a prepararte esta misma semana.
+
+🎄 NAVIDAD EN ACADEMIA HOLA MUNDO
+40% de descuento en la suscripción de por vida y en los cursos individuales, solo hasta el 26 de diciembre.
+
+Cupón: SANTA2026
+👉 https://academia.holamundo.io
+
+⏱️ CAPÍTULOS
+00:00 El rol que nadie buscaba
+00:37 ¿Qué es un Forward Deployed Engineer?
+01:30 ¿Por qué está explotando ahora?
+02:21 Cómo creció el rol en el mundo
+03:32 Quién contrata y cuánto se paga en EE. UU.
+04:02 El FDE en Latinoamérica
+05:00 El FDE en España
+06:16 Qué conocimientos piden
+07:03 Las 3 capas: ingeniería, IA aplicada y negocio
+09:21 Seguridad, inglés y viajes
+09:46 El "entry level" que no es entry level
+10:04 Conclusiones: LatAm 2025–2026
+11:34 Cómo empezar esta semana
+
+📚 FUENTES (consultadas el 11 de diciembre de 2026)
+• Plank, State of FDE 2026: https://joinplank.com/state-of-fde
+• Plank, censo de 1.111 roles: https://joinplank.com/fde-job-market
+• Dexity, FDE Jobs Data 2026: https://dexity.com/intel/fde-jobs-data-2026
+• FDE Spain: https://www.fdespain.com/
+• awesome-remote-latam: https://github.com/dvljobs/awesome-remote-latam
+• Henry, FDE en LATAM: https://www.soyhenry.com/blog/forward-deployed-engineer-que-es-y-como-serlo-en-latam
+• Perspective, 2026 FDE Hiring Trends: https://getperspective.ai/blog/2026-fde-hiring-trends-what-1000-job-posts-reveal
+
+Las cifras de LatAm y España vienen de agregadores: tómalas como una dirección, no como el total del mercado.
+
+💬 ¿En qué país estás y qué ofertas de FDE has visto? Déjamelo en los comentarios.
+
+#ForwardDeployedEngineer #FDE #InteligenciaArtificial #Programacion #HolaMundo
+
+⭐️ Todos mis libros ⭐️
+https://www.amazon.com/stores/Nicolas-Schurmann/author/B0DFWS1DX3</description>
+      <link>https://www.youtube.com/watch?v=foTmvzJ5NKo</link>
+      <guid isPermaLink="false">youtube:foTmvzJ5NKo</guid>
+      <pubDate>Mon, 14 Dec 2026 13:00:04 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/holamundo/foTmvzJ5NKo.mp3" length="8933922" type="audio/mpeg" />
+      <itunes:duration>00:12:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/foTmvzJ5NKo/hqdefault.jpg" />
+      <ytp:channel>holamundo</ytp:channel>
+    </item>
+  </channel>
+</rss>
