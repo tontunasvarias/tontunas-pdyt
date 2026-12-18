@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ytp="urn:youtube-podcast-publisher:1" version="2.0">
+  <channel>
+    <title>Nate Gentile</title>
+    <link>https://www.youtube.com/channel/UC36xmz34q02JYaZYKrMwXng</link>
+    <description>Hardware, informática, ordenadores y tecnología.</description>
+    <language>es</language>
+    <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Mon, 14 Dec 2026 22:08:49 GMT</lastBuildDate>
+    <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/nategentile/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>YouTube Podcast Publisher</itunes:author>
+    <itunes:summary>Hardware, informática, ordenadores y tecnología.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://i3.ytimg.com/vi/RFyozYt443U/hqdefault.jpg" />
+    <image>
+      <url>https://i3.ytimg.com/vi/RFyozYt443U/hqdefault.jpg</url>
+      <title>Nate Gentile</title>
+      <link>https://www.youtube.com/channel/UC36xmz34q02JYaZYKrMwXng</link>
+    </image>
+    <item>
+      <title>GTA 6 ya funciona en PC. ¿Cómo es posible?</title>
+      <description>💻 Apúntate a mi programa de formación Aprende a programar en la era de la IA ➞ https://mastermind.ac/mastermind-pro/aprende-a-programar
+La IA ya escribe código. Aquí aprendes a entenderlo, comprobarlo y arreglarlo: 10 semanas, clases en directo conmigo, correcciones del equipo de profesores y proyecto final. Desde cero y en castellano.
+
+Mi libro ENTIENDE LA TECNOLOGÍA ➞ https://amzn.to/3Z2dcrP
+
+Series de este canal:
+🖥️ Montaje PCs ➞ https://bit.ly/30OCj3M
+💾 Divulgación Informática ➞ https://bit.ly/3nx4Ch2
+⚙️ Videos de Hardware ➞ https://bit.ly/3nxTGzE
+🧰 PC Modding ➞ https://bit.ly/34DeY6o
+⌨️ Guías Teclados Mecánicos ➞ https://bit.ly/2Gxz7Tz
+🖱️ Guías Mouse de Gaming ➞ https://bit.ly/3nGFRzh
+💻 Portátiles ➞ https://bit.ly/3jFUxvX
+🎧 Auriculares para jugar ➞ https://bit.ly/3iL1jzg
+👁️‍🗨️ Retro PC ➞ https://bit.ly/2GFq1Ec
+⚗️ Nate Labs ➞ https://bit.ly/30P6Grc
+
+Redes Sociales:
+📷 Instagram ➞ https://instagram.com/nategentile7
+🐦 Twitter ➞ https://twitter.com/nategentile7
+🔴 Twitch ➞ https://twitch.tv/nategentile7</description>
+      <link>https://www.youtube.com/watch?v=RFyozYt443U</link>
+      <guid isPermaLink="false">youtube:RFyozYt443U</guid>
+      <pubDate>Mon, 14 Dec 2026 22:08:49 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/nategentile/RFyozYt443U.mp3" length="19158667" type="audio/mpeg" />
+      <itunes:duration>00:26:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/RFyozYt443U/hqdefault.jpg" />
+      <ytp:channel>nategentile</ytp:channel>
+    </item>
+    <item>
+      <title>Le di las cámaras a una IA (y ahora sé dónde está todo)</title>
+      <description>🤖 Apúntate en https://nategentile.com/t/ai-pro4/ para recibir las novedades de mis cursos de IA
+
+Publicidad. Vídeo en colaboración con HP.
+
+Le he dado a una IA las cámaras de la nave y ahora sabe dónde está cada caja. Cuando llega un paquete, la IA lee las etiquetas y lo mete en el inventario, un agente me avisa por WhatsApp con una nota de voz y, si alguien cambia una caja de sitio, las cámaras la encuentran y actualizan su ubicación. Todo corre en local, dentro de la HP ZGX Nano: el modelo, la web y el agente (WhatsApp, eso sí, necesita conexión).
+
+🔗 Si quieres saber más de la HP ZGX Nano: https://www.hp.com/es-es/workstations/zgx-nano-ai-station.html
+🔗 Consigue un descuento exclusivo de 300€ para la HP ZGX Nano: https://reinvent.hp.com/LP=15467
+🎬 El short: https://youtube.com/shorts/PFeFNHPnYIs
+
+LA HP ZGX NANO G1n AI STATION
+- Superchip NVIDIA GB10 Grace Blackwell: CPU Arm de 20 núcleos y GPU NVIDIA Blackwell
+- 128 GB de memoria unificada (nuestra unidad lleva un SSD de 4 TB)
+- NVIDIA DGX OS y la pila de software de IA de NVIDIA, integrada y diseñada para el desarrollo de IA
+- Refrigeración activa por aire
+- Se pueden conectar dos unidades con NVIDIA ConnectX para trabajar con modelos más grandes
+- Según país y configuración: versión sin Wi-Fi ni Bluetooth para entornos regulados, servicio DMR (te quedas el disco si hay que sustituirlo) y Advanced Exchange de 2 o 3 años
+
+LO QUE CORRE DENTRO
+- Modelo: Qwen3.8-27B (FP8), de Alibaba, con pesos abiertos, servido con vLLM
+- Aplicación de la nave: Django + base de datos + API REST
+- Agente: Hermes, con su propio número de WhatsApp; voz y transcripción en local
+
+OTRAS COSAS QUE SE PUEDEN MONTAR
+Avisos de cámaras de seguridad, asistentes sobre la documentación de tu empresa, inspección visual o automatizaciones que no quieres sacar a la nube. ¿Qué montarías tú? Te leo en los comentarios.
+
+CAPÍTULOS
+00:00 La IA encuentra la caja
+00:33 El problema: la nave y el almacén
+02:06 Del curso al proyecto
+02:31 La app de la nave: QR, foto y la IA lee la etiqueta
+04:38 El agente por WhatsApp
+06:08 Cómo funciona la aplicación
+07:06 La HP ZGX Nano
+08:20 ¿Qué es la IA local?
+11:29 Sin internet, la IA sigue funcionando
+11:45 IA local contra ChatGPT
+14:48 Hermes: el agente que vive en la caja
+17:17 Las cámaras: la IA encuentra la caja
+18:38 Otros usos y conclusión
+
+--------
+📚 Programa de formación de IA (próxima edición): https://nategentile.com
+
+Z by HP: https://www.youtube.com/zbyhp
+NVIDIA: https://www.youtube.com/user/nvidia
+
+#Publicidad #HP #ZGXNano #ZbyHP #NVIDIA #IAlocal</description>
+      <link>https://www.youtube.com/watch?v=06a0UbMgebo</link>
+      <guid isPermaLink="false">youtube:06a0UbMgebo</guid>
+      <pubDate>Thu, 03 Dec 2026 20:38:05 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/nategentile/06a0UbMgebo.mp3" length="15278856" type="audio/mpeg" />
+      <itunes:duration>00:21:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/06a0UbMgebo/hqdefault.jpg" />
+      <ytp:channel>nategentile</ytp:channel>
+    </item>
+  </channel>
+</rss>
