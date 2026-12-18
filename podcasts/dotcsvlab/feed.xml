@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ytp="urn:youtube-podcast-publisher:1" version="2.0">
+  <channel>
+    <title>DotCSV Lab</title>
+    <link>https://www.youtube.com/channel/UCOTko-zmnQTcOxSRdg5_uOQ</link>
+    <description>Noticias, herramientas y análisis de inteligencia artificial.</description>
+    <language>es</language>
+    <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Tue, 15 Dec 2026 18:37:52 GMT</lastBuildDate>
+    <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dotcsvlab/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>YouTube Podcast Publisher</itunes:author>
+    <itunes:summary>Noticias, herramientas y análisis de inteligencia artificial.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://i3.ytimg.com/vi/bdr2ttnrrq8/hqdefault.jpg" />
+    <image>
+      <url>https://i3.ytimg.com/vi/bdr2ttnrrq8/hqdefault.jpg</url>
+      <title>DotCSV Lab</title>
+      <link>https://www.youtube.com/channel/UCOTko-zmnQTcOxSRdg5_uOQ</link>
+    </image>
+    <item>
+      <title>¡IMPRESIONANTE SKYDIVE y GPT ASTRA 6.3! OpenAI vuelve a la carga</title>
+      <description>OpenAI se ha propuesto terminar el año por todo lo alto con su nuevo modelo GPT 6.3 Astra y su nuevo sistema Skydive.
+
+🔴 Mi canal principal (DotCSV) https://www.youtube.com/c/dotcsv
+🏝️ GTA Las Palmas: https://alisio-las-palmas.dotcsv.chatgpt.site/?modo=ligero
+
+-- ¡MÁS DOTCSV! ---
+
+📸 Instagram : https://www.instagram.com/dotcsv/
+💸 Patreon : https://www.patreon.com/dotcsv
+👾 Twitch!!! : https://www.twitch.tv/dotcsv
+🐥 Twitter : https://twitter.com/dotCSV
+
+-- CAPÍTULOS ---
+
+00:00 Introducción
+01:43 Probamos Skydive (navegación)
+04:49 Probamos Skydive (edición de vídeo)
+08:31 Probamos Skydive (modelado 3D)
+10:04 Reflexión sobre Skydive
+14:27 Analizando GPT 6.3 Astra
+17:13 Probamos GPT 6.3 Astra (animación 3D)
+25:56 Probamos la multimodalidad nativa de GPT 6.3
+32:44 GTA Las Palmas
+39:32 Conclusión</description>
+      <link>https://www.youtube.com/watch?v=bdr2ttnrrq8</link>
+      <guid isPermaLink="false">youtube:bdr2ttnrrq8</guid>
+      <pubDate>Tue, 15 Dec 2026 18:37:52 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dotcsvlab/bdr2ttnrrq8.mp3" length="29892799" type="audio/mpeg" />
+      <itunes:duration>00:41:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/bdr2ttnrrq8/hqdefault.jpg" />
+      <ytp:channel>dotcsvlab</ytp:channel>
+    </item>
+  </channel>
+</rss>
