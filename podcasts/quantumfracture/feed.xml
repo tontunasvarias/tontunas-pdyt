@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ytp="urn:youtube-podcast-publisher:1" version="2.0">
+  <channel>
+    <title>QuantumFracture</title>
+    <link>https://www.youtube.com/channel/UCbdSYaPD-lr1kW27UJuk8Pw</link>
+    <description>Divulgación científica, física y curiosidades del universo.</description>
+    <language>es</language>
+    <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Thu, 17 Dec 2026 19:00:01 GMT</lastBuildDate>
+    <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/quantumfracture/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>YouTube Podcast Publisher</itunes:author>
+    <itunes:summary>Divulgación científica, física y curiosidades del universo.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://i4.ytimg.com/vi/K1sDkV4oqWg/hqdefault.jpg" />
+    <image>
+      <url>https://i4.ytimg.com/vi/K1sDkV4oqWg/hqdefault.jpg</url>
+      <title>QuantumFracture</title>
+      <link>https://www.youtube.com/channel/UCbdSYaPD-lr1kW27UJuk8Pw</link>
+    </image>
+    <item>
+      <title>¿Puede el Universo DESINTEGRARSE? Estamos Más Cerca de Saberlo</title>
+      <description>¿Puede el universo desintegrarse espontáneamente y arrasar con todo? Suena raro, pero el vacío que nos rodea podría ser más inestable de lo que pensamos: una burbuja podría acabar con los átomos a su paso. Y además estamos más cerca de averiguar si es nuestro caso.
+
+⚛️No te pierdas ningún vídeo: solo tienes que... SUSCRIBIRTE, ¡es GRATIS!: https://www.youtube.com/user/QuantumFracture
+🐦¡Sígueme en X! https://x.com/QuantumFracture
+📘¡Y también en FACEBOOK! https://www.facebook.com/QuantumFracture
+📱¡Ahora en TikTok! https://www.tiktok.com/@thequantumfracture
+📸¡Y (sí, como no) también en INSTAGRAM! https://instagram.com/quantumfracture/
+🌐¡Nuestra nueva web! https://quantumfracture.es/
+
+✊¡HAZTE MIEMBRO DE QF! https://www.youtube.com/user/QuantumFracture/join
+
+¿Funcionan los trucos de tu cuñao para engañar a un radar? Te lo contamos en el canal del Centro Español de Metrología → https://www.youtube.com/watch?v=bA0x9fj31PI
+
+Fuentes y referencias: https://drive.google.com/file/d/1FWECLwBz-srmzTJKJ_Z7NbPIV2F_Ng1H/view?usp=sharing
+
+Las animaciones aquí mostradas no pretenden ser precisas, sino mostrar aspectos cualitativos. Tienen propósitos educativos.</description>
+      <link>https://www.youtube.com/watch?v=K1sDkV4oqWg</link>
+      <guid isPermaLink="false">youtube:K1sDkV4oqWg</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:01 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/quantumfracture/K1sDkV4oqWg.mp3" length="10479953" type="audio/mpeg" />
+      <itunes:duration>00:14:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/K1sDkV4oqWg/hqdefault.jpg" />
+      <ytp:channel>quantumfracture</ytp:channel>
+    </item>
+    <item>
+      <title>La Ciencia Ha Cambiado Para Siempre</title>
+      <description>Yang–Mills, La hipótesis de Riemann, P frente a NP… La IA está sacudiendo algunos de los problemas más difíciles de las matemáticas. ¿Qué se ha demostrado realmente y qué sigue pendiente? Vamos a entender qué significa eso de Lean y a hablar con tres físicos teóricos sobre cómo la IA está cambiando su forma de investigar.
+
+⚛️No te pierdas ningún vídeo: solo tienes que... SUSCRIBIRTE, ¡es GRATIS!: https://www.youtube.com/user/QuantumFracture
+🐦¡Sígueme en X! https://x.com/QuantumFracture
+📘¡Y también en FACEBOOK! https://www.facebook.com/QuantumFracture
+📱¡Ahora en TikTok! https://www.tiktok.com/@thequantumfracture
+📸¡Y (sí, como no) también en INSTAGRAM! https://instagram.com/quantumfracture/
+🌐¡Nuestra nueva web! https://quantumfracture.es/
+
+✊¡HAZTE MIEMBRO DE QF! https://www.youtube.com/user/QuantumFracture/join
+
+00:00 Introducción
+04:36 ¿Qué es Lean?
+09:16 Yang-Mills
+19:40 IA y ciencia
+25:23 P vs. NP
+36:30 Peligros de la IA
+40:19 La Hipótesis de Riemann
+47:13 Epílogo
+
+El comité explica hasta dónde llega la prueba de OpenAI de Yang-Mills y qué queda por demostrar.
+https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf
+
+El algoritmo de OpenAI para resolver un poco más rápido el problema de las facturas.
+https://github.com/openai/math/blob/main/preprints/Subset-Sum-in-Time-2-power-0-49n-October-4-2026/subset-sum.pdf
+
+Así atacaron OpenAI y Anthropic la hipótesis del tiempo exponencial con el problema de las tartas (3-SAT).
+https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf
+https://hexagonmath.org/2610.00577
+
+Qué cambia en la práctica para la criptografía poscuántica, según el centro británico de ciberseguridad.
+https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_0.pdf#page=1
+
+La nota en la que Alpöge cuenta cómo llegó a la prueba de Riemann con Claude.
+https://alpo.ge/remark.pdf
+
+Una guía de Rubinstein para seguir la estrategia de la prueba sin leer todo el código de Lean.
+https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf
+
+Aquí se puede seguir la revisión en Lean del manuscrito de Masullo.
+https://github.com/mccorvie/riemann-masullo/blob/main/README.md
+
+Las animaciones aquí mostradas no pretenden ser precisas, sino mostrar aspectos cualitativos. Tienen propósitos educativos.</description>
+      <link>https://www.youtube.com/watch?v=yoFANyCwIbo</link>
+      <guid isPermaLink="false">youtube:yoFANyCwIbo</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:25 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/quantumfracture/yoFANyCwIbo.mp3" length="37585024" type="audio/mpeg" />
+      <itunes:duration>00:52:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/yoFANyCwIbo/hqdefault.jpg" />
+      <ytp:channel>quantumfracture</ytp:channel>
+    </item>
+  </channel>
+</rss>
