@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ytp="urn:youtube-podcast-publisher:1" version="2.0">
+  <channel>
+    <title>DotCSV</title>
+    <link>https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg</link>
+    <description>Divulgación sobre inteligencia artificial, machine learning y tecnología.</description>
+    <language>es</language>
+    <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Tue, 08 Dec 2026 15:44:06 GMT</lastBuildDate>
+    <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dotcsv/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>YouTube Podcast Publisher</itunes:author>
+    <itunes:summary>Divulgación sobre inteligencia artificial, machine learning y tecnología.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://i4.ytimg.com/vi/Kp_RD-ceai8/hqdefault.jpg" />
+    <image>
+      <url>https://i4.ytimg.com/vi/Kp_RD-ceai8/hqdefault.jpg</url>
+      <title>DotCSV</title>
+      <link>https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg</link>
+    </image>
+    <item>
+      <title>La IA es cada vez más DIFÍCIL de CONTROLAR... ¿Por qué?</title>
+      <description>Uno de los mayores riesgos a los que nos estamos enfrentando este 2026 con el progreso de la IA es a la perdida de monitorización de sus razonamiento. Los investigadores alertan de este fenómeno llegando al punto de septiembre donde científicos de las grandes compañías pedía frenar el desarrollo. ¿Por qué? Hoy analizamos el fenómeno.
+
+⭐️ Este es un contenido promovido por el Programa de apoyo a la divulgación científica de Cuatroochenta https://bit.ly/4z66DVL
+
+📹 GUION Y EDICIÓN: Carlos Santana Vega
+
+--- ¡MÁS DOTCSV! ----
+
+📣  DotCSV Lab - ¡Canal Secundario!
+https://www.youtube.com/c/notcsv
+💸 Patreon : https://www.patreon.com/dotcsv
+🐥 Twitter : https://twitter.com/dotCSV
+📸 Instagram : https://www.instagram.com/dotcsv/</description>
+      <link>https://www.youtube.com/watch?v=Kp_RD-ceai8</link>
+      <guid isPermaLink="false">youtube:Kp_RD-ceai8</guid>
+      <pubDate>Tue, 08 Dec 2026 15:44:06 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dotcsv/Kp_RD-ceai8.mp3" length="18970898" type="audio/mpeg" />
+      <itunes:duration>00:26:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/Kp_RD-ceai8/hqdefault.jpg" />
+      <ytp:channel>dotcsv</ytp:channel>
+    </item>
+  </channel>
+</rss>
