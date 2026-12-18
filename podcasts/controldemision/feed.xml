@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ytp="urn:youtube-podcast-publisher:1" version="2.0">
+  <channel>
+    <title>Control de Misión</title>
+    <link>https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w</link>
+    <description>Exploración espacial, cohetes, SpaceX y actualidad aeroespacial.</description>
+    <language>es</language>
+    <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Tue, 15 Dec 2026 18:16:36 GMT</lastBuildDate>
+    <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>YouTube Podcast Publisher</itunes:author>
+    <itunes:summary>Exploración espacial, cohetes, SpaceX y actualidad aeroespacial.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://i3.ytimg.com/vi/2pf0rHxRcWs/hqdefault.jpg" />
+    <image>
+      <url>https://i3.ytimg.com/vi/2pf0rHxRcWs/hqdefault.jpg</url>
+      <title>Control de Misión</title>
+      <link>https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w</link>
+    </image>
+    <item>
+      <title>Todo lo que tienes que saber del próximo vuelo de STARSHIP (16)</title>
+      <description>· Canal de noticias:  @CDMExtra  
+· Podcast:  @SupersonicosAnonimos  
+· Discord: https://controldemision.com/discord
+· Twitter: https://twitter.com/ControlMision
+· Instagram: https://www.instagram.com/controldemision
+
+· Conviértete en miembro de este canal para disfrutar de las ventajas:
+https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
+      <link>https://www.youtube.com/watch?v=2pf0rHxRcWs</link>
+      <guid isPermaLink="false">youtube:2pf0rHxRcWs</guid>
+      <pubDate>Tue, 15 Dec 2026 18:16:36 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/2pf0rHxRcWs.mp3" length="6138716" type="audio/mpeg" />
+      <itunes:duration>00:08:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/2pf0rHxRcWs/hqdefault.jpg" />
+      <ytp:channel>controldemision</ytp:channel>
+    </item>
+    <item>
+      <title>¿Estamos a punto de encontrar vida fuera de La Tierra?</title>
+      <description>Charlamos de astrobiología con Carlos Briones, divulgador, escritor y cientifico investigador del CSIC en el Centro de Astrobiología de España para responder una pregunta: ¿Cuánto falta para que encontremos vida fuera de la Tierra?
+
+· Canal de noticias:  @CDMExtra  
+· Podcast:  @SupersonicosAnonimos  
+· Discord: https://controldemision.com/discord
+· Twitter: https://twitter.com/ControlMision
+· Instagram: https://www.instagram.com/controldemision
+
+· Conviértete en miembro de este canal para disfrutar de las ventajas:
+https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
+      <link>https://www.youtube.com/watch?v=MHIFdHiqXSw</link>
+      <guid isPermaLink="false">youtube:MHIFdHiqXSw</guid>
+      <pubDate>Wed, 09 Dec 2026 16:10:06 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/MHIFdHiqXSw.mp3" length="10070249" type="audio/mpeg" />
+      <itunes:duration>00:13:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/MHIFdHiqXSw/hqdefault.jpg" />
+      <ytp:channel>controldemision</ytp:channel>
+    </item>
+  </channel>
+</rss>
