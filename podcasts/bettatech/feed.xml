@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ytp="urn:youtube-podcast-publisher:1" version="2.0">
+  <channel>
+    <title>BettaTech</title>
+    <link>https://www.youtube.com/channel/UCSf6S_PAhXsqGMTPDiKgdRg</link>
+    <description>Programación, desarrollo de software y carrera profesional.</description>
+    <language>es</language>
+    <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Sun, 13 Dec 2026 19:00:15 GMT</lastBuildDate>
+    <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/bettatech/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>YouTube Podcast Publisher</itunes:author>
+    <itunes:summary>Programación, desarrollo de software y carrera profesional.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://i3.ytimg.com/vi/nqq3bwDmJNk/hqdefault.jpg" />
+    <image>
+      <url>https://i3.ytimg.com/vi/nqq3bwDmJNk/hqdefault.jpg</url>
+      <title>BettaTech</title>
+      <link>https://www.youtube.com/channel/UCSf6S_PAhXsqGMTPDiKgdRg</link>
+    </image>
+    <item>
+      <title>Por qué TODO se está reescribiendo en Rust (y la IA tiene la culpa)</title>
+      <description>► Mi Academia de Ciencias de la Computación: https://link.bettatech.net/academia
+Sígueme en https://www.instagram.com/betta_tech/
+
+✉️  CONTACTO PROFESIONAL:
+► Respuesta no garantizada: 
+bettatechyt@gmail.com
+
+📚 LIBROS 📚 
+Design Patterns 
+► https://amzn.to/39XuQlq
+Head First Design Patterns 
+► https://amzn.to/2uq6XUq
+Refactoring 
+► https://amzn.to/2SQnf2c
+Clean Architecture 
+►  https://amzn.to/3bZVonJ
+Clean Code 
+► https://amzn.to/32WVKq3
+Introduction to Algorithms 
+► https://amzn.to/34SyVFP
+Cracking the Coding Interview 
+► https://amzn.to/2QkdwC6</description>
+      <link>https://www.youtube.com/watch?v=nqq3bwDmJNk</link>
+      <guid isPermaLink="false">youtube:nqq3bwDmJNk</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:15 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/bettatech/nqq3bwDmJNk.mp3" length="10149870" type="audio/mpeg" />
+      <itunes:duration>00:14:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/nqq3bwDmJNk/hqdefault.jpg" />
+      <ytp:channel>bettatech</ytp:channel>
+    </item>
+  </channel>
+</rss>
