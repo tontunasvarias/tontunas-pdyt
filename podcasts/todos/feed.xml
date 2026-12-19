@@ -6,12 +6,49 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 14:30:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:00:01 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Si le confiesas un crimen a la IA, ¿te delata?</title>
+      <description>Privacidad e inteligencia artificial: si le confiesas un crimen a la IA, ¿te delata? Le contamos más cosas que a nadie, y casi nunca pensamos adónde van a parar.
+
+🎙️ Episodio completo con DotCSV: https://youtu.be/Fi7PYxdEIZs
+▶️ Su canal: https://www.youtube.com/@DotCSV
+
+Charlamos con Carlos Santana, DotCSV, ingeniero informático y divulgador de inteligencia artificial, sobre qué pasa con lo que le cuentas a la IA, cómo un simple correo con texto oculto podría hackear a tu asistente, y por qué China y Estados Unidos compiten por tener el mejor modelo.
+
+¿Hay algo que nunca le contarías a una IA? Te leemos en comentarios.
+
+Capítulos
+0:00 Si le confiesas un crimen a la IA, ¿te delata?
+0:55 ¿Qué pasa con tus datos?
+1:46 La IA te conoce mejor que nadie
+2:47 El mito: «la IA no crea conocimiento nuevo»
+3:51 ¿Cuánto acceso le das a tu ordenador?
+4:52 Prompt injection: hackear una IA con un correo
+6:55 ¿La tecnología más bestia de la historia?
+8:08 La carrera entre China y Estados Unidos
+9:57 El gran peligro: la ciberseguridad
+
+Fotos de las miniaturas:
+Mark Coggins / Wikimedia Commons, CC BY 2.0
+The White House (dominio público)
+The indian dev / Wikimedia Commons, CC BY-SA 4.0
+
+#InteligenciaArtificial #Privacidad #Ciberseguridad</description>
+      <link>https://www.youtube.com/watch?v=W_59dkfHXXM</link>
+      <guid isPermaLink="false">youtube:W_59dkfHXXM</guid>
+      <pubDate>Fri, 18 Dec 2026 17:00:01 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/W_59dkfHXXM.mp3" length="7829883" type="audio/mpeg" />
+      <itunes:duration>00:10:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/W_59dkfHXXM/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
     <item>
       <title>El peligro real del Prompt Injection en Agentes de IA</title>
       <description>LiberNovo Omni Pro, la silla ergonómica dinámica que uso cada día para programar y grabar.
@@ -690,6 +727,41 @@ https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i2.ytimg.com/vi/MHIFdHiqXSw/hqdefault.jpg" />
       <ytp:channel>controldemision</ytp:channel>
+    </item>
+    <item>
+      <title>Me metí DENTRO de una gráfica con IA (pero no es tan fácil como parece)</title>
+      <description>👉 Prueba Higgsfield aquí ➞ https://higgsfield.ai/s/bgnQBj
+
+🤖 Apúntate en https://nategentile.com/t/ai-pro2/ para recibir las novedades de mis cursos de IA
+
+Apúntate en mi web para enterarte de los próximos cursos de Inteligencia Artificial ➞ https://nategentile.com
+
+Mi libro ENTIENDE LA TECNOLOGÍA ➞ https://amzn.to/3Z2dcrP
+
+Series de este canal:
+🖥️ Montaje PCs ➞ https://bit.ly/30OCj3M
+💾 Divulgación Informática ➞ https://bit.ly/3nx4Ch2
+⚙️ Videos de Hardware ➞ https://bit.ly/3nxTGzE
+🧰 PC Modding ➞ https://bit.ly/34DeY6o
+⌨️ Guías Teclados Mecánicos ➞ https://bit.ly/2Gxz7Tz
+🖱️ Guías Mouse de Gaming ➞ https://bit.ly/3nGFRzh
+💻 Portátiles ➞ https://bit.ly/3jFUxvX
+🎧 Auriculares para jugar ➞ https://bit.ly/3iL1jzg
+👁️‍🗨️ Retro PC ➞ https://bit.ly/2GFq1Ec
+⚗️ Nate Labs ➞ https://bit.ly/30P6Grc
+
+Redes Sociales:
+📷 Instagram ➞ https://instagram.com/nategentile7
+🐦 Twitter ➞ https://twitter.com/nategentile7
+🔴 Twitch ➞ https://twitch.tv/nategentile7</description>
+      <link>https://www.youtube.com/watch?v=KklscFlqiRc</link>
+      <guid isPermaLink="false">youtube:KklscFlqiRc</guid>
+      <pubDate>Tue, 08 Dec 2026 19:46:58 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/nategentile/KklscFlqiRc.mp3" length="20694667" type="audio/mpeg" />
+      <itunes:duration>00:28:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/KklscFlqiRc/hqdefault.jpg" />
+      <ytp:channel>nategentile</ytp:channel>
     </item>
     <item>
       <title>La IA es cada vez más DIFÍCIL de CONTROLAR... ¿Por qué?</title>
