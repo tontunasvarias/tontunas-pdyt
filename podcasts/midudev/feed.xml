@@ -6,7 +6,7 @@
     <description>Programación, desarrollo web, inteligencia artificial y tecnología.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 14:30:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:08:46 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Programación, desarrollo web, inteligencia artificial y tecnología.</itunes:summary>
@@ -18,6 +18,18 @@
       <title>midudev</title>
       <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
     </image>
+    <item>
+      <title>TypeScript no debería ser tan rápido</title>
+      <description>¿TypeScript con el rendimiento de Rust? Bun 1.5 llega con un nuevo compilador que promete revolucionar el ecosistema de JavaScript. Analizamos sus novedades y cómo podrían mejorar el rendimiento de herramientas como Claude Code y OpenCode</description>
+      <link>https://www.youtube.com/watch?v=NFd6u10Ez50</link>
+      <guid isPermaLink="false">youtube:NFd6u10Ez50</guid>
+      <pubDate>Fri, 18 Dec 2026 19:08:46 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/NFd6u10Ez50.mp3" length="7201690" type="audio/mpeg" />
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/NFd6u10Ez50/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>El peligro real del Prompt Injection en Agentes de IA</title>
       <description>LiberNovo Omni Pro, la silla ergonómica dinámica que uso cada día para programar y grabar.
