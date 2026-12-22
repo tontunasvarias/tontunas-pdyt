@@ -6,7 +6,7 @@
     <description>Programación, desarrollo de software y carrera profesional.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 19:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:00:29 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/bettatech/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Programación, desarrollo de software y carrera profesional.</itunes:summary>
@@ -18,6 +18,42 @@
       <title>BettaTech</title>
       <link>https://www.youtube.com/channel/UCSf6S_PAhXsqGMTPDiKgdRg</link>
     </image>
+    <item>
+      <title>Construí una Software Factory y esto es lo que hace de verdad</title>
+      <description>► Mi Academia de Ciencias de la Computación: https://link.bettatech.net/academia
+Sígueme en https://www.instagram.com/betta_tech/
+
+Charla Lauren Tan: https://www.youtube.com/watch?v=O_zcc6Xl12g
+Entrevisa CEO Linear: https://www.youtube.com/watch?v=EbZHAgYglbw
+
+✉️  CONTACTO PROFESIONAL:
+► Respuesta no garantizada: 
+bettatechyt@gmail.com
+
+📚 LIBROS 📚 
+Design Patterns 
+► https://amzn.to/39XuQlq
+Head First Design Patterns 
+► https://amzn.to/2uq6XUq
+Refactoring 
+► https://amzn.to/2SQnf2c
+Clean Architecture 
+►  https://amzn.to/3bZVonJ
+Clean Code 
+► https://amzn.to/32WVKq3
+Introduction to Algorithms 
+► https://amzn.to/34SyVFP
+Cracking the Coding Interview 
+► https://amzn.to/2QkdwC6</description>
+      <link>https://www.youtube.com/watch?v=Qphq64YoMC8</link>
+      <guid isPermaLink="false">youtube:Qphq64YoMC8</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:29 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/bettatech/Qphq64YoMC8.mp3" length="15766927" type="audio/mpeg" />
+      <itunes:duration>00:21:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/Qphq64YoMC8/hqdefault.jpg" />
+      <ytp:channel>bettatech</ytp:channel>
+    </item>
     <item>
       <title>Por qué TODO se está reescribiendo en Rust (y la IA tiene la culpa)</title>
       <description>► Mi Academia de Ciencias de la Computación: https://link.bettatech.net/academia
