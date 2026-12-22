@@ -6,7 +6,7 @@
     <description>Podcast sobre aeronáutica, exploración espacial y ciencia.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:34 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Podcast sobre aeronáutica, exploración espacial y ciencia.</itunes:summary>
@@ -18,6 +18,45 @@
       <title>Supersónicos Anónimos</title>
       <link>https://www.youtube.com/channel/UCfyyZJ87K12yGPvV3giE9rA</link>
     </image>
+    <item>
+      <title>¿Curará la IA el cáncer? Lo que puede pasar en 10 años</title>
+      <description>¿Curará la inteligencia artificial el cáncer? Hace cuatro años, ChatGPT se equivocaba sumando. Hoy la IA se atreve con los grandes problemas de las matemáticas, y la medicina puede ser lo siguiente.
+
+🎙️ Episodio completo con DotCSV: https://youtu.be/Fi7PYxdEIZs
+▶️ Su canal: https://www.youtube.com/@DotCSV
+
+Charlamos con Carlos Santana, DotCSV, ingeniero informático y divulgador de inteligencia artificial, sobre por qué es tan difícil predecir hacia dónde vamos, cómo la IA está empezando a automatizar la ciencia, qué frena la llegada de nuevos tratamientos y cómo sería un medicamento diseñado solo para ti.
+
+¿Qué problema te gustaría que resolviera primero? Te leemos en comentarios.
+
+Capítulos
+0:00 ¿Dónde estaremos dentro de 10 años?
+0:35 Cuatro años de ChatGPT
+2:03 Por qué es tan difícil predecir una exponencial
+2:52 La IA y los problemas del milenio
+3:30 La automatización de la ciencia
+4:20 ¿Se curará el cáncer en un año?
+6:48 El superconductor a temperatura ambiente
+7:52 Lo que más ilusiona a DotCSV
+8:58 Un medicamento solo para ti
+10:20 ¿Podrá la IA predecir tus enfermedades?
+11:13 Simular una célula... ¿y el cuerpo humano?
+12:52 La revolución de todo
+
+Fotos de las miniaturas:
+National Institute of Standards and Technology (dominio público)
+Roman Mager / Wikimedia Commons, CC0
+
+#InteligenciaArtificial #Ciencia #Medicina</description>
+      <link>https://www.youtube.com/watch?v=CaB1eVRc6K4</link>
+      <guid isPermaLink="false">youtube:CaB1eVRc6K4</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:34 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/CaB1eVRc6K4.mp3" length="10194382" type="audio/mpeg" />
+      <itunes:duration>00:14:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/CaB1eVRc6K4/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
     <item>
       <title>¿Te subirías a un avión pilotado por una IA?</title>
       <description>¿Te subirías a un avión comercial pilotado por una inteligencia artificial, sin nadie en la cabina? ¿Y le darías armas? Hay decisiones en las que un error cuesta demasiado caro.
