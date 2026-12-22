@@ -18,6 +18,7 @@
       <title>Date un Vlog</title>
       <link>https://www.youtube.com/channel/UCQX_MZRCaluNKxkywkLEgfA</link>
     </image>
+    <ytp:retentionCutoff>2026-12-02T21:17:23+00:00</ytp:retentionCutoff>
     <item>
       <title>¿Rompen RSA?... ¿ESTAMOS EN PELIGRO?</title>
       <description>Amigos, esto va MUY en serio.
@@ -80,77 +81,6 @@ https://bit.ly/dateunlibro
       <itunes:duration>00:17:16</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i4.ytimg.com/vi/OvG6ef5butU/hqdefault.jpg" />
-      <ytp:channel>dateunvlog</ytp:channel>
-    </item>
-    <item>
-      <title>Un NPC de GTA VI plantea una pregunta aterradora sobre nuestra existencia</title>
-      <description>¿Y si un NPC de GTA VI descubriera que vive en una simulación? Y, lo que es aún más inquietante… ¿y si nosotros también fuéramos NPCs?
-
-Una misteriosa casa en Belville esconde uno de los secretos más fascinantes de GTA 6. Un misterio que nos lleva desde los videojuegos hasta la hipótesis de la simulación de Nick Bostrom, la consciencia artificial, Matrix y la física cuántica.
-
-¿Podríamos vivir en un universo simulado sin saberlo? Amigos, esto va a estar MUY loco.
-
------------------------
-📚 Estudios mencionados en el vídeo:
-
-Nick Bostrom (2003) – Are You Living in a Computer Simulation?
-https://www.simulation-argument.com/simulation.html
-
-David Kipping (2020) – A Bayesian Approach to the Simulation Argument
-https://www.mdpi.com/2218-1997/6/8/109
-
------------------------
-Edición: Ike Leal @ikefuti 
-https://www.instagram.com/ikefuti
-
------------------------
-🎼 El Club de la Tusa
-https://hthproductora.com/santaolalla
-📸 Instagram:
-https://www.instagram.com/jasantaolalla
-🤳TikTok:
-https://www.tiktok.com/@jasantaolalla
-🎙️ Por el Amor de Higgs:
-https://www.instagram.com/porelamordehiggs/
-🌌 La aventura del conocimiento:
-https://amautas.com/
-⚡ Date Un Voltio:
-https://www.youtube.com/channel/UCns-8DssCBba7M4nu7wk7Aw
-🥳 Date Un Show:
-https://www.youtube.com/channel/UCy0wRL70l-nAOvQHmO8i7ZQ
-📚 Date Un Libro:
-https://bit.ly/dateunlibro
-
-#GTA6 #TeoriaDeLaSimulacion #Ciencia
-
------------------------
-ÍNDICE DE CAPÍTULOS:
-00:00 ¿Y si tú también fueras un NPC?
-00:48 El misterio de la casa de las palmeras en GTA VI
-01:55 ¿Cómo sabemos que nuestra realidad es real?
-03:27 Matrix: ¿podría hacerse realidad?
-04:23 ¿Puede un NPC desarrollar consciencia?
-05:09 Las tres condiciones para crear una realidad simulada
-07:57 Descartes y la duda sobre nuestra existencia
-10:13 George Berkeley: ¿existe realmente la materia?
-12:59 Nick Bostrom y la hipótesis de la simulación
-14:25 ¿Qué probabilidad hay de que vivamos en una simulación?
-16:28 ¿Es el universo computable?
-20:24 Física cuántica: ¿vivimos en un universo digital?
-22:21 Stephen Wolfram: el universo como algoritmo
-22:58 ¿Y si la realidad estuviera hecha de información?
-24:24 ¿Podríamos crear un universo en un laboratorio?
-25:30 Agujeros negros y universos paralelos
-26:24 El cerebro de Boltzmann: la hipótesis más inquietante
-28:15 Conspiraciones, escepticismo y pensamiento crítico
-29:14 Reflexión final y despedida</description>
-      <link>https://www.youtube.com/watch?v=xrHOTb_r_fc</link>
-      <guid isPermaLink="false">youtube:xrHOTb_r_fc</guid>
-      <pubDate>Wed, 02 Dec 2026 21:17:23 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dateunvlog/xrHOTb_r_fc.mp3" length="21467369" type="audio/mpeg" />
-      <itunes:duration>00:29:49</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i1.ytimg.com/vi/xrHOTb_r_fc/hqdefault.jpg" />
       <ytp:channel>dateunvlog</ytp:channel>
     </item>
   </channel>
