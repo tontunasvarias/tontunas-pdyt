@@ -6,12 +6,59 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 21:05:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:33:50 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Me equivoqué: GTA 6 en PC ya está aquí (y en Linux)</title>
+      <description>💻 Aprende a programar en la era de la IA, mi programa de formación de 10 semanas desde cero ➞ https://mastermind.ac/mastermind-pro/aprende-a-programar
+Como en este port: la IA escribe, pero alguien tiene que entender lo que escribe. Clases en directo conmigo, retos con tu propia IA y profesores que corrigen.
+Empieza el martes 12 de enero. 690 € con IVA hasta el 31 de diciembre a las 23:59, 790 € del 1 al 8 de enero y 990 € del 9 al 11 de enero a las 23:59, cuando se cierra la inscripción.
+
+📊 La historia de todos los ports de GTA VI, de la filtración a VODKA ➞ https://nategentile.com/gta-vi-pc/
+
+En este vídeo has visto que parte del código que hace funcionar GTA VI en PC lo ha escrito una IA. La IA ya escribe código, pero se equivoca, y alguien tiene que entenderlo, comprobarlo y arreglarlo. Eso es lo que aprendes en el programa, aunque no hayas programado nunca:
+
+- 10 semanas desde el 12 de enero: clases en directo conmigo, ejercicios y contenido grabado de teoría, y al final tu proyecto.
+- Python como lenguaje principal y JavaScript para entender la web.
+- Dudas en directo cada martes, y por correo con respuesta en 48 horas como máximo.
+- El equipo de profesores de Mastermind corrige cada entrega con comentarios sobre tu código.
+- Tu propia IA tutora y retos cada semana: "la IA dice que funciona: encuentra el fallo".
+- Todo en castellano y desde cero. Cerca de 90.000 alumnos ya han aprendido con nosotros.
+- Y de regalo, 12 meses de Mastermind.
+
+Apúntate a la edición de enero ➞ https://mastermind.ac/mastermind-pro/aprende-a-programar
+
+Mi libro ENTIENDE LA TECNOLOGÍA ➞ https://amzn.to/3Z2dcrP
+
+Series de este canal:
+🖥️ Montaje PCs ➞ https://bit.ly/30OCj3M
+💾 Divulgación Informática ➞ https://bit.ly/3nx4Ch2
+⚙️ Videos de Hardware ➞ https://bit.ly/3nxTGzE
+🧰 PC Modding ➞ https://bit.ly/34DeY6o
+⌨️ Guías Teclados Mecánicos ➞ https://bit.ly/2Gxz7Tz
+🖱️ Guías Mouse de Gaming ➞ https://bit.ly/3nGFRzh
+💻 Portátiles ➞ https://bit.ly/3jFUxvX
+🎧 Auriculares para jugar ➞ https://bit.ly/3iL1jzg
+👁️‍🗨️ Retro PC ➞ https://bit.ly/2GFq1Ec
+⚗️ Nate Labs ➞ https://bit.ly/30P6Grc
+
+Redes Sociales:
+📷 Instagram ➞ https://instagram.com/nategentile7
+🐦 Twitter ➞ https://twitter.com/nategentile7
+🔴 Twitch ➞ https://twitch.tv/nategentile7</description>
+      <link>https://www.youtube.com/watch?v=IU4K1kJNTWI</link>
+      <guid isPermaLink="false">youtube:IU4K1kJNTWI</guid>
+      <pubDate>Sun, 20 Dec 2026 22:33:50 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/nategentile/IU4K1kJNTWI.mp3" length="24972269" type="audio/mpeg" />
+      <itunes:duration>00:34:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/IU4K1kJNTWI/hqdefault.jpg" />
+      <ytp:channel>nategentile</ytp:channel>
+    </item>
     <item>
       <title>[EN DIRECTO]: Lanzamiento de la Starship de SpaceX (Vuelo 16)</title>
       <description>SpaceX llevará a cabo el 16º lanzamiento de Starship y Super Heavy, con uno de los objetivos más ambiciosos del programa: intentar atrapar por primera vez la Starship y el superHeavy con los brazos de la torre. La misión despegará desde Starbase y buscará recuperar ambas etapas, con el regreso de Super Heavy tras la separación y, posteriormente, el retorno de Starship para intentar su captura.
