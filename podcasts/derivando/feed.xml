@@ -6,7 +6,6 @@
     <description>Divulgación matemática y curiosidades de las matemáticas.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 16:00:22 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/derivando/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Divulgación matemática y curiosidades de las matemáticas.</itunes:summary>
@@ -18,55 +17,6 @@
       <title>Derivando</title>
       <link>https://www.youtube.com/channel/UCH-Z8ya93m7_RD02WsCSZYA</link>
     </image>
-    <item>
-      <title>¿La IA ha acabado con las matemáticas?</title>
-      <description>¿Estamos asistiendo al final de las matemáticas tal y como las conocemos o al comienzo de una nueva edad de oro?
-
-Los avances de la inteligencia artificial están provocando una auténtica revolución en la comunidad matemática. Mientras algunos viven este momento con preocupación, otros ven en él una oportunidad extraordinaria.
-
-En este vídeo, grabado a finales de noviembre de 2026, reflexionamos sobre los avances de la IA, sus implicaciones para la investigación matemática, cómo están cambiando nuestra forma de trabajar y qué papel tendrán los matemáticos en el futuro.
-
-¿Cambiará la inteligencia artificial nuestra manera de hacer matemáticas? ¿Qué papel tendrán la creatividad y la intuición humanas? ¿Estamos ante el final de una época o ante el principio de algo fascinante?
-
-Un vídeo que pretende ser también testigo de un momento histórico para las matemáticas.
-
-#Matemáticas #InteligenciaArtificial #IA #Derivando
-
-Imágenes de Wikimedia Commons usadas en este vídeo:
-· Levent Alpöge — foto: Marlene Ruf / MFO, CC BY-SA 2.0 DE
-· Tristan Buckmaster — foto: Petra Lein, CC BY 4.0
-· Bernhard Riemann — retrato: August Weger, dominio público
-· Ilustración digital en Krita — David Revoy (Deevad), CC BY-SA 3.0
-· Partitura de J. J. Fux, «La corona d'Arianna» — dominio público
-· Equipo de grabación casero — Subhashish Panigrahi, CC BY-SA 4.0
-· Diccionarios bilingües — LinguistAtLarge, CC BY-SA 3.0
-· Proteína triosa fosfato isomerasa — Jane Richardson, CC BY 3.0
-· Calle de vórtices de Kármán (imagen de satélite) — CSU/CIRA y NOAA, dominio público
-· Partida de go — Dietmar Rabich, CC BY-SA 4.0
-· Programador — Unsplash, CC0
-· Bolsa de Fráncfort — Ank Kumar, CC BY-SA 4.0
-· Clase de matemáticas en la Universidad Tecnológica de Helsinki — dominio público
-
-Capturas de webs: github.com, claymath.org, terrytao.wordpress.com
-
-¡Suscríbete
- al canal para no perderte más secretos matemáticos!
-
-Sígueme en redes sociales:
-
-Twitter: @edusadeci
-Instagram: @eduardosdc
-Facebook: https://www.facebook.com/DerivandoYouTube 
-
-¡Nos vemos y sigamos explorando el mundo de las matemáticas juntos!</description>
-      <link>https://www.youtube.com/watch?v=e0MuorbiZ5s</link>
-      <guid isPermaLink="false">youtube:e0MuorbiZ5s</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:22 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/derivando/e0MuorbiZ5s.mp3" length="16920495" type="audio/mpeg" />
-      <itunes:duration>00:23:30</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/e0MuorbiZ5s/hqdefault.jpg" />
-      <ytp:channel>derivando</ytp:channel>
-    </item>
+    <ytp:retentionCutoff>2026-12-02T16:00:22+00:00</ytp:retentionCutoff>
   </channel>
 </rss>
