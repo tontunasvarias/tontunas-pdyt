@@ -6,12 +6,50 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 19:08:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:28 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>¿Te subirías a un avión pilotado por una IA?</title>
+      <description>¿Te subirías a un avión comercial pilotado por una inteligencia artificial, sin nadie en la cabina? ¿Y le darías armas? Hay decisiones en las que un error cuesta demasiado caro.
+
+🎙️ Episodio completo con DotCSV: https://youtu.be/Fi7PYxdEIZs
+▶️ Su canal: https://www.youtube.com/@DotCSV
+
+Charlamos con Carlos Santana, DotCSV, ingeniero informático y divulgador de inteligencia artificial, sobre si veremos aviones sin piloto, quién tiene la culpa cuando una IA se equivoca en una guerra, qué pasó en el caso Hugging Face y por qué empieza a preocupar que los modelos oculten lo que piensan.
+
+¿Te subirías a un avión pilotado por una IA? Te leemos en comentarios.
+
+Capítulos
+0:00 ¿Aviones comerciales sin piloto?
+1:30 La lección del coche autónomo
+2:29 ¿Armas autónomas con IA?
+4:08 El caso Hugging Face
+5:25 El fallo que encontraron los agentes
+6:17 Agentes que se coordinan entre ellos
+7:22 ¿Descuido o marketing?
+8:48 ¿Se nos irá de las manos la IA?
+10:47 Modelos que ocultan lo que piensan
+12:39 ¿Un pacto como el nuclear?
+
+Fotos de las miniaturas:
+Ilari Kousa / Wikimedia Commons, CC BY-SA 4.0
+U.S. Air Force / Lt Col Leslie Pratt (dominio público)
+Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0
+
+#InteligenciaArtificial #Aviacion #DotCSV</description>
+      <link>https://www.youtube.com/watch?v=QY58iXt1Caw</link>
+      <guid isPermaLink="false">youtube:QY58iXt1Caw</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:28 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/QY58iXt1Caw.mp3" length="10803139" type="audio/mpeg" />
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/QY58iXt1Caw/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
     <item>
       <title>TypeScript no debería ser tan rápido</title>
       <description>¿TypeScript con el rendimiento de Rust? Bun 1.5 llega con un nuevo compilador que promete revolucionar el ecosistema de JavaScript. Analizamos sus novedades y cómo podrían mejorar el rendimiento de herramientas como Claude Code y OpenCode</description>
