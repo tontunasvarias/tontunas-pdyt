@@ -6,7 +6,7 @@
     <description>Programación, desarrollo web, inteligencia artificial y tecnología.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 19:08:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:30:25 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Programación, desarrollo web, inteligencia artificial y tecnología.</itunes:summary>
@@ -18,6 +18,46 @@
       <title>midudev</title>
       <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
     </image>
+    <item>
+      <title>Claude Code se ha creado una cuenta él solo</title>
+      <description>Le pido a Claude Code un generador de miniaturas y él solo se crea su cuenta de Cloudinary, sin registro ni tarjeta. Con una foto y un título saca la miniatura de YouTube, la del Short, la imagen Open Graph del blog y la de Instagram 🖼️🤖
+
+En este vídeo pruebo Claimable Cloud, una nube temporal de Cloudinary que tu agente crea con un solo comando y que puedes reclamar antes de 24 horas si te la quieres quedar. Además, quitamos el fondo y mejoramos la foto con IA, generamos fondos con un prompt y vemos cuándo compensa usarlo en lugar de pedírselo todo a un modelo de imágenes.
+
+🎁 Consigue 3 créditos extra en Cloudinary: https://midu.link/cloudinary
+Para cuentas Free de Cloudinary. Pueden tardar hasta 7 días laborables en llegar desde que envías el formulario.
+
+🔗 Enlaces
+📦 Repositorio del proyecto: https://github.com/midudev/cloudinary-claimable-cloud
+
+Vídeo en colaboración con Cloudinary.
+
+Capítulos
+0:00 Cuatro miniaturas para cada vídeo
+0:48 Claimable Cloud: Cloudinary sin registro
+1:55 Qué ha creado el agente
+2:59 Primera versión del generador
+3:33 Quitar el fondo y mejorar la foto con IA
+4:44 Nos hemos vuelto unos vagos
+5:51 3 créditos extra gratis
+6:17 Probando las miniaturas
+6:49 ¿Por qué no hacerlo solo con IA?
+7:48 Generar imágenes con IA
+8:26 Reutilizar la imagen con recortes inteligentes
+9:23 Fondos generados con un prompt
+10:39 Reclamar la cuenta de Cloudinary
+12:02 Límites y conclusión
+
+#IA #ClaudeCode #Cloudinary #Programacion</description>
+      <link>https://www.youtube.com/watch?v=6LlnlY19ny8</link>
+      <guid isPermaLink="false">youtube:6LlnlY19ny8</guid>
+      <pubDate>Sat, 19 Dec 2026 15:30:25 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/6LlnlY19ny8.mp3" length="9489075" type="audio/mpeg" />
+      <itunes:duration>00:13:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/6LlnlY19ny8/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>TypeScript no debería ser tan rápido</title>
       <description>¿TypeScript con el rendimiento de Rust? Bun 1.5 llega con un nuevo compilador que promete revolucionar el ecosistema de JavaScript. Analizamos sus novedades y cómo podrían mejorar el rendimiento de herramientas como Claude Code y OpenCode</description>
