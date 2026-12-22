@@ -6,7 +6,7 @@
     <description>Podcast sobre aeronáutica, exploración espacial y ciencia.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 12:00:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:00:24 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Podcast sobre aeronáutica, exploración espacial y ciencia.</itunes:summary>
@@ -18,6 +18,42 @@
       <title>Supersónicos Anónimos</title>
       <link>https://www.youtube.com/channel/UCfyyZJ87K12yGPvV3giE9rA</link>
     </image>
+    <item>
+      <title>Por qué las empresas de IA te regalan tokens: ¿nos quieren enganchar?</title>
+      <description>¿Las empresas de inteligencia artificial nos quieren enganchar? La IA venía a quitarnos trabajo, y resulta que trabajamos más que antes: tokens que caducan, recargas gratis y la ansiedad de no gastarlo todo a tiempo.
+
+🎙️ Episodio completo con DotCSV: https://youtu.be/Fi7PYxdEIZs
+▶️ Su canal: https://www.youtube.com/@DotCSV
+
+Charlamos con Carlos Santana, DotCSV, ingeniero informático y divulgador de inteligencia artificial, sobre por qué las compañías regalan tokens, si algún día nos subirán los precios, por qué a las grandes empresas les cuesta tanto adoptar la IA y si este negocio es rentable de verdad.
+
+¿Cuánto pagarías al mes por tu IA? Te leemos en comentarios.
+
+Capítulos
+0:00 ¿Por qué trabajamos más que antes?
+1:18 Tokens: ¿nos quieren viciar?
+2:56 Resets gratis y la ansiedad de no gastarlos
+4:57 ¿Pagarías 1.000 o 2.000 al mes?
+5:35 Por qué a las grandes empresas les cuesta usar la IA
+7:20 ¿Está subsidiada la IA?
+8:42 Qué es la API y por qué se paga por uso
+9:48 ¿Son rentables las empresas de IA?
+11:28 El talón de Aquiles: la computación
+
+Fotos de las miniaturas:
+Jeff Kubina / Wikimedia Commons, CC BY-SA 2.0
+Microbiz Mag / Wikimedia Commons, CC BY 2.0
+
+#InteligenciaArtificial #DotCSV #ChatGPT</description>
+      <link>https://www.youtube.com/watch?v=XB7mxtjxN2o</link>
+      <guid isPermaLink="false">youtube:XB7mxtjxN2o</guid>
+      <pubDate>Mon, 21 Dec 2026 17:00:24 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/XB7mxtjxN2o.mp3" length="9540798" type="audio/mpeg" />
+      <itunes:duration>00:13:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/XB7mxtjxN2o/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
     <item>
       <title>¿Curará la IA el cáncer? Lo que puede pasar en 10 años</title>
       <description>¿Curará la inteligencia artificial el cáncer? Hace cuatro años, ChatGPT se equivocaba sumando. Hoy la IA se atreve con los grandes problemas de las matemáticas, y la medicina puede ser lo siguiente.
