@@ -6,12 +6,34 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 12:00:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:20:46 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>La Gata de Schrödinger Aprende Por Qué El League of Legends Saca lo Peor de Nosotros | Quantum AM #7</title>
+      <description>Rocío Vidal, la Gata de Schrödinger, ha venido teclado en mano (ok no) a aprender la ciencia detrás del juego que enrabia a todo el mundo: el League of Legends. ¿Se puede predecir con antelación quién va a ganar en una partida del LoL? ¿Cómo de dañino es ser un jugador tóxico? ¿Sabías que las matemáticas detrás del sistema de puntuación son las mismas que hay detrás de la música? Y ¿qué dilemas científicos de Arcane son ya casi una realidad?
+
+Podéis escucharnos también en:
+🟢En Spotify: https://open.spotify.com/show/5rc7NJWUiM4OI6zUWm0YOr?si=15b8ca7be81d4d83
+🟠En Ivoox: https://www.ivoox.com/escuchar-audios-quantumfracture_al_29498049_1.html?show=programs
+En YouTube: https://www.youtube.com/playlist?list=PLSevjxcSNKXw
+
+⚛️Síguenos en nuestro canal de YouTube: https://www.youtube.com/user/QuantumFracture?sub_confirmation=1
+📘¡Y también en FACEBOOK! https://www.facebook.com/QuantumFracture
+📱¡Ahora en TikTok! https://www.tiktok.com/@thequantumfracture
+📸¡Y (sí, como no) también en INSTAGRAM! https://instagram.com/quantumfracture/</description>
+      <link>https://www.youtube.com/watch?v=1bFqZPIfa28</link>
+      <guid isPermaLink="false">youtube:1bFqZPIfa28</guid>
+      <pubDate>Sun, 20 Dec 2026 18:20:46 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/quantumfracture/1bFqZPIfa28.mp3" length="33231560" type="audio/mpeg" />
+      <itunes:duration>00:46:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/1bFqZPIfa28/hqdefault.jpg" />
+      <ytp:channel>quantumfracture</ytp:channel>
+    </item>
     <item>
       <title>¿Curará la IA el cáncer? Lo que puede pasar en 10 años</title>
       <description>¿Curará la inteligencia artificial el cáncer? Hace cuatro años, ChatGPT se equivocaba sumando. Hoy la IA se atreve con los grandes problemas de las matemáticas, y la medicina puede ser lo siguiente.
