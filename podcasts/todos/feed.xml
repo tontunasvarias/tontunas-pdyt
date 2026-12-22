@@ -6,12 +6,32 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:00:08 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>RUSIA quiso ESCAPAR del DÓLAR… y acabó ATRAPADA</title>
+      <description>📈Abre tu cuenta de 7Harvest siguiendo este enlace y pon tus ahorros a trabajar: https://bit.ly/Geekonomy-7harvests
+
+Durante años, Rusia ha intentado escapar de la hegemonía del dólar estadounidense. Y, a primera vista, parece que Putin lo está consiguiendo: cada vez más operaciones comerciales se realizan en rublos y yuanes. Sin embargo, detrás de estas cifras se esconde una realidad mucho más incómoda.
+
+¿Por qué los bancos chinos prefieren conservar su acceso al dólar antes que hacer negocios con Rusia? ¿Qué precio está pagando la economía rusa por su desdolarización? ¿Y cómo es posible que la propia Unión Soviética contribuyera a construir el poder internacional de la moneda estadounidense?
+
+En este vídeo analizamos los orígenes de la hegemonía del dólar, las limitaciones de las monedas alternativas y las contradicciones de la estrategia monetaria de Rusia.
+
+Porque dejar de utilizar el dólar y dejar de depender de él son dos cosas completamente diferentes.</description>
+      <link>https://www.youtube.com/watch?v=WL6FqxW5xXc</link>
+      <guid isPermaLink="false">youtube:WL6FqxW5xXc</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:08 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/geekonomy/WL6FqxW5xXc.mp3" length="16105160" type="audio/mpeg" />
+      <itunes:duration>00:22:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/WL6FqxW5xXc/hqdefault.jpg" />
+      <ytp:channel>geekonomy</ytp:channel>
+    </item>
     <item>
       <title>¿Te subirías a un avión pilotado por una IA?</title>
       <description>¿Te subirías a un avión comercial pilotado por una inteligencia artificial, sin nadie en la cabina? ¿Y le darías armas? Hay decisiones en las que un error cuesta demasiado caro.
