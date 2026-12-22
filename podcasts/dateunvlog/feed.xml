@@ -6,7 +6,6 @@
     <description>Divulgación científica, física y curiosidades del universo.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 21:57:31 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dateunvlog/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Divulgación científica, física y curiosidades del universo.</itunes:summary>
@@ -18,70 +17,6 @@
       <title>Date un Vlog</title>
       <link>https://www.youtube.com/channel/UCQX_MZRCaluNKxkywkLEgfA</link>
     </image>
-    <ytp:retentionCutoff>2026-12-02T21:17:23+00:00</ytp:retentionCutoff>
-    <item>
-      <title>¿Rompen RSA?... ¿ESTAMOS EN PELIGRO?</title>
-      <description>Amigos, esto va MUY en serio.
-
-OpenAI, Anthropic y las principales tecnológicas de Estados Unidos han dado la voz de alarma sobre los riesgos que supone la inteligencia artificial para nuestra seguridad digital.
-
-Hoy les cuento cómo funciona el cifrado RSA, por qué los números primos son tan importantes para la criptografía y cómo los avances de la IA podrían cambiar las reglas del juego.
-
-Nuestros bancos, contraseñas y datos personales… ¿Estamos preparados para lo que viene? ¿Podría la criptografía poscuántica ser la solución?
-
-¡Denle mucho al coco!
-
------------------------
-Edición: Ike Leal @ikefuti 
-https://www.instagram.com/ikefuti
-
------------------------
-🎼 El Club de la Tusa
-https://hthproductora.com/santaolalla
-📸 Instagram:
-https://www.instagram.com/jasantaolalla
-🤳TikTok:
-https://www.tiktok.com/@jasantaolalla
-🎙️ Por el Amor de Higgs:
-https://www.instagram.com/porelamordehiggs/
-🌌 La aventura del conocimiento:
-https://amautas.com/
-⚡ Date Un Voltio:
-https://www.youtube.com/channel/UCns-8DssCBba7M4nu7wk7Aw
-🥳 Date Un Show:
-https://www.youtube.com/channel/UCy0wRL70l-nAOvQHmO8i7ZQ
-📚 Date Un Libro:
-https://bit.ly/dateunlibro
-
-#InteligenciaArtificial #RSA #Ciberseguridad
-
------------------------
-ÍNDICE DE CAPÍTULOS:
-00:00 La madre de todos los sustos
-00:48 La nueva amenaza de la inteligencia artificial
-01:51 Bancos, criptomonedas y datos personales: ¿estamos protegidos?
-03:11 ¿Qué es el cifrado RSA y cómo funciona?
-03:21 Los números primos: la base de la criptografía
-04:17 ¿Qué son los números semiprimos?
-05:06 El problema matemático que protege Internet
-05:34 RSA-260: el desafío de factorizar grandes números
-06:47 ¿Cómo enviar un mensaje completamente privado?
-07:58 Código binario: cómo transformar información en números
-09:06 La magia del método RSA: clave pública y privada
-11:03 Cómo se cifra y descifra un mensaje con RSA
-13:03 ¿Qué pasaría si conseguimos romper el RSA?
-14:05 ¿Puede la computación cuántica romper el cifrado RSA?
-14:46 La IA, Elon Musk y los rumores sobre RSA
-15:11 El comunicado de las grandes tecnológicas
-15:49 Criptografía poscuántica: ¿estamos preparados?</description>
-      <link>https://www.youtube.com/watch?v=OvG6ef5butU</link>
-      <guid isPermaLink="false">youtube:OvG6ef5butU</guid>
-      <pubDate>Fri, 04 Dec 2026 21:57:31 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dateunvlog/OvG6ef5butU.mp3" length="12438510" type="audio/mpeg" />
-      <itunes:duration>00:17:16</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i4.ytimg.com/vi/OvG6ef5butU/hqdefault.jpg" />
-      <ytp:channel>dateunvlog</ytp:channel>
-    </item>
+    <ytp:retentionCutoff>2026-12-04T21:57:31+00:00</ytp:retentionCutoff>
   </channel>
 </rss>
