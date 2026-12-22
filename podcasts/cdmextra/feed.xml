@@ -6,7 +6,7 @@
     <description>Noticias y actualidad sobre exploración espacial.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 00:19:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:59:49 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/cdmextra/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Noticias y actualidad sobre exploración espacial.</itunes:summary>
@@ -18,6 +18,29 @@
       <title>CDM Extra</title>
       <link>https://www.youtube.com/channel/UCuCeO7D60_urvIFmaax22NQ</link>
     </image>
+    <item>
+      <title>Elon Musk revela qué falló en el lanzamiento fallido de Starship | CDM News</title>
+      <description>00:00:00 El motor extra que divide opiniones
+00:04:24 Un asteroide con piezas de vida
+00:05:43 Starliner: lo que pasó de verdad
+00:09:11 Así prueban los helicópteros de Marte
+00:10:47 Rocket Lab se queda con Iridium
+00:11:53 Europa quiere su propia nave tripulada
+00:14:25 Dos minutos de fuego en Teruel
+00:16:07 Hay una pecera en órbita
+00:17:54 Cohete chino aterriza en plena diana
+00:19:28 Un robot deja grafitis en Marte
+00:20:25 SpaceX quiere atrapar el cohete entero
+00:22:29 Próximos lanzamientos</description>
+      <link>https://www.youtube.com/watch?v=76LwixHrbIQ</link>
+      <guid isPermaLink="false">youtube:76LwixHrbIQ</guid>
+      <pubDate>Mon, 21 Dec 2026 10:59:49 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/cdmextra/76LwixHrbIQ.mp3" length="17217977" type="audio/mpeg" />
+      <itunes:duration>00:23:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/76LwixHrbIQ/hqdefault.jpg" />
+      <ytp:channel>cdmextra</ytp:channel>
+    </item>
     <item>
       <title>Reaccionando a Documental Starship | Capítulo 5: Don't Panic</title>
       <description>Aquí tenéis mis reacciones a los otros episodios https://www.youtube.com/playlist?list=PLdRNeD41uARw
