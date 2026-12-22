@@ -18,6 +18,7 @@
       <title>Geekonomy</title>
       <link>https://www.youtube.com/channel/UCzsthLcm0x9BC5_WBcjtBZQ</link>
     </image>
+    <ytp:retentionCutoff>2026-12-06T15:00:38+00:00</ytp:retentionCutoff>
     <item>
       <title>RUSIA quiso ESCAPAR del DÓLAR… y acabó ATRAPADA</title>
       <description>📈Abre tu cuenta de 7Harvest siguiendo este enlace y pon tus ahorros a trabajar: https://bit.ly/Geekonomy-7harvests
@@ -54,50 +55,6 @@ En este vídeo analizamos la evolución del modelo económico chileno, desde la 
       <itunes:duration>00:19:05</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i1.ytimg.com/vi/pzA6OHWmOso/hqdefault.jpg" />
-      <ytp:channel>geekonomy</ytp:channel>
-    </item>
-    <item>
-      <title>¿Por qué el PETRÓLEO hizo RICA a NORUEGA y POBRE a VENEZUELA?</title>
-      <description>En 1950, Venezuela era más rica que Noruega. Ambos países contaban con enormes recursos petroleros, pero mientras Noruega acabó convirtiéndose en una de las economías más prósperas del mundo, Venezuela terminó sumida en una profunda crisis económica.
-
-Durante décadas se ha hablado de la maldición de los recursos naturales para explicar el fracaso de países como Venezuela. Pero ¿por qué Noruega consiguió escapar de esa supuesta maldición? ¿Fue realmente gracias a su fondo soberano o hay algo mucho más profundo detrás de su éxito?
-
-En este vídeo analizamos la historia económica de Noruega y Venezuela, los errores que compartieron, las decisiones que separaron sus caminos y el papel que desempeñaron sus instituciones en la gestión de la riqueza petrolera.
-
-¿Podría Venezuela haberse convertido en la Noruega de América Latina? ¿Y qué lecciones pueden aprender otros países ricos en recursos naturales de estas dos experiencias?
-
-BIBLIOGRAFÍA
-
-https://docs.google.com/document/d/1i-P6M6B3E4Fl21wV9iCf2YPD1EfTEt2E5_UaFkkqGWA/edit?usp=sharing</description>
-      <link>https://www.youtube.com/watch?v=fiL7lSvS-tM</link>
-      <guid isPermaLink="false">youtube:fiL7lSvS-tM</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:38 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/geekonomy/fiL7lSvS-tM.mp3" length="14468224" type="audio/mpeg" />
-      <itunes:duration>00:20:06</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i3.ytimg.com/vi/fiL7lSvS-tM/hqdefault.jpg" />
-      <ytp:channel>geekonomy</ytp:channel>
-    </item>
-    <item>
-      <title>La TRAMPA que ESCONDE el BOOM Petrolero de ARGENTINA</title>
-      <description>Argentina está viviendo un auténtico boom petrolero gracias a Vaca Muerta. El país produce más petróleo que nunca, recibe inversiones multimillonarias y tiene la oportunidad de solucionar uno de sus mayores problemas económicos históricos: la escasez de dólares.
-
-Sin embargo, detrás de este éxito se esconde una realidad mucho más compleja. La industria petrolera necesita cada vez menos trabajadores, el coste de vida en las regiones productoras se dispara y sus economías son cada vez más dependientes del precio del barril.
-
-En este vídeo analizamos la historia del petróleo argentino, el impacto económico y social de Vaca Muerta y las posibilidades que ofrece este recurso para transformar el futuro del país.
-
-¿Puede el petróleo hacer rica a Argentina? ¿O corre el riesgo de caer en la misma trampa económica en la que han caído tantas potencias petroleras?
-
-BIBLOGRAFÍA
-
-https://docs.google.com/document/d/1rg6_fXj5vQXykRaThmJ_BMYjlukd-VNzaVu3sNqsOAI/edit?usp=sharing</description>
-      <link>https://www.youtube.com/watch?v=wjaz1GPSlsk</link>
-      <guid isPermaLink="false">youtube:wjaz1GPSlsk</guid>
-      <pubDate>Thu, 03 Dec 2026 16:00:13 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/geekonomy/wjaz1GPSlsk.mp3" length="13976704" type="audio/mpeg" />
-      <itunes:duration>00:19:25</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i4.ytimg.com/vi/wjaz1GPSlsk/hqdefault.jpg" />
       <ytp:channel>geekonomy</ytp:channel>
     </item>
   </channel>
