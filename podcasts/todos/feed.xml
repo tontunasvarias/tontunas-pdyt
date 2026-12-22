@@ -6,12 +6,35 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 15:30:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:19:28 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Reaccionando a Documental Starship | Capítulo 5: Don't Panic</title>
+      <description>Aquí tenéis mis reacciones a los otros episodios https://www.youtube.com/playlist?list=PLdRNeD41uARw
+-----------------------------------------------------------------
+En este vídeo reacciono a «Don't Panic», el quinto capítulo del documental de SpaceX sobre Starship, doblado al español.
+
+En el vuelo 15, la S42 perdió una sola loseta de las 20.000 que lleva en el escudo térmico. ¡Una! Y resulta que, dependiendo de cuál fuese, la Starship podía quedarse sin volver a Starbase. Tenéis que ver al equipo de SpaceX repasando las imágenes del ascenso fotograma a fotograma para averiguar cuál faltaba.
+
+Y el plano de la Starship saliendo de las nubes justo encima de la torre… Eso no te lo hace ni Christopher Nolan :)
+
+¡Gracias a David por el currazo con el doblaje!
+
+Documental original de SpaceX
+https://www.youtube.com/watch?v=ySV9CaDPTak</description>
+      <link>https://www.youtube.com/watch?v=aRx9gLLDeBw</link>
+      <guid isPermaLink="false">youtube:aRx9gLLDeBw</guid>
+      <pubDate>Sun, 20 Dec 2026 00:19:28 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/cdmextra/aRx9gLLDeBw.mp3" length="28218871" type="audio/mpeg" />
+      <itunes:duration>00:39:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/aRx9gLLDeBw/hqdefault.jpg" />
+      <ytp:channel>cdmextra</ytp:channel>
+    </item>
     <item>
       <title>Claude Code se ha creado una cuenta él solo</title>
       <description>Le pido a Claude Code un generador de miniaturas y él solo se crea su cuenta de Cloudinary, sin registro ni tarjeta. Con una foto y un título saca la miniatura de YouTube, la del Short, la imagen Open Graph del blog y la de Instagram 🖼️🤖
