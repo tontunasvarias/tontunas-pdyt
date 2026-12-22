@@ -1376,52 +1376,5 @@ https://www.youtube.com/c/notcsv
       <itunes:image href="https://i4.ytimg.com/vi/Kp_RD-ceai8/hqdefault.jpg" />
       <ytp:channel>dotcsv</ytp:channel>
     </item>
-    <item>
-      <title>[EN DIRECTO] Revelación de las Primeras imágenes del Telescopio ROMAN de la Nasa</title>
-      <description>Esta noche la NASA presenta las primeras imágenes científicas del Nancy Grace Roman Space Telescope, el nuevo gran observatorio de la agencia después de Hubble y James Webb. Las vemos juntos en directo y en español, en el momento en que se publican.
-
-Roman despegó el 30 de agosto a bordo de un Falcon Heavy y acaba de llegar a su posición de trabajo, el punto L2 (punto de Lagrange 2), a 1,5 millones de kilómetros de la Tierra. Tiene una cámara infrarroja de 300 megapíxeles con la que puede captar imágenes tan nítidas como las de Hubble y unas 100 veces más grandes. Su misión es estudiar la energía oscura y la materia oscura y encontrar miles de planetas fuera del sistema solar.
-
-¡Ven a vivirlo conmigo en directo!
-
-· Canal de noticias:  @CDMExtra  
-· Podcast:  @SupersonicosAnonimos  
-· Discord: https://discord.gg/rjRcRawVp8
-· Twitter: https://twitter.com/ControlMision
-· Instagram: https://www.instagram.com/controldemision</description>
-      <link>https://www.youtube.com/watch?v=y363TWFXBSI</link>
-      <guid isPermaLink="false">youtube:y363TWFXBSI</guid>
-      <pubDate>Mon, 07 Dec 2026 21:31:19 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/y363TWFXBSI.mp3" length="51121259" type="audio/mpeg" />
-      <itunes:duration>01:11:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/y363TWFXBSI/hqdefault.jpg" />
-      <ytp:channel>controldemision</ytp:channel>
-    </item>
-    <item>
-      <title>China enseña el Larga Marcha 9: ¿Mejor o peor que Starship? | CDM News 🚀</title>
-      <description>00:00:00 China ya tiene muestras de un asteroide
-00:02:17 Nuevas noticias de la starship china
-00:04:09 Vuelve el primer astronauta Pakistaní
-00:05:14 Rusia esconde sus satélites militares
-00:06:50 Satélite chino dspara a un misil
-00:08:58 Vendía una rueda lunar en facebook
-00:10:33 Así es la primera estación privada
-00:11:29 Superordenadores de Nvidia en el espacio
-00:12:58 El mayor mapa de la vía láctea
-00:14:15 El motor reutilizable de europa
-00:15:56 Isar presetna un cohete super pesado
-00:18:08 Así es la rampa del miura 5
-00:20:03 Starship, rumbo a florida
-00:22:26 Próximos lanzamientos</description>
-      <link>https://www.youtube.com/watch?v=OH8Ac24gOxI</link>
-      <guid isPermaLink="false">youtube:OH8Ac24gOxI</guid>
-      <pubDate>Mon, 07 Dec 2026 18:04:15 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/cdmextra/OH8Ac24gOxI.mp3" length="16535868" type="audio/mpeg" />
-      <itunes:duration>00:22:58</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i4.ytimg.com/vi/OH8Ac24gOxI/hqdefault.jpg" />
-      <ytp:channel>cdmextra</ytp:channel>
-    </item>
   </channel>
 </rss>
