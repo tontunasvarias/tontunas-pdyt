@@ -18,6 +18,7 @@
       <title>Control de Misión</title>
       <link>https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w</link>
     </image>
+    <ytp:retentionCutoff>2026-12-07T21:31:19+00:00</ytp:retentionCutoff>
     <item>
       <title>[EN DIRECTO]: Lanzamiento de la Starship de SpaceX (Vuelo 16)</title>
       <description>SpaceX llevará a cabo el 16º lanzamiento de Starship y Super Heavy, con uno de los objetivos más ambiciosos del programa: intentar atrapar por primera vez la Starship y el superHeavy con los brazos de la torre. La misión despegará desde Starbase y buscará recuperar ambas etapas, con el regreso de Super Heavy tras la separación y, posteriormente, el retorno de Starship para intentar su captura.
@@ -78,28 +79,6 @@ https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
       <itunes:duration>00:13:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i2.ytimg.com/vi/MHIFdHiqXSw/hqdefault.jpg" />
-      <ytp:channel>controldemision</ytp:channel>
-    </item>
-    <item>
-      <title>[EN DIRECTO] Revelación de las Primeras imágenes del Telescopio ROMAN de la Nasa</title>
-      <description>Esta noche la NASA presenta las primeras imágenes científicas del Nancy Grace Roman Space Telescope, el nuevo gran observatorio de la agencia después de Hubble y James Webb. Las vemos juntos en directo y en español, en el momento en que se publican.
-
-Roman despegó el 30 de agosto a bordo de un Falcon Heavy y acaba de llegar a su posición de trabajo, el punto L2 (punto de Lagrange 2), a 1,5 millones de kilómetros de la Tierra. Tiene una cámara infrarroja de 300 megapíxeles con la que puede captar imágenes tan nítidas como las de Hubble y unas 100 veces más grandes. Su misión es estudiar la energía oscura y la materia oscura y encontrar miles de planetas fuera del sistema solar.
-
-¡Ven a vivirlo conmigo en directo!
-
-· Canal de noticias:  @CDMExtra  
-· Podcast:  @SupersonicosAnonimos  
-· Discord: https://discord.gg/rjRcRawVp8
-· Twitter: https://twitter.com/ControlMision
-· Instagram: https://www.instagram.com/controldemision</description>
-      <link>https://www.youtube.com/watch?v=y363TWFXBSI</link>
-      <guid isPermaLink="false">youtube:y363TWFXBSI</guid>
-      <pubDate>Mon, 07 Dec 2026 21:31:19 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/y363TWFXBSI.mp3" length="51121259" type="audio/mpeg" />
-      <itunes:duration>01:11:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/y363TWFXBSI/hqdefault.jpg" />
       <ytp:channel>controldemision</ytp:channel>
     </item>
   </channel>
