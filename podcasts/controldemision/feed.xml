@@ -6,7 +6,7 @@
     <description>Exploración espacial, cohetes, SpaceX y actualidad aeroespacial.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 01:16:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:45:37 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Exploración espacial, cohetes, SpaceX y actualidad aeroespacial.</itunes:summary>
@@ -19,6 +19,25 @@
       <link>https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w</link>
     </image>
     <ytp:retentionCutoff>2026-12-07T21:31:19+00:00</ytp:retentionCutoff>
+    <item>
+      <title>Lo mejor de Starship vuelo 16: El Santo Grial de la Coheteria</title>
+      <description>· Canal de noticias:  @CDMExtra  
+· Podcast:  @SupersonicosAnonimos  
+· Discord: https://controldemision.com/discord
+· Twitter: https://twitter.com/ControlMision
+· Instagram: https://www.instagram.com/controldemision
+
+· Conviértete en miembro de este canal para disfrutar de las ventajas:
+https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
+      <link>https://www.youtube.com/watch?v=6Z8_e6O8T9k</link>
+      <guid isPermaLink="false">youtube:6Z8_e6O8T9k</guid>
+      <pubDate>Tue, 22 Dec 2026 21:45:37 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/6Z8_e6O8T9k.mp3" length="6413314" type="audio/mpeg" />
+      <itunes:duration>00:08:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/6Z8_e6O8T9k/hqdefault.jpg" />
+      <ytp:channel>controldemision</ytp:channel>
+    </item>
     <item>
       <title>SpaceX atrapa el cohete SuperHeavy fallando un motor!</title>
       <description>· Canal de noticias:  @CDMExtra  
