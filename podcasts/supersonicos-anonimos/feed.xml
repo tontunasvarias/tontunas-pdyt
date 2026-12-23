@@ -6,7 +6,7 @@
     <description>Podcast sobre aeronáutica, exploración espacial y ciencia.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 17:00:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:00:06 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Podcast sobre aeronáutica, exploración espacial y ciencia.</itunes:summary>
@@ -18,6 +18,45 @@
       <title>Supersónicos Anónimos</title>
       <link>https://www.youtube.com/channel/UCfyyZJ87K12yGPvV3giE9rA</link>
     </image>
+    <item>
+      <title>La IA ya era una locura antes de ChatGPT y casi nadie se enteró</title>
+      <description>Cómo empezó de verdad la revolución de la inteligencia artificial: antes de ChatGPT ya estaban pasando locuras, pero casi nadie miraba. En 2012, un equipo arrasó en una competición de visión por computador y lo cambió todo.
+
+🎙️ Episodio completo con DotCSV: https://youtu.be/Fi7PYxdEIZs
+▶️ Su canal: https://www.youtube.com/@DotCSV
+
+Charlamos con Carlos Santana, DotCSV, ingeniero informático y divulgador de inteligencia artificial, sobre qué es de verdad una red neuronal, por qué AlexNet marcó un antes y un después, qué supuso que AlphaGo ganara al campeón del mundo de Go y cómo empezar a usar la IA para algo más que hacerle preguntas en un chat.
+
+¿Cuándo fue la primera vez que una IA te dejó con la boca abierta? Te leemos en comentarios.
+
+Capítulos
+0:00 La primera vez que DotCSV oyó hablar de IA
+1:15 2011: las primeras redes neuronales en GPU
+2:21 ¿Qué es una red neuronal?
+3:56 Cómo aprende a distinguir un perro de un gato
+5:10 AlexNet: el momento en que todo cambió
+6:27 Cuando Google miró dentro de la caja negra
+7:48 Divulgar sobre IA en 2017
+8:20 AlphaGo contra el campeón del mundo
+9:51 ¿Qué ha pasado con Midjourney?
+11:38 Más allá del chat: un GTA de Las Palmas
+12:56 Cómo empezar con la IA agéntica
+
+Fotos de las miniaturas:
+Sergei Kazantsev / Wikimedia Commons, CC BY-SA 4.0
+Mike Fernwood / Wikimedia Commons, CC BY-SA 2.0
+Brett Samuel / Wikimedia Commons, CC BY-SA 2.0
+
+#InteligenciaArtificial #DotCSV #RedesNeuronales</description>
+      <link>https://www.youtube.com/watch?v=hu39xmGQFag</link>
+      <guid isPermaLink="false">youtube:hu39xmGQFag</guid>
+      <pubDate>Tue, 22 Dec 2026 17:00:06 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/hu39xmGQFag.mp3" length="10772106" type="audio/mpeg" />
+      <itunes:duration>00:14:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/hu39xmGQFag/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
     <item>
       <title>Por qué las empresas de IA te regalan tokens: ¿nos quieren enganchar?</title>
       <description>¿Las empresas de inteligencia artificial nos quieren enganchar? La IA venía a quitarnos trabajo, y resulta que trabajamos más que antes: tokens que caducan, recargas gratis y la ansiedad de no gastarlo todo a tiempo.
