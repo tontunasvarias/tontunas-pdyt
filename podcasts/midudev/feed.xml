@@ -6,7 +6,7 @@
     <description>Programación, desarrollo web, inteligencia artificial y tecnología.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 18:30:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:00:14 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Programación, desarrollo web, inteligencia artificial y tecnología.</itunes:summary>
@@ -18,6 +18,35 @@
       <title>midudev</title>
       <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
     </image>
+    <item>
+      <title>Anthropic creó su propio lenguaje de programación.</title>
+      <description>Anthropic lanzó Rattle, un lenguaje inspirado en Rust que busca algo más ambicioso: demostrar matemáticamente que tu programa hace lo que debe hacer. 🤯
+
+Vemos cómo funcionan sus contratos, por qué importa cuando la IA escribe cada vez más código y Bob, un motor 3D para agentes hecho en Rattle que pesa alrededor de 1 MB.
+
+⚠️ Es un proyecto de investigación: no lo uses en producción.
+
+Capítulos:
+00:00 Anthropic lanza Rattle
+00:37 Sintaxis y contratos: requires y ensures
+01:17 Un compilador que se compila a sí mismo
+02:07 Todavía no es para producción
+02:38 Los objetivos del lenguaje
+03:20 Por qué lo ha creado Anthropic
+04:45 La PR con miles de comentarios
+05:26 Awesome Rattle: recursos para aprender
+05:56 Bob, el motor 3D para agentes, contra Blender
+08:06 ¿Lo reescribimos todo en Rust?
+09:15 Minecraft reescrito en Rust</description>
+      <link>https://www.youtube.com/watch?v=3WUUP6vLi9A</link>
+      <guid isPermaLink="false">youtube:3WUUP6vLi9A</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:14 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/3WUUP6vLi9A.mp3" length="7369395" type="audio/mpeg" />
+      <itunes:duration>00:10:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/3WUUP6vLi9A/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>Es MUCHO peor de lo que pensaba… (Renfe, DGT, Hacienda)</title>
       <description>¿Por qué España está sufriendo tantos ciberataques? Analizamos las últimas brechas de seguridad de Hacienda, Renfe, LaLiga y otras empresas, el papel de la inteligencia artificial y la alarmante falta de transparencia. ¿Quién protege realmente nuestros datos?
