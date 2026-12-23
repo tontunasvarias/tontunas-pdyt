@@ -6,12 +6,40 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 01:16:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:44:12 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>OpenAI tiene un nuevo modelo... y no puedes usarlo</title>
+      <description>OpenAI acaba de presentar GPT-Ada, su modelo más potente... y no vas a poder usarlo. Solo tendrán acceso las empresas e investigadores seleccionados de su nuevo programa, OpenAI Voyager.
+
+Vemos las demos más impresionantes: un núcleo RISC-V que arranca Linux, una escena de rally hecha con código en Blender, un juego 3D creado en dos semanas y un motor de JavaScript escrito en Rust en solo dos días. ¿Se acabó tener la mejor IA con una suscripción?
+
+Capítulos:
+00:00 OpenAI presenta GPT-Ada y Voyager
+01:10 Qué puede hacer y quién puede usarlo
+02:29 Un núcleo RISC-V que arranca Linux
+02:57 Escena de rally en Blender hecha con código
+03:48 Un juego 3D creado en dos semanas
+05:00 Motor de JavaScript en Rust en dos días
+05:48 OpenAI Voyager y los benchmarks
+08:29 ¿Se acabó la mejor IA por suscripción?
+09:50 Cómo funcionará el acceso a Voyager
+10:53 Higgsfield: vídeo generado con código
+12:16 La IA que clonó Apple Notes en 50 minutos
+14:50 Conclusión</description>
+      <link>https://www.youtube.com/watch?v=q3SOAWtNSu0</link>
+      <guid isPermaLink="false">youtube:q3SOAWtNSu0</guid>
+      <pubDate>Tue, 22 Dec 2026 14:44:12 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/q3SOAWtNSu0.mp3" length="11222561" type="audio/mpeg" />
+      <itunes:duration>00:15:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/q3SOAWtNSu0/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>SpaceX atrapa el cohete SuperHeavy fallando un motor!</title>
       <description>· Canal de noticias:  @CDMExtra  
