@@ -6,7 +6,7 @@
     <description>Exploración espacial, cohetes, SpaceX y actualidad aeroespacial.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 21:05:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:16:20 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Exploración espacial, cohetes, SpaceX y actualidad aeroespacial.</itunes:summary>
@@ -19,6 +19,25 @@
       <link>https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w</link>
     </image>
     <ytp:retentionCutoff>2026-12-07T21:31:19+00:00</ytp:retentionCutoff>
+    <item>
+      <title>SpaceX atrapa el cohete SuperHeavy fallando un motor!</title>
+      <description>· Canal de noticias:  @CDMExtra  
+· Podcast:  @SupersonicosAnonimos  
+· Discord: https://controldemision.com/discord
+· Twitter: https://twitter.com/ControlMision
+· Instagram: https://www.instagram.com/controldemision
+
+· Conviértete en miembro de este canal para disfrutar de las ventajas:
+https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
+      <link>https://www.youtube.com/watch?v=w5HjJxvHBys</link>
+      <guid isPermaLink="false">youtube:w5HjJxvHBys</guid>
+      <pubDate>Tue, 22 Dec 2026 01:16:20 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/w5HjJxvHBys.mp3" length="6009565" type="audio/mpeg" />
+      <itunes:duration>00:08:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/w5HjJxvHBys/hqdefault.jpg" />
+      <ytp:channel>controldemision</ytp:channel>
+    </item>
     <item>
       <title>[EN DIRECTO]: Lanzamiento de la Starship de SpaceX (Vuelo 16)</title>
       <description>SpaceX llevará a cabo el 16º lanzamiento de Starship y Super Heavy, con uno de los objetivos más ambiciosos del programa: intentar atrapar por primera vez la Starship y el superHeavy con los brazos de la torre. La misión despegará desde Starbase y buscará recuperar ambas etapas, con el regreso de Super Heavy tras la separación y, posteriormente, el retorno de Starship para intentar su captura.
