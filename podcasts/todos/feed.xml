@@ -6,12 +6,44 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 17:00:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:30:37 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Es MUCHO peor de lo que pensaba… (Renfe, DGT, Hacienda)</title>
+      <description>¿Por qué España está sufriendo tantos ciberataques? Analizamos las últimas brechas de seguridad de Hacienda, Renfe, LaLiga y otras empresas, el papel de la inteligencia artificial y la alarmante falta de transparencia. ¿Quién protege realmente nuestros datos?
+
+Capítulos:
+00:00 La ola de ciberataques en España
+00:42 Renfe, otra vez
+02:15 Redsys y el medio millón de tarjetas
+04:55 ¿Cómo pudieron robar el CVV?
+06:16 Me cancelaron dos entrevistas en la tele
+07:09 Por qué pasa ahora: IA y récord de vulnerabilidades
+08:34 brechas.es, el registro público que he creado
+09:57 Récord de brechas notificadas en España
+10:54 ¿De verdad no se puede hacer nada?
+12:07 Multas e impunidad
+13:48 La ley europea que España no ha aplicado
+15:09 Webs públicas con horario de oficina
+16:14 Artex y los ataques con IA
+18:07 El ciberataque a la DGT
+19:35 Lo que pido: transparencia y compensación
+21:49 Registro público y análisis forense
+24:06 LaLiga bloqueó brechas.es
+26:13 La brecha de datos de LaLiga</description>
+      <link>https://www.youtube.com/watch?v=1AcIFwhkWhM</link>
+      <guid isPermaLink="false">youtube:1AcIFwhkWhM</guid>
+      <pubDate>Tue, 22 Dec 2026 18:30:37 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/1AcIFwhkWhM.mp3" length="19505676" type="audio/mpeg" />
+      <itunes:duration>00:27:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/1AcIFwhkWhM/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>La IA ya era una locura antes de ChatGPT y casi nadie se enteró</title>
       <description>Cómo empezó de verdad la revolución de la inteligencia artificial: antes de ChatGPT ya estaban pasando locuras, pero casi nadie miraba. En 2012, un equipo arrasó en una competición de visión por computador y lo cambió todo.
