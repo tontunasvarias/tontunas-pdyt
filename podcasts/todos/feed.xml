@@ -6,12 +6,90 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 18:30:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:00:24 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Un programador júnior con IA podría quitarle el trabajo a un sénior</title>
+      <description>● Publi · InfoJobs: Prueba la demo de Viterbit aquí: https://empresas.infojobs.net/soluciones/ats-viterbit-reclutamiento?navOrigen=podcast_jon_viterbit&amp;navOrigen=emCmpExt%7Cpodcast_jon_viterbit&amp;utm_medium=affiliate&amp;utm_source=influencers&amp;utm_campaign=viterbit&amp;utm_content=podcast_jon
+
+Publi · Haz tu diagnóstico y descarga la guía, GRATIS: https://www.jonhernandez.education/diagnostico-interactivo-de-gobernanza/
+
+● Publi · Crea tu Web con la IA con Hostinger aquí: https://hostinger.com/inteligencia (Usa el cupón INTELIGENCIA para un 10% descuento)
+
+¡Únete al Club de la IA! estar al día, aprender y aplicar la IA, siempre acompañado: https://clubdelaia.com/
+
+► Invitado · Jordi Cabot: https://lu.linkedin.com/in/jcabot
+
+En el episodio de hoy tenemos el placer de contar con Jordi Cabot, investigador titular de una cátedra FNR PEARL y director de Ingeniería de Software en LIST. Hablamos de cómo la IA está cambiando el desarrollo de software, de los límites de la generación automática de código, del futuro laboral de los programadores y de los equipos mixtos de humanos y agentes. Espero que os guste.
+
+► Regalos · Descuentos
+Guía para usar ChatGPT como un PRO: https://www.jonhernandez.education/guia-chatgpt-gratis/
+Guía NotebookLM: https://www.jonhernandez.education/guia-notebooklm/
+Guía imágenes con ChatGPT y Nano Banana: https://www.jonhernandez.education/imagen/
+Guía VibeCoding: https://www.jonhernandez.education/guia-vibe-coding-crea-software-sin-saber-programar/
+
+► Comunidad · Noticias IA
+Mi libro la hostIA que viene: https://www.jonhernandez.education/la-hostia-que-viene/
+Newsletter con las mejores Noticias de IA: https://www.jonhernandez.education/newsletter-ia/
+Canal de WhatsApp sobre IA: https://www.whatsapp.com/channel/0029VaDBcuy3WHTZIOgD1Q2n
+Comunidad de Discord: https://discord.gg/mNEyUN2g8e
+Web con las mejores IAs: https://iaperfecta.com
+
+► Contacto profesional
+Patrocinios, colaboraciones y negocios: iban@jonhernandez.education
+Ponencias y eventos: hola@jonhernandez.education
+
+► Web de Jon Hernández · Formación y proyectos de IA: https://www.jonhernandez.education/
+
+► Suscríbete y activa las Notifificaciones aquí: https://www.youtube.com/@la_inteligencia_artificial
+___________________________
+
+▷ Timestamps:
+00:00 Trailer
+01:40 Jordi Cabot y la IA en Luxemburgo
+02:49 ¿Es el fin de la era del software?
+04:11 Del "vibe coding" al desarrollo agéntico
+06:09 Cómo llegó Jordi a la IA generativa
+10:56 El punto de inflexión en la generación de código
+14:16 Besser: reinventar un proyecto cada año
+18:57 La ansiedad de no exprimir la IA
+22:50 Programar es mucho más que escribir código
+27:41 Democratización del software y nuevos empleos
+31:39 Pensamiento computacional para todos
+33:38 La paradoja de Jevons y los programadores
+36:16 ¿Va a desaparecer el SaaS?
+39:20 ¿Superinteligencia? Lo que de verdad preocupa
+42:30 Cómo vive la sociedad la adopción de la IA
+45:33 Qué se puede crear hoy con IA (y qué no)
+47:08 ¿Escala una app hecha con vibe coding?
+49:36 Agentes en la nube: el verdadero salto
+51:47 Cursor, Claude Code y Codex: con qué trabajar
+52:39 Planificar con un modelo y ejecutar con otro
+56:45 Varios agentes y cómo testear su código
+59:17 ¿Estudiar programación con 16 años?
+1:03:37 Cómo enseñar y evaluar en la era de la IA
+1:10:08 El gran problema de los juniors
+1:12:02 Qué hace un junior y qué hace un senior
+1:19:01 Seniors, despidos y la excusa de la IA
+1:21:22 Las empresas que no pueden usar los mejores modelos
+1:25:22 El coste real de los tokens y las suscripciones
+1:32:07 Dependencia del proveedor y precios futuros
+1:34:44 Cómo reducir el gasto en tokens
+1:38:07 Software que se crea a sí mismo
+1:43:53 A los programadores los matan cada 10 años</description>
+      <link>https://www.youtube.com/watch?v=XuCgseUB3sc</link>
+      <guid isPermaLink="false">youtube:XuCgseUB3sc</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:24 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/inteligencia-artificial/XuCgseUB3sc.mp3" length="75765595" type="audio/mpeg" />
+      <itunes:duration>01:45:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/XuCgseUB3sc/hqdefault.jpg" />
+      <ytp:channel>inteligencia-artificial</ytp:channel>
+    </item>
     <item>
       <title>Es MUCHO peor de lo que pensaba… (Renfe, DGT, Hacienda)</title>
       <description>¿Por qué España está sufriendo tantos ciberataques? Analizamos las últimas brechas de seguridad de Hacienda, Renfe, LaLiga y otras empresas, el papel de la inteligencia artificial y la alarmante falta de transparencia. ¿Quién protege realmente nuestros datos?
