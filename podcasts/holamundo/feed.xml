@@ -18,6 +18,7 @@
       <title>HolaMundo</title>
       <link>https://www.youtube.com/channel/UC4FHiPgS1KXkUMx3dxBUtPg</link>
     </image>
+    <ytp:retentionCutoff>2026-12-09T13:00:15+00:00</ytp:retentionCutoff>
     <item>
       <title>De desarrollador a Forward Deployed Engineer: Qué aprender el 2027?</title>
       <description>¿Qué es un Forward Deployed Engineer (FDE) y qué está pasando con este rol en Latinoamérica y España? En diciembre de 2024 casi nadie lo buscaba; hoy es una categoría propia. En este video te muestro de dónde viene, quién está contratando, cuánto se paga, qué piden realmente los avisos y cómo puedes empezar a prepararte esta misma semana.
@@ -67,55 +68,6 @@ https://www.amazon.com/stores/Nicolas-Schurmann/author/B0DFWS1DX3</description>
       <itunes:duration>00:12:24</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i3.ytimg.com/vi/foTmvzJ5NKo/hqdefault.jpg" />
-      <ytp:channel>holamundo</ytp:channel>
-    </item>
-    <item>
-      <title>Curso de Pi desde cero: Ingeniería agéntica con Pi</title>
-      <description>Curso de Pi desde cero: ingeniería agéntica con Pi
-
-En este curso aprendes a usar Pi, el agente de programación de código abierto. Vemos cómo funciona por dentro, cómo se compara con Claude Code y Codex, cómo instalarlo y conectarlo con distintos proveedores de modelos, y cómo trabajar con él día a día: permisos, tools, archivos, memoria, contexto, seguridad y tu primer proyecto.
-
-Esta es la primera parte del curso. El curso completo de Ingeniería agéntica con Pi está en la academia Hola Mundo 👉 https://academia.holamundo.io
-
-🎟️ Cupones de descuento
-- PI30: 30% de descuento en el curso de Ingeniería agéntica con Pi.
-- HOLAMUNDO15: 15% de descuento en la suscripción anual, con acceso a todo el contenido de la academia.
-
-⏱️ Capítulos
-
-00:00:00 Bienvenida
-00:02:23 Requisitos
-00:04:31 Estructura del curso
-00:08:06 ¿Qué es Pi?
-00:14:24 Núcleo de Pi
-00:18:05 Formas de usar Pi
-00:20:39 Claude Code y Codex vs Pi
-00:29:51 Recordatorio: curso completo y cupones
-00:30:16 Proveedores
-00:40:41 Instalación
-00:44:39 Primeros pasos
-00:54:07 Pi y permisos
-00:57:08 Tools
-01:04:19 Inclusión y exclusión
-01:06:28 Archivos y comandos
-01:11:45 Steering y follow up
-01:14:43 Primer proyecto
-01:20:06 Memoria
-01:24:20 Contexto
-01:30:31 Seguridad
-01:34:06 ¡Felicitaciones! Cómo seguir
-
-#Pi #IngenieriaAgentica #AgentesDeIA #HolaMundo
-
-⭐️ Todos mis libros ⭐️
-https://www.amazon.com/stores/Nicolas-Schurmann/author/B0DFWS1DX3</description>
-      <link>https://www.youtube.com/watch?v=YULBVQeH8LY</link>
-      <guid isPermaLink="false">youtube:YULBVQeH8LY</guid>
-      <pubDate>Wed, 09 Dec 2026 13:00:15 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/holamundo/YULBVQeH8LY.mp3" length="67950176" type="audio/mpeg" />
-      <itunes:duration>01:34:22</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/YULBVQeH8LY/hqdefault.jpg" />
       <ytp:channel>holamundo</ytp:channel>
     </item>
   </channel>
