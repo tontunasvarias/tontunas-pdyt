@@ -6,12 +6,31 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 19:00:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:16:20 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>SpaceX atrapa el cohete SuperHeavy fallando un motor!</title>
+      <description>· Canal de noticias:  @CDMExtra  
+· Podcast:  @SupersonicosAnonimos  
+· Discord: https://controldemision.com/discord
+· Twitter: https://twitter.com/ControlMision
+· Instagram: https://www.instagram.com/controldemision
+
+· Conviértete en miembro de este canal para disfrutar de las ventajas:
+https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
+      <link>https://www.youtube.com/watch?v=w5HjJxvHBys</link>
+      <guid isPermaLink="false">youtube:w5HjJxvHBys</guid>
+      <pubDate>Tue, 22 Dec 2026 01:16:20 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/w5HjJxvHBys.mp3" length="6009565" type="audio/mpeg" />
+      <itunes:duration>00:08:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/w5HjJxvHBys/hqdefault.jpg" />
+      <ytp:channel>controldemision</ytp:channel>
+    </item>
     <item>
       <title>NOTICIAS IA: Gemini Titanium, el nuevo modelo de Google que no podrás probar</title>
       <description>● Publi · Smart CRM AI GRATIS de HubSpot aquí: https://clickhubspot.com/x9yj
