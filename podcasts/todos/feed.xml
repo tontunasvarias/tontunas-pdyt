@@ -6,12 +6,42 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 19:00:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:00:06 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Anthropic limita a Claude (menos para ellos)</title>
+      <description>Anthropic confirma que limitará a Claude para investigar y entrenar modelos de IA... pero sus propios modelos internos no tendrán esos límites. 🤔
+
+Analizamos qué se bloquea y qué no, por qué "es su producto y pueden hacer lo que quieran" no es un buen argumento, y la licencia MIT-NC (MIT No Claude), que permite usar el código a todos... excepto a Anthropic.
+
+Capítulos:
+00:00 Anthropic limitará a Claude
+01:38 Qué no se bloquea
+01:50 Sus modelos internos no tienen límites
+02:18 La polémica: "es su producto"
+03:04 Por qué es una falacia
+04:10 El ejemplo de Sonic
+05:00 Usar Opus y poder criticarlo
+05:43 ¿Pueden hacer lo que quieran?
+06:55 El cómic de la escalera
+08:00 Me gusta Apple y también la critico
+08:26 MIT-NC: la licencia MIT No Claude
+09:18 Por qué no es open source
+09:45 ¿Por qué Anthropic y no OpenAI?
+10:11 Los libros con los que entrenaron a Claude</description>
+      <link>https://www.youtube.com/watch?v=3oZgQfKyVsI</link>
+      <guid isPermaLink="false">youtube:3oZgQfKyVsI</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:06 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/3oZgQfKyVsI.mp3" length="8183162" type="audio/mpeg" />
+      <itunes:duration>00:11:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/3oZgQfKyVsI/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>He creado una película interactiva con GPT-6.3-Astra y Muse Video 2</title>
       <description>🎁 OFERTA: si eres nuevo en Higgsfield y te registras con mi enlace, tienes 7 días gratis de Muse Video 2 y Muse Image 2 con cualquier plan, sin límites de concurrencia ni de lotes y sin ralentizaciones:
