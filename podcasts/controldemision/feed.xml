@@ -18,7 +18,7 @@
       <title>Control de Misión</title>
       <link>https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w</link>
     </image>
-    <ytp:retentionCutoff>2026-12-07T21:31:19+00:00</ytp:retentionCutoff>
+    <ytp:retentionCutoff>2026-12-09T16:10:06+00:00</ytp:retentionCutoff>
     <item>
       <title>Lo mejor de Starship vuelo 16: El Santo Grial de la Coheteria</title>
       <description>· Canal de noticias:  @CDMExtra  
@@ -96,27 +96,6 @@ https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
       <itunes:duration>00:08:31</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i3.ytimg.com/vi/2pf0rHxRcWs/hqdefault.jpg" />
-      <ytp:channel>controldemision</ytp:channel>
-    </item>
-    <item>
-      <title>¿Estamos a punto de encontrar vida fuera de La Tierra?</title>
-      <description>Charlamos de astrobiología con Carlos Briones, divulgador, escritor y cientifico investigador del CSIC en el Centro de Astrobiología de España para responder una pregunta: ¿Cuánto falta para que encontremos vida fuera de la Tierra?
-
-· Canal de noticias:  @CDMExtra  
-· Podcast:  @SupersonicosAnonimos  
-· Discord: https://controldemision.com/discord
-· Twitter: https://twitter.com/ControlMision
-· Instagram: https://www.instagram.com/controldemision
-
-· Conviértete en miembro de este canal para disfrutar de las ventajas:
-https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
-      <link>https://www.youtube.com/watch?v=MHIFdHiqXSw</link>
-      <guid isPermaLink="false">youtube:MHIFdHiqXSw</guid>
-      <pubDate>Wed, 09 Dec 2026 16:10:06 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/MHIFdHiqXSw.mp3" length="10070249" type="audio/mpeg" />
-      <itunes:duration>00:13:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/MHIFdHiqXSw/hqdefault.jpg" />
       <ytp:channel>controldemision</ytp:channel>
     </item>
   </channel>
