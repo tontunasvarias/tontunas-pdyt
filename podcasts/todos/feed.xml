@@ -6,12 +6,59 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 16:00:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:00:24 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>He creado una película interactiva con GPT-6.3-Astra y Muse Video 2</title>
+      <description>🎁 OFERTA: si eres nuevo en Higgsfield y te registras con mi enlace, tienes 7 días gratis de Muse Video 2 y Muse Image 2 con cualquier plan, sin límites de concurrencia ni de lotes y sin ralentizaciones:
+👉 https://midu.link/higgsfield
+
+He creado una película interactiva de zombis navideña con GPT-6.3-Astra: tú tomas las decisiones y la historia continúa sin cortes. Astra me ayudó con el guion y las escenas, y los vídeos los generé con Muse Video 2. Te cuento cómo lo he hecho, cuánto me ha costado y cómo la he programado.
+
+🎮 Juega a The Last Xmas:
+👉 https://midu.link/xmas
+
+En el vídeo verás:
+- Comparativa de modelos de vídeo: Muse Video 2, Seedance, Kling, Wan y MiniMax
+- Cómo generar vídeos e imágenes desde Claude Code y Codex con el MCP de Higgsfield
+- Cómo mantener la continuidad entre escenas con Video Extend
+- Cómo funcionaba Black Mirror: Bandersnatch, de Netflix
+- Cómo reproducir vídeo sin cortes en el navegador con grafos, TypeScript, FFmpeg y Media Source Extensions
+
+⏱️ Capítulos
+0:00 Jugamos a la película interactiva
+0:52 Probando modelos de vídeo con IA
+1:18 Higgsfield y su MCP
+1:59 Creando a los personajes
+2:41 ¿Cuánto cuesta generar la película?
+4:00 Del guion a las escenas
+4:41 Video Extend: continuar un vídeo
+5:17 Cómo lo hizo Netflix con Bandersnatch
+6:06 La historia es un grafo
+6:52 El problema de cambiar de vídeo
+7:29 Media Source Extensions
+9:12 Errores de la IA y cómo los corregí
+12:12 Lo que me ha costado de verdad
+13:51 Oferta de Higgsfield y despedida
+
+💬 ¿Por dónde seguirías la historia? Te leo en los comentarios.
+
+Vídeo en colaboración con Higgsfield. Los precios y las ofertas pueden cambiar.
+
+#InteligenciaArtificial #Programación #JavaScript</description>
+      <link>https://www.youtube.com/watch?v=2Ny67SAw7JA</link>
+      <guid isPermaLink="false">youtube:2Ny67SAw7JA</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:24 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/2Ny67SAw7JA.mp3" length="10577128" type="audio/mpeg" />
+      <itunes:duration>00:14:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/2Ny67SAw7JA/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>Anthropic creó su propio lenguaje de programación.</title>
       <description>Anthropic lanzó Rattle, un lenguaje inspirado en Rust que busca algo más ambicioso: demostrar matemáticamente que tu programa hace lo que debe hacer. 🤯
