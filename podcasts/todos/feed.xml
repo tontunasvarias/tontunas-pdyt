@@ -6,12 +6,28 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 15:00:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:00:06 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Google le cobrará a ChatGPT y Claude por entrar a tu Gmail</title>
+      <description>Google empezará a cobrar a los agentes de IA por acceder a Gmail, Drive y Calendar.
+
+Desde febrero de 2027 tendrán que pasar por sus herramientas oficiales y en abril llega el cobro. Vemos cuánto costará, cómo afecta a ChatGPT y Claude, y por qué podrían acabar lanzando su propio correo.
+
+Además, Gemini Helium y el lío de nombres de Google, Mistral 5, Muse Glimmer 1.5 y lo nuevo de DeepSeek.</description>
+      <link>https://www.youtube.com/watch?v=LJXDQSw6bw0</link>
+      <guid isPermaLink="false">youtube:LJXDQSw6bw0</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:06 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/LJXDQSw6bw0.mp3" length="8931100" type="audio/mpeg" />
+      <itunes:duration>00:12:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/LJXDQSw6bw0/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>Anthropic limita a Claude (menos para ellos)</title>
       <description>Anthropic confirma que limitará a Claude para investigar y entrenar modelos de IA... pero sus propios modelos internos no tendrán esos límites. 🤔
