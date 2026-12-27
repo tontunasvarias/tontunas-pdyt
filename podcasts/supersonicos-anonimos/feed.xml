@@ -18,7 +18,7 @@
       <title>Supersónicos Anónimos</title>
       <link>https://www.youtube.com/channel/UCfyyZJ87K12yGPvV3giE9rA</link>
     </image>
-    <ytp:retentionCutoff>2026-12-09T17:00:31+00:00</ytp:retentionCutoff>
+    <ytp:retentionCutoff>2026-12-10T17:00:07+00:00</ytp:retentionCutoff>
     <item>
       <title>La IA ya era una locura antes de ChatGPT y casi nadie se enteró</title>
       <description>Cómo empezó de verdad la revolución de la inteligencia artificial: antes de ChatGPT ya estaban pasando locuras, pero casi nadie miraba. En 2012, un equipo arrasó en una competición de visión por computador y lo cambió todo.
@@ -362,40 +362,6 @@ Capítulos
       <itunes:duration>00:18:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i4.ytimg.com/vi/3_nah0UcAg8/hqdefault.jpg" />
-      <ytp:channel>supersonicos-anonimos</ytp:channel>
-    </item>
-    <item>
-      <title>Así serán los Cazas del Futuro</title>
-      <description>Los cazas del futuro no volarán solos: irán escoltados por drones armados que harán de señuelo, de sensor y de arsenal volante. Pero eso no jubila a los aviones de generaciones anteriores.
-
-🎙️ Episodio completo con Juanjo Fernández: https://youtu.be/RYHCNiPRg7M
-📖 Su libro, «Las claves de la guerra»: https://arpaeditores.com/products/las-claves-de-la-guerra
-
-Hablamos con Juanjo Fernández, ingeniero industrial, analista de defensa y escritor, del combate colaborativo entre aviones tripulados y no tripulados, de la carrera sin fin entre el stealth y los radares, y de por qué Estados Unidos sigue comprando F-15 en plena era del F-35.
-
-¿Crees que llegaremos a ver cazas sin piloto? Te leemos en comentarios.
-
-Capítulos
-0:00 ¿Cómo serán los cazas del futuro?
-0:28 Combate colaborativo: cazas tripulados y drones
-1:06 ¿Una guerra solo de drones? Lo que sí y lo que no
-1:56 Drones escolta: señuelos y vectores de ataque
-3:08 La lanza y el escudo: stealth contra radar
-3:54 Engañar al enemigo: la guerra electrónica
-4:16 ¿Por qué EE. UU. sigue comprando F-15?
-5:20 Lo que manda es la misión, no el avión
-6:06 La lección de la Guerra Fría: gana quien tiene más aviones
-
-Foto: Jack Eckersley / Wikimedia Commons, OGL v1.0
-
-#Cazas #SextaGeneracion #Aviacion</description>
-      <link>https://www.youtube.com/watch?v=0on0cZrWosY</link>
-      <guid isPermaLink="false">youtube:0on0cZrWosY</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:07 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/0on0cZrWosY.mp3" length="5316799" type="audio/mpeg" />
-      <itunes:duration>00:07:23</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i1.ytimg.com/vi/0on0cZrWosY/hqdefault.jpg" />
       <ytp:channel>supersonicos-anonimos</ytp:channel>
     </item>
   </channel>
