@@ -18,6 +18,7 @@
       <title>midudev</title>
       <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
     </image>
+    <ytp:retentionCutoff>2026-12-11T16:45:06+00:00</ytp:retentionCutoff>
     <item>
       <title>Google le cobrará a ChatGPT y Claude por entrar a tu Gmail</title>
       <description>Google empezará a cobrar a los agentes de IA por acceder a Gmail, Drive y Calendar.
@@ -410,39 +411,6 @@ Articulo analizado: https://x.com/5ro4/status/2130671260594303323</description>
       <itunes:duration>00:28:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i4.ytimg.com/vi/7txxEiQRqFw/hqdefault.jpg" />
-      <ytp:channel>midudev</ytp:channel>
-    </item>
-    <item>
-      <title>Crea agentes de IA desde cero con TypeScript</title>
-      <description>Crea tu propio agente de IA desde cero con TypeScript: herramientas propias, MCP, multiagente y memoria persistente 🤖🏃‍♂️
-
-En este video construimos un agente con Strands Agents SDK, el SDK de código abierto de AWS. Es una entrenadora de running que se conecta a mi reloj COROS por MCP para revisar mis entrenamientos de verdad. Además consulta a una fisioterapeuta y a un nutricionista, que son otros agentes con sus propias herramientas, y recuerda lo que le cuentas entre conversaciones.
-
-🔗 Enlaces
-📦 Repositorio del proyecto: https://github.com/midudev/strands-midu-demo
-📚 Documentación de Strands Agents: https://strandsagents.com
-⌚ COROS MCP: https://github.com/coroslab/COROS-MCP
-
-Capítulos
-0:00 Demo: entrenadora, fisio y nutricionista
-2:27 Qué es Strands Agents SDK
-3:11 ¿Qué es un agente?
-5:33 Usa cualquier modelo
-6:10 Tu primer agente en TypeScript
-9:47 Crear una herramienta propia (calcular ritmo)
-16:32 Conectar el MCP de COROS
-22:30 Multiagente: fisio y nutricionista
-29:47 Memoria persistente
-34:44 Conclusión
-
-#IA #Agentes #TypeScript #MCP #AWS #Programacion</description>
-      <link>https://www.youtube.com/watch?v=0KrZ3I_rN0A</link>
-      <guid isPermaLink="false">youtube:0KrZ3I_rN0A</guid>
-      <pubDate>Fri, 11 Dec 2026 16:45:06 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/0KrZ3I_rN0A.mp3" length="25682591" type="audio/mpeg" />
-      <itunes:duration>00:35:40</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i1.ytimg.com/vi/0KrZ3I_rN0A/hqdefault.jpg" />
       <ytp:channel>midudev</ytp:channel>
     </item>
   </channel>
