@@ -6,7 +6,7 @@
     <description>Programación, desarrollo de software y carrera profesional.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 19:00:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:00:34 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/bettatech/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Programación, desarrollo de software y carrera profesional.</itunes:summary>
@@ -18,6 +18,39 @@
       <title>BettaTech</title>
       <link>https://www.youtube.com/channel/UCSf6S_PAhXsqGMTPDiKgdRg</link>
     </image>
+    <item>
+      <title>¿Estamos listos para la IA de 2027? Mis predicciones</title>
+      <description>► Mi Academia de Ciencias de la Computación: https://link.bettatech.net/academia
+Sígueme en https://www.instagram.com/betta_tech/
+
+✉️  CONTACTO PROFESIONAL:
+► Respuesta no garantizada: 
+bettatechyt@gmail.com
+
+📚 LIBROS 📚 
+Design Patterns 
+► https://amzn.to/39XuQlq
+Head First Design Patterns 
+► https://amzn.to/2uq6XUq
+Refactoring 
+► https://amzn.to/2SQnf2c
+Clean Architecture 
+►  https://amzn.to/3bZVonJ
+Clean Code 
+► https://amzn.to/32WVKq3
+Introduction to Algorithms 
+► https://amzn.to/34SyVFP
+Cracking the Coding Interview 
+► https://amzn.to/2QkdwC6</description>
+      <link>https://www.youtube.com/watch?v=UhjFD9bDjn0</link>
+      <guid isPermaLink="false">youtube:UhjFD9bDjn0</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:34 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/bettatech/UhjFD9bDjn0.mp3" length="13291773" type="audio/mpeg" />
+      <itunes:duration>00:18:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/UhjFD9bDjn0/hqdefault.jpg" />
+      <ytp:channel>bettatech</ytp:channel>
+    </item>
     <item>
       <title>Construí una Software Factory y esto es lo que hace de verdad</title>
       <description>► Mi Academia de Ciencias de la Computación: https://link.bettatech.net/academia
