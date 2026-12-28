@@ -6,12 +6,81 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 19:00:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:00:24 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS</title>
+      <description>● Publi · Descubre aquí Factorial, la IA para empresas: https://okt.to/CoUOvh
+
+¡Únete al Club de la IA! estar al día, aprender y aplicar la IA, siempre acompañado: https://clubdelaia.com/
+
+¡Buenas a todos! Pensaba que esta semana iba a ser tranquila, pero está siendo una auténtica locura. Anthropic presenta Opus 5.6, aunque la noticia increíble es que Sonnet 5.6 sea gratis. Además, con GPT-ADA de OpenAI y el Model 8 de Anthropic vemos que los laboratorios van mucho más por delante de lo que pensábamos. Ojo, porque estamos perdiendo la capacidad de medir dónde estamos. ¡Esto y mucho más en el vídeo de hoy!
+
+● Publi
+Productos Apple en Rossellimac, Apple Premium Partner: https://rossellimac.es/
+Consigue tu Plaud Note AI con Descuento: https://bit.ly/plaud_ai_jonhernandez Compra en Amazon: https://amzn.to/4lQEGM1
+
+► Regalos · Descuentos
+Guía para usar ChatGPT como un PRO: https://www.jonhernandez.education/guia-chatgpt-gratis/
+Guía NotebookLM: https://www.jonhernandez.education/guia-notebooklm/
+Guía imágenes con ChatGPT y Nano Banana: https://www.jonhernandez.education/imagen/
+Guía VibeCoding: https://www.jonhernandez.education/guia-vibe-coding-crea-software-sin-saber-programar/
+
+► Comunidad · Noticias IA
+Mi libro la hostIA que viene: https://www.jonhernandez.education/la-hostia-que-viene/
+Newsletter con las mejores Noticias de IA: https://www.jonhernandez.education/newsletter-ia/
+Canal de WhatsApp sobre IA: https://www.whatsapp.com/channel/0029VaDBcuy3WHTZIOgD1Q2n
+Comunidad de Discord: https://discord.gg/mNEyUN2g8e
+Web con las mejores IAs: https://iaperfecta.com
+
+► Contacto profesional
+Patrocinios, colaboraciones y negocios: iban@jonhernandez.education
+Ponencias y eventos: hola@jonhernandez.education
+
+► Web de Jon Hernández · Formación y proyectos de IA: https://www.jonhernandez.education/
+
+► Suscríbete y activa las Notifificaciones aquí: https://www.youtube.com/@la_inteligencia_artificial
+___________________________
+
+▷ Links de interés:
+Modelos Claude 5.6: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+Benchmarks de Sonnet 5.6: https://artificialanalysis.ai/
+Programa Voyager de OpenAI: https://openai.com/es-ES/index/voyager/
+Pausa de 14 días: https://www.anthropic.com/news/piloting-a-speed-limit
+Riesgos superan la evaluación: https://x.com/ajeya_cotra/status/2135506377087070252
+Constitución de Anthropic 2.0: https://www.anthropic.com/constitution
+Colaboración con Muse Network: https://x.com/Muse/status/2135114649427116080?s=48
+Hardware con Muse Gadgets: https://x.com/alexandr_wang/status/2106113742266089526?s=48
+Figure AI: 400 robots: https://x.com/Figure_robot/status/2135405145169047564?s=48
+
+▷ Timestamps:
+00:00 Introducción
+00:52 Anthropic lanza Opus 5.6 y Sonnet 5.6
+03:27 Sonnet 5.6, gratis en Claude
+08:12 Opus 5.6 crea vídeos con código
+10:39 Claude duplica el uso hasta el 3 de enero
+12:48 Las restricciones de Opus 5.6
+13:55 Factorial: gestiona tu empresa con IA
+15:31 OpenAI presenta Voyager y GPT-Ada
+19:23 Anthropic ya ha entrenado Model 8
+22:52 METR investiga a Anthropic desde dentro
+27:24 La nueva constitución de Claude
+32:39 Meta lanza Muse Network
+35:21 Meta presenta Muse Gadgets
+36:26 Figure: 400 robots que aprenden a la vez</description>
+      <link>https://www.youtube.com/watch?v=PO1qMmwywZU</link>
+      <guid isPermaLink="false">youtube:PO1qMmwywZU</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:24 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/inteligencia-artificial/PO1qMmwywZU.mp3" length="27048377" type="audio/mpeg" />
+      <itunes:duration>00:37:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i1.ytimg.com/vi/PO1qMmwywZU/hqdefault.jpg" />
+      <ytp:channel>inteligencia-artificial</ytp:channel>
+    </item>
     <item>
       <title>¿Estamos listos para la IA de 2027? Mis predicciones</title>
       <description>► Mi Academia de Ciencias de la Computación: https://link.bettatech.net/academia
