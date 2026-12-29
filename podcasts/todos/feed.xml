@@ -6,12 +6,48 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 19:00:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:15:37 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Bun quiere sustituir a todas tus herramientas</title>
+      <description>Bun 1.5 ya está aquí y quiere ser tu todo en uno: comprobador de tipos, linter, formateador y hasta un compilador para tu código TypeScript. 🤯
+
+Vemos cuánto mejora frente a TypeScript, ESLint y Prettier, qué gana Claude Code al compilarse con Bun y el gran problema que le sigo viendo: desplegarlo a producción.
+
+Además, TypeScript 7.1 y sus content mappers para tener tipos al importar archivos de Astro, Vue o SQL, y la línea de HTML que evita que el teclado del móvil rompa tu layout, que por fin llega a Safari 27.3.
+
+Capítulos:
+00:00 Bun 1.5 quiere ser un todo en uno
+00:22 Type checking más rápido que TypeScript
+00:40 Linter y formateador contra ESLint y Prettier
+01:11 Bun install y el nuevo compilador
+01:45 ¿Hace falta migrar a Rust?
+02:16 El problema de Bun: llevarlo a producción
+02:37 ¿Lo reescribimos todo en Rust?
+03:43 Minecraft reescrito en Rust
+04:23 Novedades de TypeScript 7.1
+05:17 Content mappers: tipos de Astro, Vue y SQL
+06:22 La línea de HTML para el teclado del móvil
+07:25 No es nuevo, pero por fin llega a Safari
+07:52 Todo lo nuevo de Safari 27.3
+
+Enlaces:
+Bun 1.5: https://bun.com/blog/bun-v1.5
+TypeScript 7.1: https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/
+Safari 27.3: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/</description>
+      <link>https://www.youtube.com/watch?v=_yxRkmcomOk</link>
+      <guid isPermaLink="false">youtube:_yxRkmcomOk</guid>
+      <pubDate>Tue, 29 Dec 2026 15:15:37 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/_yxRkmcomOk.mp3" length="6586976" type="audio/mpeg" />
+      <itunes:duration>00:09:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/_yxRkmcomOk/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS</title>
       <description>● Publi · Descubre aquí Factorial, la IA para empresas: https://okt.to/CoUOvh
