@@ -6,12 +6,80 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 15:15:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:00:13 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Por qué tantas empresas fracasan al implementar la IA - Katy George</title>
+      <description>● Publi · InfoJobs: Prueba la demo de Viterbit aquí: https://empresas.infojobs.net/soluciones/ats-viterbit-reclutamiento?navOrigen=podcast_jon_viterbit&amp;navOrigen=emCmpExt%7Cpodcast_jon_viterbit&amp;utm_medium=affiliate&amp;utm_source=influencers&amp;utm_campaign=viterbit&amp;utm_content=podcast_jon
+
+● Publi · Crea tu Web con la IA con Hostinger aquí: https://hostinger.com/inteligencia (Usa el cupón INTELIGENCIA para un 10% descuento)
+
+Publi · Haz tu diagnóstico y descarga la guía, GRATIS: https://www.jonhernandez.education/diagnostico-interactivo-de-gobernanza/
+
+¡Únete al Club de la IA! estar al día, aprender y aplicar la IA, siempre acompañado: https://clubdelaia.com/
+
+► Invitado · Katy George: https://www.linkedin.com/in/katygeorge1
+
+En el episodio de hoy tenemos el placer de contar con Katy George, quien lidera la transformación laboral y organizativa con IA en Microsoft, fue directora de Personas de McKinsey y es doctora en Economía Empresarial por Harvard. Hablamos de cómo transformar las empresas con IA, su impacto en el empleo y los perfiles júnior, las habilidades necesarias para adaptarse y el papel de los líderes en su adopción. Espero que os guste.
+
+► Regalos · Descuentos
+Guía para usar ChatGPT como un PRO: https://www.jonhernandez.education/guia-chatgpt-gratis/
+Guía NotebookLM: https://www.jonhernandez.education/guia-notebooklm/
+Guía imágenes con ChatGPT y Nano Banana: https://www.jonhernandez.education/imagen/
+Guía VibeCoding: https://www.jonhernandez.education/guia-vibe-coding-crea-software-sin-saber-programar/
+
+► Comunidad · Noticias IA
+Mi libro la hostIA que viene: https://www.jonhernandez.education/la-hostia-que-viene/
+Newsletter con las mejores Noticias de IA: https://www.jonhernandez.education/newsletter-ia/
+Canal de WhatsApp sobre IA: https://www.whatsapp.com/channel/0029VaDBcuy3WHTZIOgD1Q2n
+Comunidad de Discord: https://discord.gg/mNEyUN2g8e
+Web con las mejores IAs: https://iaperfecta.com
+
+► Contacto profesional
+Patrocinios, colaboraciones y negocios: iban@jonhernandez.education
+Ponencias y eventos: hola@jonhernandez.education
+
+► Web de Jon Hernández · Formación y proyectos de IA: https://www.jonhernandez.education/
+
+► Suscríbete y activa las Notifificaciones aquí: https://www.youtube.com/@la_inteligencia_artificial
+___________________________
+
+▷ Timestamps:
+00:00 Trailer
+00:01:57 Microsoft transforma su plantilla con IA
+00:04:28 Cómo la IA redefine el trabajo
+00:06:52 ¿La IA destruirá empleos?
+00:12:42 Menos contrataciones, más automatización
+00:15:34 InfoJobs: Viterbit
+00:17:10 El valor del talento joven
+00:23:21 ¿Por qué cuesta adoptar IA?
+00:25:46 IA y bienestar laboral
+00:28:18 Aprendizaje continuo y cambio cultural
+00:32:15 Hostinger: AI Builder
+00:33:47 Cómo proteger tu carrera profesional
+00:36:09 Habilidades para el futuro laboral
+00:40:11 Reinventar la educación con IA
+00:43:32 Riesgos y prioridades de la IA
+00:46:06 IA: ¿herramienta o compañera?
+00:49:40 Rosellimac: Diagnóstico y guía
+00:51:29 Copilot como apoyo personal
+00:52:34 El nuevo papel del liderazgo
+00:57:24 Convertir productividad en resultados empresariales
+01:03:42 Los retos de la transformación empresarial
+01:06:20 Recursos humanos ante la IA</description>
+      <link>https://www.youtube.com/watch?v=nFEnuJPz_F4</link>
+      <guid isPermaLink="false">youtube:nFEnuJPz_F4</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:13 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/inteligencia-artificial/nFEnuJPz_F4.mp3" length="51230659" type="audio/mpeg" />
+      <itunes:duration>01:11:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/nFEnuJPz_F4/hqdefault.jpg" />
+      <ytp:channel>inteligencia-artificial</ytp:channel>
+    </item>
     <item>
       <title>Bun quiere sustituir a todas tus herramientas</title>
       <description>Bun 1.5 ya está aquí y quiere ser tu todo en uno: comprobador de tipos, linter, formateador y hasta un compilador para tu código TypeScript. 🤯
