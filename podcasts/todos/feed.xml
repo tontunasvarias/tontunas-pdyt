@@ -68,6 +68,36 @@ Capítulos
       <ytp:channel>supersonicos-anonimos</ytp:channel>
     </item>
     <item>
+      <title>Lo que escondía Claude es peor de lo que crees</title>
+      <description>Claude Desktop incluía un módulo oculto, Umber Finch, capaz de generar un informe de 136 campos sobre tu ordenador: hardware, antivirus, identificadores y hasta un conteo de pulsaciones. Anthropic dice que era una prueba antifraude en menos del 10% de las cuentas personales, que no leyó chats y que ya la eliminó. ¿Basta con pedir perdón?
+
+Vemos qué se encontró, qué respondió Anthropic, cómo reducir la telemetría de Claude Code y por qué no me fío de los detectores de texto con IA.
+
+Capítulos:
+0:00 El módulo oculto de Claude Desktop
+1:40 La investigación y a dónde iban los datos
+2:36 Cómo reducir la telemetría de Claude Code
+3:38 La respuesta de Addy Osmani
+6:07 El módulo también estaba en Mac
+7:35 El comunicado oficial de Anthropic
+10:49 ¿Estuvo mi cuenta incluida?
+12:43 ¿Han borrado mis datos?
+13:19 ¿Puede acabar en demanda?
+13:51 Anthropic pide perdón
+14:55 ¿Una disculpa escrita con IA?
+16:23 Por qué no me fío de Pangram
+17:58 Pruebo Pangram con mi libro de Git
+21:36 OpenAI se ríe de Anthropic</description>
+      <link>https://www.youtube.com/watch?v=U0D5X1IGU9w</link>
+      <guid isPermaLink="false">youtube:U0D5X1IGU9w</guid>
+      <pubDate>Wed, 30 Dec 2026 14:41:11 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/U0D5X1IGU9w.mp3" length="16678809" type="audio/mpeg" />
+      <itunes:duration>00:23:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/U0D5X1IGU9w/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
+    <item>
       <title>¡Han hackeado a Google!</title>
       <description>Google confirma que le han hackeado: un atacante entró en un entorno de pruebas en plena Navidad y se llevó copias de código de Gemini 4 Hydrogen y Gemini 4 Carbon. 🤯
 
