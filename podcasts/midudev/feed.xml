@@ -18,7 +18,7 @@
       <title>midudev</title>
       <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
     </image>
-    <ytp:retentionCutoff>2026-12-11T16:45:06+00:00</ytp:retentionCutoff>
+    <ytp:retentionCutoff>2026-12-15T14:04:09+00:00</ytp:retentionCutoff>
     <item>
       <title>¡Han hackeado a Google!</title>
       <description>Google confirma que le han hackeado: un atacante entró en un entorno de pruebas en plena Navidad y se llevó copias de código de Gemini 4 Hydrogen y Gemini 4 Carbon. 🤯
@@ -458,28 +458,6 @@ Articulo analizado: https://x.com/5ro4/status/2130671260594303323</description>
       <itunes:duration>00:09:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i2.ytimg.com/vi/Qah8f0vn2sY/hqdefault.jpg" />
-      <ytp:channel>midudev</ytp:channel>
-    </item>
-    <item>
-      <title>¡ChatGPT SkyDive es SALVAJE!</title>
-      <description>GPT-6.3 Astra me ha volado la cabeza. Analizamos el nuevo modelo de OpenAI, su modo persistente de hasta 24 horas, sus capacidades de programación, generación 3D y remasterización de vídeos en 4K. ¿Estamos ante la IA más potente hasta la fecha?
-
-00:00 GPT-6.3 Astra: ¿La mejor IA del mundo?
-00:46 Modo persistente de 24 horas y vídeos en 4K
-04:42 SkyDive: controla tu ordenador con la voz
-12:32 Una revolución para la accesibilidad
-16:45 ¿Cómo funciona SkyDive?
-19:01 Precios, límites y disponibilidad
-23:17 Videojuegos increíbles creados con IA
-26:50 Astra frente a la competencia
-27:43 Dragon Ball remasterizado en 4K</description>
-      <link>https://www.youtube.com/watch?v=7txxEiQRqFw</link>
-      <guid isPermaLink="false">youtube:7txxEiQRqFw</guid>
-      <pubDate>Tue, 15 Dec 2026 14:04:09 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/7txxEiQRqFw.mp3" length="20740120" type="audio/mpeg" />
-      <itunes:duration>00:28:48</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i4.ytimg.com/vi/7txxEiQRqFw/hqdefault.jpg" />
       <ytp:channel>midudev</ytp:channel>
     </item>
   </channel>
