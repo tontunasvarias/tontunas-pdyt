@@ -1515,59 +1515,5 @@ Articulo analizado: https://x.com/5ro4/status/2130671260594303323</description>
       <itunes:image href="https://i2.ytimg.com/vi/Qah8f0vn2sY/hqdefault.jpg" />
       <ytp:channel>midudev</ytp:channel>
     </item>
-    <item>
-      <title>¡IMPRESIONANTE SKYDIVE y GPT ASTRA 6.3! OpenAI vuelve a la carga</title>
-      <description>OpenAI se ha propuesto terminar el año por todo lo alto con su nuevo modelo GPT 6.3 Astra y su nuevo sistema Skydive.
-
-🔴 Mi canal principal (DotCSV) https://www.youtube.com/c/dotcsv
-🏝️ GTA Las Palmas: https://alisio-las-palmas.dotcsv.chatgpt.site/?modo=ligero
-
--- ¡MÁS DOTCSV! ---
-
-📸 Instagram : https://www.instagram.com/dotcsv/
-💸 Patreon : https://www.patreon.com/dotcsv
-👾 Twitch!!! : https://www.twitch.tv/dotcsv
-🐥 Twitter : https://twitter.com/dotCSV
-
--- CAPÍTULOS ---
-
-00:00 Introducción
-01:43 Probamos Skydive (navegación)
-04:49 Probamos Skydive (edición de vídeo)
-08:31 Probamos Skydive (modelado 3D)
-10:04 Reflexión sobre Skydive
-14:27 Analizando GPT 6.3 Astra
-17:13 Probamos GPT 6.3 Astra (animación 3D)
-25:56 Probamos la multimodalidad nativa de GPT 6.3
-32:44 GTA Las Palmas
-39:32 Conclusión</description>
-      <link>https://www.youtube.com/watch?v=bdr2ttnrrq8</link>
-      <guid isPermaLink="false">youtube:bdr2ttnrrq8</guid>
-      <pubDate>Tue, 15 Dec 2026 18:37:52 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/dotcsvlab/bdr2ttnrrq8.mp3" length="29892799" type="audio/mpeg" />
-      <itunes:duration>00:41:31</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i3.ytimg.com/vi/bdr2ttnrrq8/hqdefault.jpg" />
-      <ytp:channel>dotcsvlab</ytp:channel>
-    </item>
-    <item>
-      <title>Todo lo que tienes que saber del próximo vuelo de STARSHIP (16)</title>
-      <description>· Canal de noticias:  @CDMExtra  
-· Podcast:  @SupersonicosAnonimos  
-· Discord: https://controldemision.com/discord
-· Twitter: https://twitter.com/ControlMision
-· Instagram: https://www.instagram.com/controldemision
-
-· Conviértete en miembro de este canal para disfrutar de las ventajas:
-https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
-      <link>https://www.youtube.com/watch?v=2pf0rHxRcWs</link>
-      <guid isPermaLink="false">youtube:2pf0rHxRcWs</guid>
-      <pubDate>Tue, 15 Dec 2026 18:16:36 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/2pf0rHxRcWs.mp3" length="6138716" type="audio/mpeg" />
-      <itunes:duration>00:08:31</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i3.ytimg.com/vi/2pf0rHxRcWs/hqdefault.jpg" />
-      <ytp:channel>controldemision</ytp:channel>
-    </item>
   </channel>
 </rss>
