@@ -18,7 +18,7 @@
       <title>Control de Misión</title>
       <link>https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w</link>
     </image>
-    <ytp:retentionCutoff>2026-12-09T16:10:06+00:00</ytp:retentionCutoff>
+    <ytp:retentionCutoff>2026-12-15T18:16:36+00:00</ytp:retentionCutoff>
     <item>
       <title>Lo mejor de Starship vuelo 16: El Santo Grial de la Coheteria</title>
       <description>· Canal de noticias:  @CDMExtra  
@@ -77,25 +77,6 @@ Si todo sale bien, este vuelo marcará un paso fundamental hacia la reutilizaci�
       <itunes:duration>01:59:32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i4.ytimg.com/vi/OgoM34g3F0E/hqdefault.jpg" />
-      <ytp:channel>controldemision</ytp:channel>
-    </item>
-    <item>
-      <title>Todo lo que tienes que saber del próximo vuelo de STARSHIP (16)</title>
-      <description>· Canal de noticias:  @CDMExtra  
-· Podcast:  @SupersonicosAnonimos  
-· Discord: https://controldemision.com/discord
-· Twitter: https://twitter.com/ControlMision
-· Instagram: https://www.instagram.com/controldemision
-
-· Conviértete en miembro de este canal para disfrutar de las ventajas:
-https://www.youtube.com/channel/UCch5At0S1Q-qqCM3iilFI5w/join</description>
-      <link>https://www.youtube.com/watch?v=2pf0rHxRcWs</link>
-      <guid isPermaLink="false">youtube:2pf0rHxRcWs</guid>
-      <pubDate>Tue, 15 Dec 2026 18:16:36 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/controldemision/2pf0rHxRcWs.mp3" length="6138716" type="audio/mpeg" />
-      <itunes:duration>00:08:31</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i3.ytimg.com/vi/2pf0rHxRcWs/hqdefault.jpg" />
       <ytp:channel>controldemision</ytp:channel>
     </item>
   </channel>
