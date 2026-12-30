@@ -6,7 +6,7 @@
     <description>Programación, desarrollo web, inteligencia artificial y tecnología.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 15:15:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:04:48 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Programación, desarrollo web, inteligencia artificial y tecnología.</itunes:summary>
@@ -19,6 +19,39 @@
       <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
     </image>
     <ytp:retentionCutoff>2026-12-11T16:45:06+00:00</ytp:retentionCutoff>
+    <item>
+      <title>¡Han hackeado a Google!</title>
+      <description>Google confirma que le han hackeado: un atacante entró en un entorno de pruebas en plena Navidad y se llevó copias de código de Gemini 4 Hydrogen y Gemini 4 Carbon. 🤯
+
+Vemos qué ha confirmado Google, qué sigue sin saberse (¿se han llevado también los pesos de los modelos?), por qué Alphabet ha tenido que avisar a la SEC y qué pasaría si un Gemini sin límites acabara circulando por ahí.
+
+⚠️ Mucho cuidado con los torrents y las supuestas descargas de Gemini: lo más probable es que sean una estafa.
+
+Capítulos:
+00:00 Google confirma que ha sido hackeada
+00:42 Qué pasó el 24 y 25 de diciembre
+01:12 Gemini 4 Hydrogen y Carbon, los afectados
+01:28 Lo que Google descarta
+02:11 Intentos de destilación y defensa colectiva
+03:17 Lo que todavía no se sabe
+03:55 El formulario 8-K ante la SEC
+04:29 ¿Y si han robado los pesos completos?
+06:11 Cuidado con los torrents falsos
+06:46 Por qué no podrías ejecutarlo en tu máquina
+07:31 El peligro de un Gemini sin límites
+08:31 ¿Es peor de lo que parece?
+09:03 Cuánto valdría en el mercado negro
+10:25 Cómo ha reaccionado la bolsa
+10:55 ¿El mayor robo de la historia de la IA?</description>
+      <link>https://www.youtube.com/watch?v=VFamaT0uaH8</link>
+      <guid isPermaLink="false">youtube:VFamaT0uaH8</guid>
+      <pubDate>Tue, 29 Dec 2026 22:04:48 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/VFamaT0uaH8.mp3" length="8449297" type="audio/mpeg" />
+      <itunes:duration>00:11:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/VFamaT0uaH8/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>Bun quiere sustituir a todas tus herramientas</title>
       <description>Bun 1.5 ya está aquí y quiere ser tu todo en uno: comprobador de tipos, linter, formateador y hasta un compilador para tu código TypeScript. 🤯
