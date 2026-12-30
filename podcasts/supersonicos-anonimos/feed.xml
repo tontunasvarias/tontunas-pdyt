@@ -18,7 +18,7 @@
       <title>Supersónicos Anónimos</title>
       <link>https://www.youtube.com/channel/UCfyyZJ87K12yGPvV3giE9rA</link>
     </image>
-    <ytp:retentionCutoff>2026-12-12T12:00:33+00:00</ytp:retentionCutoff>
+    <ytp:retentionCutoff>2026-12-14T12:00:36+00:00</ytp:retentionCutoff>
     <item>
       <title>La IA ya era una locura antes de ChatGPT y casi nadie se enteró</title>
       <description>Cómo empezó de verdad la revolución de la inteligencia artificial: antes de ChatGPT ya estaban pasando locuras, pero casi nadie miraba. En 2012, un equipo arrasó en una competición de visión por computador y lo cambió todo.
@@ -293,40 +293,6 @@ Capítulos
       <itunes:duration>01:44:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i3.ytimg.com/vi/Fi7PYxdEIZs/hqdefault.jpg" />
-      <ytp:channel>supersonicos-anonimos</ytp:channel>
-    </item>
-    <item>
-      <title>Los Drones han cambiado la Guerra para Siempre. Experto lo Explica</title>
-      <description>No es lo mismo un pequeño FPV que un MQ-9 Reaper. Los drones han cambiado la guerra en Ucrania y en Oriente Medio, pero hay algo que todavía no pueden sustituir.
-
-🎙️ Episodio completo con Juanjo Fernández: https://youtu.be/RYHCNiPRg7M
-📖 Su libro, «Las claves de la guerra»: https://arpaeditores.com/products/las-claves-de-la-guerra
-
-Charlamos con Juanjo Fernández, ingeniero industrial, analista de defensa y escritor, sobre los tipos de drones militares (reconocimiento, ataque y kamikazes como el Shahed), el concepto sensor-to-shooter, cómo se defiende un barco de un ataque de saturación y la guerra económica de derribar drones baratos con misiles carísimos.
-
-¿Crees que los drones acabarán sustituyendo a los pilotos? Te leemos en comentarios.
-
-Capítulos
-0:00 No todos los drones son iguales: del FPV al MQ-9 Reaper
-0:48 Drones de reconocimiento y drones kamikaze
-2:09 Sensor-to-shooter: el que detecta, ataca
-3:32 Ataques de saturación: un concepto muy viejo
-4:39 La doctrina soviética y la defensa de la OTAN
-7:26 Misiles caros contra drones baratos: la guerra económica
-8:23 El arma que frenará los enjambres de drones
-9:32 Los Shahed, las V-1 del siglo XXI
-10:59 ¿Qué nunca podrá hacer un dron?
-12:11 Comunicaciones contra armas autónomas
-13:45 Por qué el futuro será tripulado y no tripulado
-
-#Drones #Ucrania #Defensa</description>
-      <link>https://www.youtube.com/watch?v=MPmuV8PFu_E</link>
-      <guid isPermaLink="false">youtube:MPmuV8PFu_E</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:36 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/MPmuV8PFu_E.mp3" length="10461145" type="audio/mpeg" />
-      <itunes:duration>00:14:32</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/MPmuV8PFu_E/hqdefault.jpg" />
       <ytp:channel>supersonicos-anonimos</ytp:channel>
     </item>
   </channel>
