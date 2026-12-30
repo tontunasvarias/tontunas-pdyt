@@ -18,7 +18,7 @@
       <title>Geekonomy</title>
       <link>https://www.youtube.com/channel/UCzsthLcm0x9BC5_WBcjtBZQ</link>
     </image>
-    <ytp:retentionCutoff>2026-12-06T15:00:38+00:00</ytp:retentionCutoff>
+    <ytp:retentionCutoff>2026-12-15T15:00:03+00:00</ytp:retentionCutoff>
     <item>
       <title>El GRAN PROBLEMA que se le viene a MILEI en 2027</title>
       <description>Abre tu cuenta de XTB y empieza a invertir siguiendo el enlace: https://geolink.xtb.com/34tCh
@@ -57,24 +57,6 @@ Porque dejar de utilizar el dólar y dejar de depender de él son dos cosas comp
       <itunes:duration>00:22:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i4.ytimg.com/vi/WL6FqxW5xXc/hqdefault.jpg" />
-      <ytp:channel>geekonomy</ytp:channel>
-    </item>
-    <item>
-      <title>CHILE fue el MILAGRO de LATINOAMÉRICA... ¿Que salió MAL?</title>
-      <description>Abre tu cuenta de XTB y empieza a invertir siguiendo el enlace: https://geolink.xtb.com/34tCh
-
-Durante décadas, Chile fue considerado el gran milagro económico de Latinoamérica. Sin embargo, hoy el país se enfrenta a una paradoja: mientras el precio del cobre alcanza máximos históricos, el desempleo llega al 10% y más de un millón de chilenos buscan trabajo sin encontrarlo.
-
-¿Qué está pasando con la economía chilena? ¿Por qué la riqueza del cobre ya no se traduce en empleo? ¿Hasta qué punto las subidas del salario mínimo, la reducción de la jornada laboral y el estancamiento de la productividad están detrás de esta situación?
-
-En este vídeo analizamos la evolución del modelo económico chileno, desde la crisis de los años ochenta hasta la actualidad, para entender por qué una de las economías más exitosas de Latinoamérica está perdiendo su capacidad de generar empleo y qué desafíos deberá afrontar durante los próximos años.</description>
-      <link>https://www.youtube.com/watch?v=pzA6OHWmOso</link>
-      <guid isPermaLink="false">youtube:pzA6OHWmOso</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:03 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/geekonomy/pzA6OHWmOso.mp3" length="13741916" type="audio/mpeg" />
-      <itunes:duration>00:19:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i1.ytimg.com/vi/pzA6OHWmOso/hqdefault.jpg" />
       <ytp:channel>geekonomy</ytp:channel>
     </item>
   </channel>
