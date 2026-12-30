@@ -18,7 +18,7 @@
       <title>CDM Extra</title>
       <link>https://www.youtube.com/channel/UCuCeO7D60_urvIFmaax22NQ</link>
     </image>
-    <ytp:retentionCutoff>2026-12-07T18:04:15+00:00</ytp:retentionCutoff>
+    <ytp:retentionCutoff>2026-12-14T15:36:56+00:00</ytp:retentionCutoff>
     <item>
       <title>Elon Musk revela qué falló en el lanzamiento fallido de Starship | CDM News</title>
       <description>00:00:00 El motor extra que divide opiniones
@@ -63,27 +63,6 @@ https://www.youtube.com/watch?v=ySV9CaDPTak</description>
       <itunes:duration>00:39:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i2.ytimg.com/vi/aRx9gLLDeBw/hqdefault.jpg" />
-      <ytp:channel>cdmextra</ytp:channel>
-    </item>
-    <item>
-      <title>Qué revelan las nuevas fotos del interior de la nave China? | CDM News 🚀</title>
-      <description>00:00:00 Una IA encuentra un planeta enano
-00:02:27 Las primeras fotos del telescopio Roman
-00:05:13 Una lluvia de fuego sobre Galicia
-00:06:47 Dos naves se separan sobre Mercurio
-00:08:47 La Voyager 1 vuelve a hablar
-00:10:04 China podría tener dos aviones secretos
-00:11:01 Hubo agua líquida en la Luna
-00:12:50 New Glenn vuelve tras la explosión
-00:13:42 Starship, del vuelo 16 a Marte
-00:17:09 Próximos lanzamientos</description>
-      <link>https://www.youtube.com/watch?v=OVu1ZGo7P8Y</link>
-      <guid isPermaLink="false">youtube:OVu1ZGo7P8Y</guid>
-      <pubDate>Mon, 14 Dec 2026 15:36:56 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/cdmextra/OVu1ZGo7P8Y.mp3" length="12859499" type="audio/mpeg" />
-      <itunes:duration>00:17:52</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i4.ytimg.com/vi/OVu1ZGo7P8Y/hqdefault.jpg" />
       <ytp:channel>cdmextra</ytp:channel>
     </item>
   </channel>
