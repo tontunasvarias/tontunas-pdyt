@@ -6,12 +6,67 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 22:04:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:00:31 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>2026 fue una locura. Esto es lo que creemos que pasará en 2027</title>
+      <description>¿Volverá Estados Unidos a atacar Irán? ¿Comprará España el F-35? ¿Llegará a órbita el Miura 5? ¿Veremos una Starship despegar cada semana? Cerramos 2026 repasando un año histórico y nos mojamos con nuestras apuestas para 2027.
+
+En este especial fin de año de Supersónicos Anónimos recorremos mes a mes lo que nos ha dejado 2026: la captura de Maduro, la guerra de Irán, el regreso de astronautas a la Luna con Artemis II, la explosión del New Glenn, la cancelación del caza europeo FCAS, la salida a bolsa de SpaceX, el cohete que China capturó con cables y la primera Starship atrapada por la torre al volver de órbita.
+
+También hablamos del plan de SpaceX para poner un millón de satélites y llevar los centros de datos de IA al espacio, de por qué el Falcon 9 tiene los días contados y de lo que vivimos nosotros este año: el lanzamiento de Artemis II en Florida, el viaje con suscriptores y el eclipse en Castellón.
+
+Y terminamos con las apuestas para 2027: Ucrania, el F-35, el Miura 5, Artemis III y los primeros alunizajes sin tripulación de Starship y Blue Moon.
+
+Déjanos tu apuesta para 2027 en los comentarios: dentro de un año volveremos a este vídeo para ver quién ha acertado, y quizá haya premio.
+
+Capítulos
+00:00 Avance del episodio
+01:32 Presentación: especial fin de año
+03:05 Empezamos el repaso de 2026
+04:08 Enero: Estados Unidos captura a Maduro
+06:00 La guerra de Irán y el riesgo de un conflicto mundial
+09:21 La emergencia médica en la Estación Espacial
+14:11 SpaceX absorbe xAI: centros de datos en el espacio
+17:28 Un millón de satélites: ¿un anillo como el de Saturno?
+20:39 La nave lunar china y el debut del Ariane 64
+22:26 El giro del programa Artemis
+23:41 Artemis II: así vivimos el lanzamiento en Florida
+26:18 El viaje con suscriptores a Florida y Starbase
+29:21 Vimos despegar el New Glenn
+33:46 Starship V3 y la explosión del New Glenn
+36:29 Se cancela el FCAS, el caza europeo
+39:05 ¿Comprará España el F-35?
+40:32 SpaceX sale a bolsa
+42:47 China captura un cohete con cables
+44:34 La Starship que sobrevivió al océano
+48:34 El eclipse en Castellón
+51:17 El "Falcon 9 chino" y el telescopio Roman
+52:17 Isar Aerospace llega a órbita
+52:55 Las muestras de Marte y la posible vida fuera de la Tierra
+54:56 Starship llega a órbita y la torre la atrapa
+57:44 El final del Falcon 9
+58:56 Apuestas 2027: Irán y Ucrania
+1:00:18 España, el F-35 y el caza de sexta generación
+1:01:43 ¿Llegará a órbita el Miura 5?
+1:02:53 ¿Cuántas Starship volarán en 2027?
+1:04:57 El trasvase de combustible en órbita
+1:06:43 Cómo será Artemis III
+1:09:28 Alunizajes sin tripulación: Starship y Blue Moon
+1:11:36 ¿Volverá a volar Starliner? Despedida</description>
+      <link>https://www.youtube.com/watch?v=5D54tT1uuXU</link>
+      <guid isPermaLink="false">youtube:5D54tT1uuXU</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:31 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/supersonicos-anonimos/5D54tT1uuXU.mp3" length="52544723" type="audio/mpeg" />
+      <itunes:duration>01:12:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/5D54tT1uuXU/hqdefault.jpg" />
+      <ytp:channel>supersonicos-anonimos</ytp:channel>
+    </item>
     <item>
       <title>¡Han hackeado a Google!</title>
       <description>Google confirma que le han hackeado: un atacante entró en un entorno de pruebas en plena Navidad y se llevó copias de código de Gemini 4 Hydrogen y Gemini 4 Carbon. 🤯
