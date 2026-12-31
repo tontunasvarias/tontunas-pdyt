@@ -6,7 +6,7 @@
     <description>Programación, desarrollo web, inteligencia artificial y tecnología.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 18:45:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:30:12 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Programación, desarrollo web, inteligencia artificial y tecnología.</itunes:summary>
@@ -19,6 +19,20 @@
       <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
     </image>
     <ytp:retentionCutoff>2026-12-15T14:04:09+00:00</ytp:retentionCutoff>
+    <item>
+      <title>Windows lleva 13 años frenando tu SSD</title>
+      <description>Windows lleva 13 años hablándole a tu SSD NVMe a través de un traductor de SCSI, un estándar de 1986. Microsoft por fin va a llevar un driver nativo a Windows 11: más velocidad y menos uso de CPU. ¿Cuánto rendimiento hemos perdido, sobre todo los programadores?
+
+Además: un ingeniero de Microsoft acelera el arranque de Linux con solo 3 líneas de código, y se filtra el código fuente de Windows 3.1, con chiste sobre Gabe Newell incluido.</description>
+      <link>https://www.youtube.com/watch?v=Wtf13FBNiws</link>
+      <guid isPermaLink="false">youtube:Wtf13FBNiws</guid>
+      <pubDate>Thu, 31 Dec 2026 14:30:12 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/Wtf13FBNiws.mp3" length="6966274" type="audio/mpeg" />
+      <itunes:duration>00:09:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/Wtf13FBNiws/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>Blood: el lenguaje que quiere superar a Rust</title>
       <description>Los creadores de OpenCode lanzaron Blood, un lenguaje que compila a código nativo y WebAssembly, con seguridad de memoria y sin recolector de basura. La gente ya hizo con él navegadores, un estudio de cine por código y hasta un sistema operativo. Pero ¿de verdad es más rápido que Rust?
