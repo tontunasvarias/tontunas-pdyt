@@ -6,12 +6,42 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 16:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:45:37 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Blood: el lenguaje que quiere superar a Rust</title>
+      <description>Los creadores de OpenCode lanzaron Blood, un lenguaje que compila a código nativo y WebAssembly, con seguridad de memoria y sin recolector de basura. La gente ya hizo con él navegadores, un estudio de cine por código y hasta un sistema operativo. Pero ¿de verdad es más rápido que Rust?
+
+Vemos su sintaxis, los proyectos más locos y qué hay detrás de los benchmarks. Ojo: está en prealfa y todavía no es para producción.
+
+Capítulos:
+00:00 Blood, el nuevo lenguaje de los creadores de OpenCode
+00:45 Comparativa: ¿más rápido que Rust?
+01:13 Sintaxis y aplicaciones nativas
+02:14 Lo que la gente ya está creando con Blood
+02:40 Un navegador headless desde cero
+03:41 El vídeo de presentación original
+04:22 Las primeras críticas al navegador
+04:54 Más navegadores hechos con Blood
+05:50 Bloodshot: un estudio de cine con código
+06:42 Sistema operativo, PS5, launcher y Spotify
+07:49 Cuidado: todavía está en prealfa
+08:26 La polémica: ¿de verdad supera a Rust?
+09:54 V y otros lenguajes que compiten
+10:16 Conclusión: ¿revolución o hype?</description>
+      <link>https://www.youtube.com/watch?v=ZQxPYUu-qSI</link>
+      <guid isPermaLink="false">youtube:ZQxPYUu-qSI</guid>
+      <pubDate>Wed, 30 Dec 2026 18:45:37 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/ZQxPYUu-qSI.mp3" length="8387230" type="audio/mpeg" />
+      <itunes:duration>00:11:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i3.ytimg.com/vi/ZQxPYUu-qSI/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>2026 fue una locura. Esto es lo que creemos que pasará en 2027</title>
       <description>¿Volverá Estados Unidos a atacar Irán? ¿Comprará España el F-35? ¿Llegará a órbita el Miura 5? ¿Veremos una Starship despegar cada semana? Cerramos 2026 repasando un año histórico y nos mojamos con nuestras apuestas para 2027.
