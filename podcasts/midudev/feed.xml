@@ -6,7 +6,7 @@
     <description>Programación, desarrollo web, inteligencia artificial y tecnología.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 14:30:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:30:24 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Programación, desarrollo web, inteligencia artificial y tecnología.</itunes:summary>
@@ -19,6 +19,20 @@
       <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
     </image>
     <ytp:retentionCutoff>2026-12-16T14:30:12+00:00</ytp:retentionCutoff>
+    <item>
+      <title>Hacienda ha vuelto a filtrar datos (y ahora es peor)</title>
+      <description>Hacienda confirma otra brecha: esta vez quedaron expuestos domicilios fiscales y fechas de nacimiento. Y la DGT lleva días caída tras un ciberataque, con miles de coches vendidos que no se pueden matricular. ¿Qué pueden hacer con tus datos y por qué esto puede ir a peor?
+
+🔎 Consulta qué empresas han tenido brechas: https://brechas.es</description>
+      <link>https://www.youtube.com/watch?v=iv68bzsBIoI</link>
+      <guid isPermaLink="false">youtube:iv68bzsBIoI</guid>
+      <pubDate>Thu, 31 Dec 2026 18:30:24 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/iv68bzsBIoI.mp3" length="5305199" type="audio/mpeg" />
+      <itunes:duration>00:07:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/iv68bzsBIoI/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>Windows lleva 13 años frenando tu SSD</title>
       <description>Windows lleva 13 años hablándole a tu SSD NVMe a través de un traductor de SCSI, un estándar de 1986. Microsoft por fin va a llevar un driver nativo a Windows 11: más velocidad y menos uso de CPU. ¿Cuánto rendimiento hemos perdido, sobre todo los programadores?
