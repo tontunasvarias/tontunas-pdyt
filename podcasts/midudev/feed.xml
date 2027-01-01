@@ -18,7 +18,7 @@
       <title>midudev</title>
       <link>https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ</link>
     </image>
-    <ytp:retentionCutoff>2026-12-15T18:43:23+00:00</ytp:retentionCutoff>
+    <ytp:retentionCutoff>2026-12-16T14:30:12+00:00</ytp:retentionCutoff>
     <item>
       <title>Windows lleva 13 años frenando tu SSD</title>
       <description>Windows lleva 13 años hablándole a tu SSD NVMe a través de un traductor de SCSI, un estándar de 1986. Microsoft por fin va a llevar un driver nativo a Windows 11: más velocidad y menos uso de CPU. ¿Cuánto rendimiento hemos perdido, sobre todo los programadores?
@@ -506,20 +506,6 @@ Ayuda gratuita de INCIBE (017): https://www.incibe.es/linea-de-ayuda-en-ciberseg
       <itunes:duration>00:11:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i2.ytimg.com/vi/5GQjVK2wR_I/hqdefault.jpg" />
-      <ytp:channel>midudev</ytp:channel>
-    </item>
-    <item>
-      <title>El terrible "delito" de Alva Majo</title>
-      <description>Alva Majo ha cometido el terrible "delito" de utilizar Claude Code para desarrollar su último videojuego. Analizamos la polémica, las críticas y el rechazo que sigue generando la inteligencia artificial en el mundo de la programación. ¿Usar IA te hace peor desarrollador?
-
-Articulo analizado: https://x.com/5ro4/status/2130671260594303323</description>
-      <link>https://www.youtube.com/watch?v=G08EfRjMtC4</link>
-      <guid isPermaLink="false">youtube:G08EfRjMtC4</guid>
-      <pubDate>Wed, 16 Dec 2026 14:30:12 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/G08EfRjMtC4.mp3" length="18007920" type="audio/mpeg" />
-      <itunes:duration>00:25:01</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i4.ytimg.com/vi/G08EfRjMtC4/hqdefault.jpg" />
       <ytp:channel>midudev</ytp:channel>
     </item>
   </channel>
