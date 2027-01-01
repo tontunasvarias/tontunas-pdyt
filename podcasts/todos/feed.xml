@@ -1577,17 +1577,5 @@ Articulo analizado: https://x.com/5ro4/status/2130671260594303323</description>
       <itunes:image href="https://i4.ytimg.com/vi/G08EfRjMtC4/hqdefault.jpg" />
       <ytp:channel>midudev</ytp:channel>
     </item>
-    <item>
-      <title>¡Este modelo de IA lee tu mente!</title>
-      <description>¿Puede la inteligencia artificial leer tu mente? Meta acaba de presentar Universal Brain Model, una IA capaz de interpretar la actividad cerebral, identificar imágenes que estás viendo y descifrar lo que escribes. Te explico cómo funciona, sus posibilidades y hasta dónde puede llegar. ¡El futuro ya está aquí!</description>
-      <link>https://www.youtube.com/watch?v=Qah8f0vn2sY</link>
-      <guid isPermaLink="false">youtube:Qah8f0vn2sY</guid>
-      <pubDate>Tue, 15 Dec 2026 18:43:23 GMT</pubDate>
-      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/Qah8f0vn2sY.mp3" length="7025520" type="audio/mpeg" />
-      <itunes:duration>00:09:45</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/Qah8f0vn2sY/hqdefault.jpg" />
-      <ytp:channel>midudev</ytp:channel>
-    </item>
   </channel>
 </rss>
