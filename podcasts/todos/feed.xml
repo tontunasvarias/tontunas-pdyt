@@ -6,12 +6,59 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 18:30:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:00:23 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Lo que va a pasar con la IA en 2027</title>
+      <description>Apúntate al Curso IA gratuito aquí: https://thebigschool.com/sp/curso-ia-agentes-autonomos-a-jon-yt/?utm_source=jon_hernandez&amp;utm_medium=social_youtube&amp;utm_campaign=mia9-lz-curso-ia-agentes-autonomos
+
+¡Únete al Club de la IA! estar al día, aprender y aplicar la IA, siempre acompañado: https://clubdelaia.com/
+
+Hola a todos, estamos empezando un nuevo año, 2027, y creo que es un buen momento para reflexionar sobre las cosas que van a pasar en el mundo de la inteligencia artificial. No tengo ni la más puñetera idea, pero os cuento cinco predicciones sobre cómo nos va a afectar, desde la robótica hasta los problemas que pueden llevarnos a intentar parar la IA. ¡Esto y mucho más en el vídeo de hoy!
+
+► Regalos · Descuentos
+Guía para usar ChatGPT como un PRO: https://www.jonhernandez.education/guia-chatgpt-gratis/
+Guía NotebookLM: https://www.jonhernandez.education/guia-notebooklm/
+Guía imágenes con ChatGPT y Nano Banana: https://www.jonhernandez.education/imagen/
+Guía VibeCoding: https://www.jonhernandez.education/guia-vibe-coding-crea-software-sin-saber-programar/
+
+► Comunidad · Noticias IA
+Mi libro la hostIA que viene: https://www.jonhernandez.education/la-hostia-que-viene/
+Newsletter con las mejores Noticias de IA: https://www.jonhernandez.education/newsletter-ia/
+Canal de WhatsApp sobre IA: https://www.whatsapp.com/channel/0029VaDBcuy3WHTZIOgD1Q2n
+Comunidad de Discord: https://discord.gg/mNEyUN2g8e
+Web con las mejores IAs: https://iaperfecta.com
+
+► Contacto profesional
+Patrocinios, colaboraciones y negocios: iban@jonhernandez.education
+Ponencias y eventos: hola@jonhernandez.education
+
+► Web de Jon Hernández · Formación y proyectos de IA: https://www.jonhernandez.education/
+
+► Suscríbete y activa las Notifificaciones aquí: https://www.youtube.com/@la_inteligencia_artificial
+___________________________
+
+▷ Timestamps:
+00:00 Nadie sabe qué va a pasar en 2027
+01:24 Predicción 1: el momento ChatGPT de la robótica
+03:14 Predicción 2: impacto real en el empleo
+05:47 Predicción 3: la IA nos va a sorprender
+07:20 Predicción 4: un gran incidente de ciberseguridad
+09:53 Predicción 5: intentaremos parar la IA
+12:45 Un 2027 tremendamente movido</description>
+      <link>https://www.youtube.com/watch?v=Eqn5sJknnjo</link>
+      <guid isPermaLink="false">youtube:Eqn5sJknnjo</guid>
+      <pubDate>Fri, 01 Jan 2027 19:00:23 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/inteligencia-artificial/Eqn5sJknnjo.mp3" length="9695965" type="audio/mpeg" />
+      <itunes:duration>00:13:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/Eqn5sJknnjo/hqdefault.jpg" />
+      <ytp:channel>inteligencia-artificial</ytp:channel>
+    </item>
     <item>
       <title>Hacienda ha vuelto a filtrar datos (y ahora es peor)</title>
       <description>Hacienda confirma otra brecha: esta vez quedaron expuestos domicilios fiscales y fechas de nacimiento. Y la DGT lleva días caída tras un ciberataque, con miles de coches vendidos que no se pueden matricular. ¿Qué pueden hacer con tus datos y por qué esto puede ir a peor?
