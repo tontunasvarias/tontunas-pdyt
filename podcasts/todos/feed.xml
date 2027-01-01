@@ -6,12 +6,26 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 17:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:30:24 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Hacienda ha vuelto a filtrar datos (y ahora es peor)</title>
+      <description>Hacienda confirma otra brecha: esta vez quedaron expuestos domicilios fiscales y fechas de nacimiento. Y la DGT lleva días caída tras un ciberataque, con miles de coches vendidos que no se pueden matricular. ¿Qué pueden hacer con tus datos y por qué esto puede ir a peor?
+
+🔎 Consulta qué empresas han tenido brechas: https://brechas.es</description>
+      <link>https://www.youtube.com/watch?v=iv68bzsBIoI</link>
+      <guid isPermaLink="false">youtube:iv68bzsBIoI</guid>
+      <pubDate>Thu, 31 Dec 2026 18:30:24 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/midudev/iv68bzsBIoI.mp3" length="5305199" type="audio/mpeg" />
+      <itunes:duration>00:07:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i2.ytimg.com/vi/iv68bzsBIoI/hqdefault.jpg" />
+      <ytp:channel>midudev</ytp:channel>
+    </item>
     <item>
       <title>JAPÓN vuelve a ser una economía NORMAL... Y eso es un PROBLEMA</title>
       <description>Abre tu cuenta de XTB y empieza a invertir siguiendo el enlace: https://geolink.xtb.com/34tCh
