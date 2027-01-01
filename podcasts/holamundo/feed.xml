@@ -6,6 +6,7 @@
     <description>Programación, desarrollo de software, inteligencia artificial y tecnología.</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
+    <lastBuildDate>Thu, 31 Dec 2026 16:00:17 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/holamundo/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Programación, desarrollo de software, inteligencia artificial y tecnología.</itunes:summary>
@@ -18,5 +19,65 @@
       <link>https://www.youtube.com/channel/UC4FHiPgS1KXkUMx3dxBUtPg</link>
     </image>
     <ytp:retentionCutoff>2026-12-14T13:00:04+00:00</ytp:retentionCutoff>
+    <item>
+      <title>Estas son las mejores skills y MCP que existen ahora</title>
+      <description>Skills y servidores MCP que SÍ vale la pena instalar (y por qué menos es más)
+
+Seguro ya instalaste un montón de skills y servidores MCP, y aun así tu agente sigue escribiendo código mediocre. No es casualidad: cada skill o servidor MCP que instalas ocupa espacio en el contexto de tu agente. Más ruido = más tokens gastados y un agente que rinde peor.
+
+En este video te muestro las skills, los servidores MCP y las herramientas de línea de comandos que sí vas a terminar usando en tus proyectos: desde crear tus propias skills de seguridad hasta dejar que tu agente pruebe tu app en el navegador y maneje todo el flujo de GitHub por sí solo.
+
+🎓 ¿Quieres una ruta clara para construir aplicaciones y liderar con inteligencia artificial? Únete a la Academia Hola Mundo: https://academia.holamundo.io
+
+🙌 Gracias a MiniMax por patrocinar este video. Prueba MiniMax CLI y el nuevo modelo M4: https://www.minimax.io/
+
+⏱️ Capítulos
+00:00 Por qué tu agente sigue escribiendo código mediocre
+01:09 Skill Creator: convierte tus prompts en skills
+01:54 Crea tu propia skill de seguridad (OWASP Top 10)
+03:26 React Best Practices de Vercel
+04:01 Diseño: Hallmark y Frontend Design
+04:53 Mis skills de Extreme Programming (Hola AI)
+06:48 Ponytail: el desarrollador más flojo de tu equipo
+07:44 Patrocinador: MiniMax CLI y M4
+09:39 Postgres con psql
+10:55 Playwright MCP
+12:07 Context7
+13:11 GitHub CLI
+14:19 Despedida
+
+🔗 Links mencionados
+• Skill Creator (Anthropic): https://github.com/anthropics/skills
+• OWASP Top 10: https://owasp.org/Top10/
+• React Best Practices (Vercel): https://github.com/vercel-labs/agent-skills
+• Hallmark: [LINK HALLMARK]
+• Frontend Design (Claude Plugins Official): https://github.com/anthropics/claude-plugins-official
+• Hola AI (mis skills de Extreme Programming): [LINK HOLA AI]
+• Ponytail: https://github.com/DietrichGebert/ponytail
+• psql: https://www.postgresql.org/docs/current/app-psql.html
+• MCP Toolbox for Databases: https://github.com/googleapis/genai-toolbox
+• Playwright MCP: https://github.com/microsoft/playwright-mcp
+• Context7: https://github.com/upstash/context7
+• GitHub CLI: https://cli.github.com
+
+💬 ¿Habías probado alguna de estas herramientas? ¿Cuál es tu favorita, o cuál crees que me faltó? Escríbeme en los comentarios.
+
+#ClaudeCode #MCP #IA #Programación #HolaMundo
+
+Prueba MiniMax M4 en MiniMax Code: https://agent.minimax.io/
+MiniMax M4 API precios: https://platform.minimax.io/docs/pricing/overview
+MiniMax M Plan: https://www.minimax.io/m-plan
+Reporte técnico: https://github.com/MiniMax-AI/MiniMax-M4
+
+#MiniMax #MiniMaxM4</description>
+      <link>https://www.youtube.com/watch?v=sQRZcQ493Dc</link>
+      <guid isPermaLink="false">youtube:sQRZcQ493Dc</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:17 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/holamundo/sQRZcQ493Dc.mp3" length="10464279" type="audio/mpeg" />
+      <itunes:duration>00:14:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/sQRZcQ493Dc/hqdefault.jpg" />
+      <ytp:channel>holamundo</ytp:channel>
+    </item>
   </channel>
 </rss>
