@@ -6,12 +6,34 @@
     <description>Todos los episodios publicados</description>
     <language>es</language>
     <generator>youtube-podcast-publisher 1.0.0</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 14:30:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:00:31 GMT</lastBuildDate>
     <atom:link href="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/todos/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>YouTube Podcast Publisher</itunes:author>
     <itunes:summary>Todos los episodios publicados</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>JAPÓN vuelve a ser una economía NORMAL... Y eso es un PROBLEMA</title>
+      <description>Abre tu cuenta de XTB y empieza a invertir siguiendo el enlace: https://geolink.xtb.com/34tCh
+
+Durante tres décadas, Japón ha sido una de las mayores anomalías de la economía mundial. Un país con una deuda pública gigantesca, tipos de interés prácticamente inexistentes y un banco central que imprimía dinero sin conseguir generar inflación.
+
+Pero esa era está llegando a su fin. El Banco de Japón ha elevado los tipos de interés a su nivel más alto en 31 años y la economía japonesa está empezando a recuperar cierta normalidad. Paradójicamente, esto podría convertirse en un problema para el resto del mundo.
+
+Durante décadas, el dinero barato japonés ha servido para financiar inversiones en los mercados internacionales, desde la deuda pública estadounidense hasta las grandes empresas tecnológicas.
+
+En este vídeo analizamos el funcionamiento del carry trade del yen, las contradicciones económicas del Gobierno de Sanae Takaichi y las consecuencias que la normalización monetaria japonesa podría tener sobre Wall Street, la deuda estadounidense y las decisiones de la Reserva Federal.
+
+¿Por qué volver a la normalidad puede salirle tan caro a Japón? ¿Y por qué Estados Unidos podría acabar pagando parte de esa factura?</description>
+      <link>https://www.youtube.com/watch?v=G6jwYJcxGmw</link>
+      <guid isPermaLink="false">youtube:G6jwYJcxGmw</guid>
+      <pubDate>Thu, 31 Dec 2026 17:00:31 GMT</pubDate>
+      <enclosure url="https://tontunasvarias.github.io/tontunas-pdyt/podcasts/geekonomy/G6jwYJcxGmw.mp3" length="15206444" type="audio/mpeg" />
+      <itunes:duration>00:21:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i4.ytimg.com/vi/G6jwYJcxGmw/hqdefault.jpg" />
+      <ytp:channel>geekonomy</ytp:channel>
+    </item>
     <item>
       <title>Windows lleva 13 años frenando tu SSD</title>
       <description>Windows lleva 13 años hablándole a tu SSD NVMe a través de un traductor de SCSI, un estándar de 1986. Microsoft por fin va a llevar un driver nativo a Windows 11: más velocidad y menos uso de CPU. ¿Cuánto rendimiento hemos perdido, sobre todo los programadores?
